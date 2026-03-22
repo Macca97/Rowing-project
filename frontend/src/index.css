@@ -1,0 +1,142 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Light theme variables */
+  --background-color: #ffffff;
+  --text-color: #333333;
+  --border-color: #e0e0e0;
+  --nav-link-color: #666;
+  --nav-link-hover: #333;
+  --card-background: #f9f9f9;
+  --primary-color: #0066cc;
+  --primary-color-hover: #004c99;
+  --error-color: #d73a49;
+  --disabled-color: #cccccc;
+}
+
+[data-theme='dark'] {
+  /* Dark theme variables */
+  --background-color: #202124;
+  --text-color: #e8eaed;
+  --border-color: #5f6368;
+  --nav-link-color: #bdc1c6;
+  --nav-link-hover: #ffffff;
+  --card-background: #303134;
+  --primary-color: #4d9fff;
+  --primary-color-hover: #2c7be5;
+  --error-color: #f48771;
+  --disabled-color: #555555;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.dashboard {
+  width: 100%;
+}
+
+/* New UI Classes */
+@layer components {
+  .container-layout {
+    @apply w-full max-w-7xl mx-auto px-4;
+  }
+
+  .card {
+    @apply bg-gray-800 rounded-xl p-4 flex flex-col h-full;
+  }
+}
+
+
+@font-face {
+  font-family: "Amazon Ember Regular";
+  src: local("AmazonEmberRegular"),
+    url(../web-fonts/AmazonEmber_W_Rg.woff2) format("woff2");
+}
+
+@font-face {
+  font-family: "Amazon Ember Heavy";
+  src: local("AmazonEmberHeavy"),
+    url(../web-fonts/AmazonEmber_W_He.woff2) format("woff2");
+}
+
+.ember-heavy {
+  font-family: "Amazon Ember Heavy";
+}
+
+@font-face {
+  font-family: "Amazon Ember Heavy Italic";
+  src: local("AmazonEmberHeavyItalic"),
+    url(../web-fonts/AmazonEmber_W_HeIt.woff2) format("woff2");
+}
+
+.ember-heavy-italic {
+  font-family: "Amazon Ember Heavy Italic";
+}
+
+@font-face {
+  font-family: "Amazon Ember Light";
+  src: local("AmazonEmberLight"),
+    url(../web-fonts/AmazonEmber_W_Lt.woff2) format("woff2");
+}
+
+.ember-light {
+  font-family: "Amazon Ember Light";
+}
+
+@font-face {
+  font-family: "Amazon Ember Light Italic";
+  src: local("AmazonEmberLightItalic"),
+    url(../web-fonts/AmazonEmber_W_LtIt.woff2) format("woff2");
+}
+
+.ember-light-italic {
+  font-family: "Amazon Ember Light Italic";
+}
+
+@font-face {
+  font-family: "Amazon Ember Thin";
+  src: local("AmazonEmberThin"),
+    url(../web-fonts/AmazonEmber_W_Th.woff2) format("woff2");
+}
+
+.ember-thin {
+  font-family: "Amazon Ember Thin";
+}
+
+@font-face {
+  font-family: "Amazon Ember Bold";
+  src: local("AmazonEmberBold"),
+    url(../web-fonts/AmazonEmber_W_SBd.woff2) format("woff2");
+}
+
+.ember-bold {
+  font-family: "Amazon Ember Bold";
+}
+
+
+
+@font-face {
+  font-family: "Amazon Ember Display";
+  src: local("AmazonEmberDisplay"),
+    url(../web-fonts/AmazonEmberDisplay_W_Rg.woff2) format("woff2");
+}
+
+.ember-display {
+  font-family: "Amazon Ember Display";
+}

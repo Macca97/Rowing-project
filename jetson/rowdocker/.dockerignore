@@ -1,0 +1,8 @@
+__pycache__
+docs
+frontend
+infrastucture
+test
+torchvision
+venv
+*.whl

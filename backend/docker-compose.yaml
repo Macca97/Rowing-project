@@ -1,0 +1,20 @@
+services:
+  erg:
+    build: .
+    privileged: true  
+    user: root
+    cap_add:
+      - ALL
+      - SYS_ADMIN
+    devices:
+      - /dev/mem  
+      - /dev/vcio
+      - /dev/bus/usb:/dev/bus/usb
+      - /tmp
+    volumes:
+      # - /dev/bus/usb:/dev/bus/usb
+      - ./certs:/home/pi/backend/certs  # Mount certificates
+      - /home/pi/backend:/home/pi/backend
+    restart: unless-stopped
+    # command: ["python3", "server.py"]
+    command: ["/bin/bash", "run_erg.sh"]

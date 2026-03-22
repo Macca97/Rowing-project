@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@cartesia/cartesia-js": "^2.1.7"
+  }
+}

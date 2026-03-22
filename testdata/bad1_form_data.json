@@ -1,0 +1,6938 @@
+[
+  {
+    "timestamp": 1745201901.417242,
+    "back_angle": 100.05197143554688,
+    "knee_angle": 83.4078598022461,
+    "elbow_angle": 176.4112091064453,
+    "shoulder_tilt": 106.35284423828125,
+    "wrist_diff": 15.61541748046875
+  },
+  {
+    "timestamp": 1745201901.4172502,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": 0.0
+  },
+  {
+    "timestamp": 1745201901.589622,
+    "back_angle": 55.953712463378906,
+    "knee_angle": 75.30493927001953,
+    "elbow_angle": 173.760986328125,
+    "shoulder_tilt": 88.7518539428711,
+    "wrist_diff": 27.70233154296875
+  },
+  {
+    "timestamp": 1745201901.589681,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": NaN,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201901.680676,
+    "back_angle": 53.29940414428711,
+    "knee_angle": 65.73982238769531,
+    "elbow_angle": 175.0938720703125,
+    "shoulder_tilt": 88.0892333984375,
+    "wrist_diff": 16.76275634765625
+  },
+  {
+    "timestamp": 1745201901.680682,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201901.8050308,
+    "back_angle": 53.07506561279297,
+    "knee_angle": 54.156776428222656,
+    "elbow_angle": 176.6667938232422,
+    "shoulder_tilt": 93.6988296508789,
+    "wrist_diff": 3.84521484375
+  },
+  {
+    "timestamp": 1745201901.805037,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.0466821,
+    "back_angle": 76.50961303710938,
+    "knee_angle": 69.22610473632812,
+    "elbow_angle": 174.41519165039062,
+    "shoulder_tilt": 98.41838073730469,
+    "wrist_diff": 12.2259521484375
+  },
+  {
+    "timestamp": 1745201902.046698,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.046707,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.046714,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.206896,
+    "back_angle": 80.47183990478516,
+    "knee_angle": 54.39618682861328,
+    "elbow_angle": 166.15304565429688,
+    "shoulder_tilt": 100.78340911865234,
+    "wrist_diff": 4.850341796875
+  },
+  {
+    "timestamp": 1745201902.206903,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.2069068,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.20691,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.27938,
+    "back_angle": 80.99276733398438,
+    "knee_angle": 61.825660705566406,
+    "elbow_angle": 171.99049377441406,
+    "shoulder_tilt": 101.3734130859375,
+    "wrist_diff": 1.32916259765625
+  },
+  {
+    "timestamp": 1745201902.279388,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": 0.0
+  },
+  {
+    "timestamp": 1745201902.279392,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.279396,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.3759701,
+    "back_angle": 100.85887145996094,
+    "knee_angle": 91.90988159179688,
+    "elbow_angle": 171.42047119140625,
+    "shoulder_tilt": 101.38533020019531,
+    "wrist_diff": 19.00579833984375
+  },
+  {
+    "timestamp": 1745201902.375977,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": 0.0
+  },
+  {
+    "timestamp": 1745201902.3759801,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.3759842,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.442163,
+    "back_angle": 72.16668701171875,
+    "knee_angle": 73.47786712646484,
+    "elbow_angle": 169.83152770996094,
+    "shoulder_tilt": 100.71602630615234,
+    "wrist_diff": 43.09991455078125
+  },
+  {
+    "timestamp": 1745201902.4421701,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.442175,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.442179,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.5069141,
+    "back_angle": 68.8421859741211,
+    "knee_angle": 74.1031494140625,
+    "elbow_angle": 175.46969604492188,
+    "shoulder_tilt": 98.36412811279297,
+    "wrist_diff": 20.43304443359375
+  },
+  {
+    "timestamp": 1745201902.5069199,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": 0.0
+  },
+  {
+    "timestamp": 1745201902.506923,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.506927,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.5707252,
+    "back_angle": 72.51704406738281,
+    "knee_angle": 80.39257049560547,
+    "elbow_angle": 177.24172973632812,
+    "shoulder_tilt": 96.8614273071289,
+    "wrist_diff": 25.40521240234375
+  },
+  {
+    "timestamp": 1745201902.570732,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.5707362,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.57074,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.6375449,
+    "back_angle": 84.95936584472656,
+    "knee_angle": 99.15922546386719,
+    "elbow_angle": 177.9407958984375,
+    "shoulder_tilt": 93.31829833984375,
+    "wrist_diff": 38.13153076171875
+  },
+  {
+    "timestamp": 1745201902.63755,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.637556,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.637559,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.70381,
+    "back_angle": 77.66063690185547,
+    "knee_angle": 96.76942443847656,
+    "elbow_angle": 179.10494995117188,
+    "shoulder_tilt": 90.51873016357422,
+    "wrist_diff": 38.677490234375
+  },
+  {
+    "timestamp": 1745201902.703817,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.70382,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.7038238,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.769679,
+    "back_angle": 73.69563293457031,
+    "knee_angle": 96.54823303222656,
+    "elbow_angle": 172.28199768066406,
+    "shoulder_tilt": 90.2123794555664,
+    "wrist_diff": 41.26922607421875
+  },
+  {
+    "timestamp": 1745201902.769687,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": 0.0
+  },
+  {
+    "timestamp": 1745201902.7697148,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.8355699,
+    "back_angle": 68.76398468017578,
+    "knee_angle": 89.83243560791016,
+    "elbow_angle": 173.2211151123047,
+    "shoulder_tilt": 86.58898162841797,
+    "wrist_diff": 37.31658935546875
+  },
+  {
+    "timestamp": 1745201902.835577,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": 220.96038818359375
+  },
+  {
+    "timestamp": 1745201902.835582,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.902027,
+    "back_angle": 72.05207061767578,
+    "knee_angle": 91.40299224853516,
+    "elbow_angle": 171.70751953125,
+    "shoulder_tilt": 85.42400360107422,
+    "wrist_diff": 38.66546630859375
+  },
+  {
+    "timestamp": 1745201902.902053,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": 135.49252319335938,
+    "shoulder_tilt": NaN,
+    "wrist_diff": 26.75543212890625
+  },
+  {
+    "timestamp": 1745201902.902059,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201902.971565,
+    "back_angle": 69.6882553100586,
+    "knee_angle": 95.2907943725586,
+    "elbow_angle": 176.34852600097656,
+    "shoulder_tilt": 86.22029876708984,
+    "wrist_diff": 26.8409423828125
+  },
+  {
+    "timestamp": 1745201902.971591,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": NaN,
+    "shoulder_tilt": NaN,
+    "wrist_diff": 203.64419555664062
+  },
+  {
+    "timestamp": 1745201902.971597,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201903.0391512,
+    "back_angle": 70.86090087890625,
+    "knee_angle": 94.89308166503906,
+    "elbow_angle": 176.91946411132812,
+    "shoulder_tilt": 86.25928497314453,
+    "wrist_diff": 27.72723388671875
+  },
+  {
+    "timestamp": 1745201903.03918,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": NaN,
+    "shoulder_tilt": 92.77796936035156,
+    "wrist_diff": 188.77537536621094
+  },
+  {
+    "timestamp": 1745201903.0391848,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201903.119338,
+    "back_angle": 75.1895751953125,
+    "knee_angle": 99.17385864257812,
+    "elbow_angle": 178.63339233398438,
+    "shoulder_tilt": 83.81209564208984,
+    "wrist_diff": 21.54058837890625
+  },
+  {
+    "timestamp": 1745201903.119345,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": 0.0
+  },
+  {
+    "timestamp": 1745201903.212885,
+    "back_angle": 73.18701171875,
+    "knee_angle": 96.06803131103516,
+    "elbow_angle": 178.265380859375,
+    "shoulder_tilt": 84.92073822021484,
+    "wrist_diff": 16.63043212890625
+  },
+  {
+    "timestamp": 1745201903.212912,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": NaN,
+    "shoulder_tilt": NaN,
+    "wrist_diff": 147.68760681152344
+  },
+  {
+    "timestamp": 1745201903.308597,
+    "back_angle": 68.82609558105469,
+    "knee_angle": 91.5674057006836,
+    "elbow_angle": 179.70791625976562,
+    "shoulder_tilt": 83.284912109375,
+    "wrist_diff": 25.51995849609375
+  },
+  {
+    "timestamp": 1745201903.378446,
+    "back_angle": 68.13176727294922,
+    "knee_angle": 91.78182983398438,
+    "elbow_angle": 178.86907958984375,
+    "shoulder_tilt": 82.97914123535156,
+    "wrist_diff": 24.12835693359375
+  },
+  {
+    "timestamp": 1745201903.481229,
+    "back_angle": 68.03387451171875,
+    "knee_angle": 92.18331909179688,
+    "elbow_angle": 179.7099151611328,
+    "shoulder_tilt": 83.4187240600586,
+    "wrist_diff": 20.17047119140625
+  },
+  {
+    "timestamp": 1745201903.5817611,
+    "back_angle": 73.34476470947266,
+    "knee_angle": 67.31828308105469,
+    "elbow_angle": 173.77325439453125,
+    "shoulder_tilt": 97.2444839477539,
+    "wrist_diff": 12.80755615234375
+  },
+  {
+    "timestamp": 1745201903.581789,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": NaN,
+    "shoulder_tilt": 93.22695922851562,
+    "wrist_diff": 133.3377227783203
+  },
+  {
+    "timestamp": 1745201903.6724758,
+    "back_angle": 67.35096740722656,
+    "knee_angle": 65.53434753417969,
+    "elbow_angle": 179.03814697265625,
+    "shoulder_tilt": 98.91520690917969,
+    "wrist_diff": 14.00579833984375
+  },
+  {
+    "timestamp": 1745201903.672503,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": NaN,
+    "shoulder_tilt": 92.47956085205078,
+    "wrist_diff": 110.36563110351562
+  },
+  {
+    "timestamp": 1745201903.7404742,
+    "back_angle": 65.82390594482422,
+    "knee_angle": 64.07948303222656,
+    "elbow_angle": 173.6236114501953,
+    "shoulder_tilt": 104.21532440185547,
+    "wrist_diff": 28.16412353515625
+  },
+  {
+    "timestamp": 1745201903.740489,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 92.25486755371094,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201903.805658,
+    "back_angle": 67.71170043945312,
+    "knee_angle": 64.1956558227539,
+    "elbow_angle": 173.256103515625,
+    "shoulder_tilt": 110.28857421875,
+    "wrist_diff": 38.83978271484375
+  },
+  {
+    "timestamp": 1745201903.805673,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 92.0423812866211,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201903.874326,
+    "back_angle": 69.63087463378906,
+    "knee_angle": 60.33778381347656,
+    "elbow_angle": 172.0623016357422,
+    "shoulder_tilt": 104.01033020019531,
+    "wrist_diff": 21.47900390625
+  },
+  {
+    "timestamp": 1745201903.874351,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": NaN,
+    "shoulder_tilt": 91.97235870361328,
+    "wrist_diff": 111.919921875
+  },
+  {
+    "timestamp": 1745201903.937365,
+    "back_angle": 75.84471893310547,
+    "knee_angle": 59.39506149291992,
+    "elbow_angle": 179.16513061523438,
+    "shoulder_tilt": 103.95426177978516,
+    "wrist_diff": 17.519683837890625
+  },
+  {
+    "timestamp": 1745201903.9373922,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": NaN,
+    "shoulder_tilt": 91.46643829345703,
+    "wrist_diff": 96.54812622070312
+  },
+  {
+    "timestamp": 1745201904.005397,
+    "back_angle": 80.69947052001953,
+    "knee_angle": 60.61324691772461,
+    "elbow_angle": 179.5965118408203,
+    "shoulder_tilt": 103.16097259521484,
+    "wrist_diff": 5.51220703125
+  },
+  {
+    "timestamp": 1745201904.005424,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": NaN,
+    "shoulder_tilt": 91.72142028808594,
+    "wrist_diff": 87.77970886230469
+  },
+  {
+    "timestamp": 1745201904.072321,
+    "back_angle": 88.45405578613281,
+    "knee_angle": 71.47466278076172,
+    "elbow_angle": 176.0135955810547,
+    "shoulder_tilt": 102.9558334350586,
+    "wrist_diff": 6.536376953125
+  },
+  {
+    "timestamp": 1745201904.143166,
+    "back_angle": 89.68130493164062,
+    "knee_angle": 71.72003173828125,
+    "elbow_angle": 24.454870223999023,
+    "shoulder_tilt": 100.96000671386719,
+    "wrist_diff": 4.847686767578125
+  },
+  {
+    "timestamp": 1745201904.2000551,
+    "back_angle": 90.73324584960938,
+    "knee_angle": 75.22811126708984,
+    "elbow_angle": 173.18849182128906,
+    "shoulder_tilt": 99.2284164428711,
+    "wrist_diff": 16.0960693359375
+  },
+  {
+    "timestamp": 1745201904.2727349,
+    "back_angle": 77.08161926269531,
+    "knee_angle": 71.68840026855469,
+    "elbow_angle": 161.62632751464844,
+    "shoulder_tilt": 102.72972869873047,
+    "wrist_diff": 2.124755859375
+  },
+  {
+    "timestamp": 1745201904.3372018,
+    "back_angle": 66.03900146484375,
+    "knee_angle": 68.67666625976562,
+    "elbow_angle": 179.45069885253906,
+    "shoulder_tilt": 104.1385726928711,
+    "wrist_diff": 8.4632568359375
+  },
+  {
+    "timestamp": 1745201904.405062,
+    "back_angle": 72.0472183227539,
+    "knee_angle": 74.29180145263672,
+    "elbow_angle": 179.19789123535156,
+    "shoulder_tilt": 101.04964447021484,
+    "wrist_diff": 9.1976318359375
+  },
+  {
+    "timestamp": 1745201904.484066,
+    "back_angle": 65.2674331665039,
+    "knee_angle": 72.380859375,
+    "elbow_angle": 176.34225463867188,
+    "shoulder_tilt": 94.87670135498047,
+    "wrist_diff": 19.86279296875
+  },
+  {
+    "timestamp": 1745201904.579883,
+    "back_angle": 67.45802307128906,
+    "knee_angle": 77.02323150634766,
+    "elbow_angle": 175.99624633789062,
+    "shoulder_tilt": 88.8475570678711,
+    "wrist_diff": 13.86029052734375
+  },
+  {
+    "timestamp": 1745201904.670607,
+    "back_angle": 60.6812744140625,
+    "knee_angle": 79.75228881835938,
+    "elbow_angle": 171.0779266357422,
+    "shoulder_tilt": 88.3972396850586,
+    "wrist_diff": 25.47607421875
+  },
+  {
+    "timestamp": 1745201904.670642,
+    "back_angle": 0.0,
+    "knee_angle": null,
+    "elbow_angle": NaN,
+    "shoulder_tilt": 91.19742584228516,
+    "wrist_diff": 100.8153305053711
+  },
+  {
+    "timestamp": 1745201904.738425,
+    "back_angle": 64.84652709960938,
+    "knee_angle": 86.88057708740234,
+    "elbow_angle": 173.59765625,
+    "shoulder_tilt": 87.79414367675781,
+    "wrist_diff": 21.84716796875
+  },
+  {
+    "timestamp": 1745201904.800856,
+    "back_angle": 66.66786193847656,
+    "knee_angle": 88.05560302734375,
+    "elbow_angle": 173.5492401123047,
+    "shoulder_tilt": 87.89253234863281,
+    "wrist_diff": 23.25274658203125
+  },
+  {
+    "timestamp": 1745201904.8692422,
+    "back_angle": 61.91593551635742,
+    "knee_angle": 79.8280258178711,
+    "elbow_angle": 171.0144805908203,
+    "shoulder_tilt": 90.24935913085938,
+    "wrist_diff": 24.04412841796875
+  },
+  {
+    "timestamp": 1745201904.9394848,
+    "back_angle": 65.791015625,
+    "knee_angle": 79.046630859375,
+    "elbow_angle": 172.83860778808594,
+    "shoulder_tilt": 89.90029907226562,
+    "wrist_diff": 14.6141357421875
+  },
+  {
+    "timestamp": 1745201905.00598,
+    "back_angle": 69.33900451660156,
+    "knee_angle": 76.61644744873047,
+    "elbow_angle": 173.5489044189453,
+    "shoulder_tilt": 94.67756652832031,
+    "wrist_diff": 17.27166748046875
+  },
+  {
+    "timestamp": 1745201905.069917,
+    "back_angle": 65.59870147705078,
+    "knee_angle": 68.97740936279297,
+    "elbow_angle": 177.71124267578125,
+    "shoulder_tilt": 97.7769775390625,
+    "wrist_diff": 13.16680908203125
+  },
+  {
+    "timestamp": 1745201905.1407979,
+    "back_angle": 67.33441925048828,
+    "knee_angle": 68.37498474121094,
+    "elbow_angle": 178.40257263183594,
+    "shoulder_tilt": 100.56615447998047,
+    "wrist_diff": 10.36590576171875
+  },
+  {
+    "timestamp": 1745201905.207459,
+    "back_angle": 76.56338500976562,
+    "knee_angle": 72.22750091552734,
+    "elbow_angle": 172.5826873779297,
+    "shoulder_tilt": 107.54273986816406,
+    "wrist_diff": 3.11737060546875
+  },
+  {
+    "timestamp": 1745201905.271127,
+    "back_angle": 84.75353240966797,
+    "knee_angle": 71.55400848388672,
+    "elbow_angle": 177.3422088623047,
+    "shoulder_tilt": 108.81196594238281,
+    "wrist_diff": 1.03790283203125
+  },
+  {
+    "timestamp": 1745201905.333867,
+    "back_angle": 94.59437561035156,
+    "knee_angle": 68.91287231445312,
+    "elbow_angle": 172.8206329345703,
+    "shoulder_tilt": 109.2948226928711,
+    "wrist_diff": 1.982574462890625
+  },
+  {
+    "timestamp": 1745201905.4016051,
+    "back_angle": 90.98028564453125,
+    "knee_angle": 63.8673210144043,
+    "elbow_angle": 172.4009246826172,
+    "shoulder_tilt": 107.60519409179688,
+    "wrist_diff": 3.4530029296875
+  },
+  {
+    "timestamp": 1745201905.4734771,
+    "back_angle": 92.30863189697266,
+    "knee_angle": 64.96902465820312,
+    "elbow_angle": 170.5941619873047,
+    "shoulder_tilt": 109.05049896240234,
+    "wrist_diff": 4.528106689453125
+  },
+  {
+    "timestamp": 1745201905.546638,
+    "back_angle": 90.63790893554688,
+    "knee_angle": 61.935359954833984,
+    "elbow_angle": 171.081787109375,
+    "shoulder_tilt": 110.51068878173828,
+    "wrist_diff": 3.363739013671875
+  },
+  {
+    "timestamp": 1745201905.606441,
+    "back_angle": 94.56089782714844,
+    "knee_angle": 65.575927734375,
+    "elbow_angle": 171.77149963378906,
+    "shoulder_tilt": 109.11039733886719,
+    "wrist_diff": 1.67413330078125
+  },
+  {
+    "timestamp": 1745201905.6672351,
+    "back_angle": 89.2936782836914,
+    "knee_angle": 64.66363525390625,
+    "elbow_angle": 172.65042114257812,
+    "shoulder_tilt": 105.82743072509766,
+    "wrist_diff": 1.84954833984375
+  },
+  {
+    "timestamp": 1745201905.7391958,
+    "back_angle": 76.34674072265625,
+    "knee_angle": 69.18962860107422,
+    "elbow_angle": 178.18348693847656,
+    "shoulder_tilt": 105.73500061035156,
+    "wrist_diff": 4.036773681640625
+  },
+  {
+    "timestamp": 1745201905.80397,
+    "back_angle": 75.82273864746094,
+    "knee_angle": 75.83271026611328,
+    "elbow_angle": 176.28309631347656,
+    "shoulder_tilt": 104.38076782226562,
+    "wrist_diff": 16.749267578125
+  },
+  {
+    "timestamp": 1745201905.877662,
+    "back_angle": 73.99302673339844,
+    "knee_angle": 77.57884216308594,
+    "elbow_angle": 175.77964782714844,
+    "shoulder_tilt": 100.42695617675781,
+    "wrist_diff": 25.014892578125
+  },
+  {
+    "timestamp": 1745201905.9481442,
+    "back_angle": 68.89265441894531,
+    "knee_angle": 76.95299530029297,
+    "elbow_angle": 176.95545959472656,
+    "shoulder_tilt": 98.08740997314453,
+    "wrist_diff": 39.9453125
+  },
+  {
+    "timestamp": 1745201906.034792,
+    "back_angle": 71.35371398925781,
+    "knee_angle": 83.94469451904297,
+    "elbow_angle": 174.5016632080078,
+    "shoulder_tilt": 92.54557800292969,
+    "wrist_diff": 43.29913330078125
+  },
+  {
+    "timestamp": 1745201906.103134,
+    "back_angle": 70.43444061279297,
+    "knee_angle": 90.4614028930664,
+    "elbow_angle": 174.125,
+    "shoulder_tilt": 89.47295379638672,
+    "wrist_diff": 42.8104248046875
+  },
+  {
+    "timestamp": 1745201906.170839,
+    "back_angle": 74.43135070800781,
+    "knee_angle": 99.11876678466797,
+    "elbow_angle": 178.33726501464844,
+    "shoulder_tilt": 87.65410614013672,
+    "wrist_diff": 39.9609375
+  },
+  {
+    "timestamp": 1745201906.2382138,
+    "back_angle": 73.1059799194336,
+    "knee_angle": 97.7410888671875,
+    "elbow_angle": 177.6602325439453,
+    "shoulder_tilt": 87.88986206054688,
+    "wrist_diff": 36.05712890625
+  },
+  {
+    "timestamp": 1745201906.304115,
+    "back_angle": 74.22354125976562,
+    "knee_angle": 96.92814636230469,
+    "elbow_angle": 178.12850952148438,
+    "shoulder_tilt": 87.91609954833984,
+    "wrist_diff": 37.746337890625
+  },
+  {
+    "timestamp": 1745201906.37026,
+    "back_angle": 74.1966552734375,
+    "knee_angle": 92.65204620361328,
+    "elbow_angle": 177.1280517578125,
+    "shoulder_tilt": 90.65624237060547,
+    "wrist_diff": 37.13818359375
+  },
+  {
+    "timestamp": 1745201906.43556,
+    "back_angle": 67.20804595947266,
+    "knee_angle": 81.78166961669922,
+    "elbow_angle": 174.1501922607422,
+    "shoulder_tilt": 91.10469055175781,
+    "wrist_diff": 30.27154541015625
+  },
+  {
+    "timestamp": 1745201906.5010781,
+    "back_angle": 65.96698760986328,
+    "knee_angle": 75.75845336914062,
+    "elbow_angle": 172.77102661132812,
+    "shoulder_tilt": 91.24935913085938,
+    "wrist_diff": 25.92987060546875
+  },
+  {
+    "timestamp": 1745201906.572216,
+    "back_angle": 65.63322448730469,
+    "knee_angle": 73.94147491455078,
+    "elbow_angle": 171.61122131347656,
+    "shoulder_tilt": 95.99555969238281,
+    "wrist_diff": 9.75494384765625
+  },
+  {
+    "timestamp": 1745201906.640991,
+    "back_angle": 66.02640533447266,
+    "knee_angle": 67.45604705810547,
+    "elbow_angle": 172.0227813720703,
+    "shoulder_tilt": 98.29708099365234,
+    "wrist_diff": 7.22332763671875
+  },
+  {
+    "timestamp": 1745201906.702544,
+    "back_angle": 82.1364974975586,
+    "knee_angle": 80.18852996826172,
+    "elbow_angle": 173.23826599121094,
+    "shoulder_tilt": 99.40021514892578,
+    "wrist_diff": 20.842132568359375
+  },
+  {
+    "timestamp": 1745201906.769351,
+    "back_angle": 89.8681411743164,
+    "knee_angle": 75.78878784179688,
+    "elbow_angle": 172.9305877685547,
+    "shoulder_tilt": 103.1932601928711,
+    "wrist_diff": 5.552978515625
+  },
+  {
+    "timestamp": 1745201906.8374882,
+    "back_angle": 82.10783386230469,
+    "knee_angle": 59.15818405151367,
+    "elbow_angle": 173.16650390625,
+    "shoulder_tilt": 101.83885955810547,
+    "wrist_diff": 1.470062255859375
+  },
+  {
+    "timestamp": 1745201906.907786,
+    "back_angle": 80.85856628417969,
+    "knee_angle": 55.04389572143555,
+    "elbow_angle": 166.0730438232422,
+    "shoulder_tilt": 100.86611938476562,
+    "wrist_diff": 2.171173095703125
+  },
+  {
+    "timestamp": 1745201906.9701738,
+    "back_angle": 93.82556915283203,
+    "knee_angle": 65.07926940917969,
+    "elbow_angle": 159.40206909179688,
+    "shoulder_tilt": 101.20535278320312,
+    "wrist_diff": 11.715484619140625
+  },
+  {
+    "timestamp": 1745201907.04194,
+    "back_angle": 80.86952209472656,
+    "knee_angle": 65.08660125732422,
+    "elbow_angle": 143.63302612304688,
+    "shoulder_tilt": 103.45433807373047,
+    "wrist_diff": 3.65545654296875
+  },
+  {
+    "timestamp": 1745201907.104786,
+    "back_angle": 87.95005798339844,
+    "knee_angle": 73.22883605957031,
+    "elbow_angle": 164.6105499267578,
+    "shoulder_tilt": 104.76615142822266,
+    "wrist_diff": 3.09844970703125
+  },
+  {
+    "timestamp": 1745201907.171788,
+    "back_angle": 70.71846008300781,
+    "knee_angle": 64.68688201904297,
+    "elbow_angle": 176.767578125,
+    "shoulder_tilt": 101.32424926757812,
+    "wrist_diff": 19.594390869140625
+  },
+  {
+    "timestamp": 1745201907.2366421,
+    "back_angle": 92.59825897216797,
+    "knee_angle": 85.26285552978516,
+    "elbow_angle": 173.69760131835938,
+    "shoulder_tilt": 103.251220703125,
+    "wrist_diff": 45.157989501953125
+  },
+  {
+    "timestamp": 1745201907.304551,
+    "back_angle": 77.67745971679688,
+    "knee_angle": 79.5490951538086,
+    "elbow_angle": 177.48687744140625,
+    "shoulder_tilt": 100.47911071777344,
+    "wrist_diff": 21.87078857421875
+  },
+  {
+    "timestamp": 1745201907.369696,
+    "back_angle": 84.03250122070312,
+    "knee_angle": 89.13726043701172,
+    "elbow_angle": 176.1405487060547,
+    "shoulder_tilt": 95.65448760986328,
+    "wrist_diff": 20.65057373046875
+  },
+  {
+    "timestamp": 1745201907.439403,
+    "back_angle": 83.20071411132812,
+    "knee_angle": 93.43235778808594,
+    "elbow_angle": 172.566162109375,
+    "shoulder_tilt": 92.76318359375,
+    "wrist_diff": 35.0096435546875
+  },
+  {
+    "timestamp": 1745201907.5055969,
+    "back_angle": 77.06104278564453,
+    "knee_angle": 91.34819030761719,
+    "elbow_angle": 172.5250244140625,
+    "shoulder_tilt": 90.72447204589844,
+    "wrist_diff": 48.134765625
+  },
+  {
+    "timestamp": 1745201907.572623,
+    "back_angle": 72.68215942382812,
+    "knee_angle": 93.1038818359375,
+    "elbow_angle": 172.12405395507812,
+    "shoulder_tilt": 87.96385955810547,
+    "wrist_diff": 41.831298828125
+  },
+  {
+    "timestamp": 1745201907.636909,
+    "back_angle": 70.95081329345703,
+    "knee_angle": 93.4123306274414,
+    "elbow_angle": 176.39955139160156,
+    "shoulder_tilt": 85.6490707397461,
+    "wrist_diff": 36.60321044921875
+  },
+  {
+    "timestamp": 1745201907.705368,
+    "back_angle": 71.60610961914062,
+    "knee_angle": 94.91947174072266,
+    "elbow_angle": 175.25408935546875,
+    "shoulder_tilt": 85.10717010498047,
+    "wrist_diff": 38.2060546875
+  },
+  {
+    "timestamp": 1745201907.770978,
+    "back_angle": 72.50335693359375,
+    "knee_angle": 95.16741180419922,
+    "elbow_angle": 176.777587890625,
+    "shoulder_tilt": 84.23419952392578,
+    "wrist_diff": 34.05316162109375
+  },
+  {
+    "timestamp": 1745201907.836292,
+    "back_angle": 74.32376861572266,
+    "knee_angle": 95.42106628417969,
+    "elbow_angle": 175.4302978515625,
+    "shoulder_tilt": 84.47840118408203,
+    "wrist_diff": 33.6156005859375
+  },
+  {
+    "timestamp": 1745201907.9020858,
+    "back_angle": 80.69532012939453,
+    "knee_angle": 104.93144989013672,
+    "elbow_angle": 177.7690887451172,
+    "shoulder_tilt": 86.0263671875,
+    "wrist_diff": 38.66204833984375
+  },
+  {
+    "timestamp": 1745201907.9731488,
+    "back_angle": 79.7728500366211,
+    "knee_angle": 106.14449310302734,
+    "elbow_angle": 178.11912536621094,
+    "shoulder_tilt": 86.1313247680664,
+    "wrist_diff": 34.54864501953125
+  },
+  {
+    "timestamp": 1745201908.035423,
+    "back_angle": 79.80012512207031,
+    "knee_angle": 106.72509765625,
+    "elbow_angle": 179.56613159179688,
+    "shoulder_tilt": 84.43894958496094,
+    "wrist_diff": 33.21331787109375
+  },
+  {
+    "timestamp": 1745201908.1056361,
+    "back_angle": 77.72860717773438,
+    "knee_angle": 104.9273681640625,
+    "elbow_angle": 178.132080078125,
+    "shoulder_tilt": 85.0488510131836,
+    "wrist_diff": 36.72796630859375
+  },
+  {
+    "timestamp": 1745201908.172273,
+    "back_angle": 75.205810546875,
+    "knee_angle": 102.0400619506836,
+    "elbow_angle": 179.31556701660156,
+    "shoulder_tilt": 85.1712875366211,
+    "wrist_diff": 36.73486328125
+  },
+  {
+    "timestamp": 1745201908.280683,
+    "back_angle": 75.03509521484375,
+    "knee_angle": 102.23396301269531,
+    "elbow_angle": 179.2645721435547,
+    "shoulder_tilt": 87.88536834716797,
+    "wrist_diff": 36.19537353515625
+  },
+  {
+    "timestamp": 1745201908.367167,
+    "back_angle": 73.7355728149414,
+    "knee_angle": 100.74971008300781,
+    "elbow_angle": 179.55897521972656,
+    "shoulder_tilt": 87.298095703125,
+    "wrist_diff": 27.4251708984375
+  },
+  {
+    "timestamp": 1745201908.457033,
+    "back_angle": 75.0083236694336,
+    "knee_angle": 70.85210418701172,
+    "elbow_angle": 175.77719116210938,
+    "shoulder_tilt": 96.66936492919922,
+    "wrist_diff": 18.3690185546875
+  },
+  {
+    "timestamp": 1745201908.5697,
+    "back_angle": 81.38838195800781,
+    "knee_angle": 77.5217514038086,
+    "elbow_angle": 173.75543212890625,
+    "shoulder_tilt": 102.71776580810547,
+    "wrist_diff": 20.122894287109375
+  },
+  {
+    "timestamp": 1745201908.6536388,
+    "back_angle": 81.05000305175781,
+    "knee_angle": 65.51747131347656,
+    "elbow_angle": 168.7998046875,
+    "shoulder_tilt": 99.40958404541016,
+    "wrist_diff": 41.746124267578125
+  },
+  {
+    "timestamp": 1745201908.748831,
+    "back_angle": 86.62720489501953,
+    "knee_angle": 66.78060913085938,
+    "elbow_angle": 174.5304412841797,
+    "shoulder_tilt": 104.56778717041016,
+    "wrist_diff": 11.98504638671875
+  },
+  {
+    "timestamp": 1745201908.8485289,
+    "back_angle": 93.15434265136719,
+    "knee_angle": 69.86703491210938,
+    "elbow_angle": 173.65740966796875,
+    "shoulder_tilt": 103.1590805053711,
+    "wrist_diff": 7.96734619140625
+  },
+  {
+    "timestamp": 1745201908.9438772,
+    "back_angle": 100.87390899658203,
+    "knee_angle": 76.28851318359375,
+    "elbow_angle": 162.27737426757812,
+    "shoulder_tilt": 101.45227813720703,
+    "wrist_diff": 1.09368896484375
+  },
+  {
+    "timestamp": 1745201909.010049,
+    "back_angle": 84.59010314941406,
+    "knee_angle": 71.17684173583984,
+    "elbow_angle": 170.03433227539062,
+    "shoulder_tilt": 100.76754760742188,
+    "wrist_diff": 2.7493896484375
+  },
+  {
+    "timestamp": 1745201909.076638,
+    "back_angle": 85.62322998046875,
+    "knee_angle": 76.99537658691406,
+    "elbow_angle": 25.473888397216797,
+    "shoulder_tilt": 101.55339050292969,
+    "wrist_diff": 9.551727294921875
+  },
+  {
+    "timestamp": 1745201909.143255,
+    "back_angle": 80.14595794677734,
+    "knee_angle": 75.48848724365234,
+    "elbow_angle": 167.12979125976562,
+    "shoulder_tilt": 96.40452575683594,
+    "wrist_diff": 3.4130859375
+  },
+  {
+    "timestamp": 1745201909.216737,
+    "back_angle": 87.33946990966797,
+    "knee_angle": 82.24227142333984,
+    "elbow_angle": 173.42202758789062,
+    "shoulder_tilt": 97.03018951416016,
+    "wrist_diff": 7.347198486328125
+  },
+  {
+    "timestamp": 1745201909.3117561,
+    "back_angle": 68.30221557617188,
+    "knee_angle": 75.99571990966797,
+    "elbow_angle": 173.21865844726562,
+    "shoulder_tilt": 96.30838012695312,
+    "wrist_diff": 25.34222412109375
+  },
+  {
+    "timestamp": 1745201909.37728,
+    "back_angle": 67.59034729003906,
+    "knee_angle": 80.14024353027344,
+    "elbow_angle": 172.69960021972656,
+    "shoulder_tilt": 91.18022155761719,
+    "wrist_diff": 10.11773681640625
+  },
+  {
+    "timestamp": 1745201909.44135,
+    "back_angle": 68.16917419433594,
+    "knee_angle": 83.57482147216797,
+    "elbow_angle": 176.5812530517578,
+    "shoulder_tilt": 89.1795654296875,
+    "wrist_diff": 16.59185791015625
+  },
+  {
+    "timestamp": 1745201909.508503,
+    "back_angle": 56.868473052978516,
+    "knee_angle": 78.66331481933594,
+    "elbow_angle": 172.80726623535156,
+    "shoulder_tilt": 86.3073959350586,
+    "wrist_diff": 11.91033935546875
+  },
+  {
+    "timestamp": 1745201909.573945,
+    "back_angle": 59.05575942993164,
+    "knee_angle": 79.13426971435547,
+    "elbow_angle": 170.8098602294922,
+    "shoulder_tilt": 86.52930450439453,
+    "wrist_diff": 16.39501953125
+  },
+  {
+    "timestamp": 1745201909.640734,
+    "back_angle": 56.99002456665039,
+    "knee_angle": 76.9784927368164,
+    "elbow_angle": 170.7506561279297,
+    "shoulder_tilt": 87.2824478149414,
+    "wrist_diff": 20.015380859375
+  },
+  {
+    "timestamp": 1745201909.706843,
+    "back_angle": 62.14558792114258,
+    "knee_angle": 85.40269470214844,
+    "elbow_angle": 171.12026977539062,
+    "shoulder_tilt": 88.7872314453125,
+    "wrist_diff": 13.25372314453125
+  },
+  {
+    "timestamp": 1745201909.779249,
+    "back_angle": 63.19304275512695,
+    "knee_angle": 77.0860366821289,
+    "elbow_angle": 173.95654296875,
+    "shoulder_tilt": 87.4422836303711,
+    "wrist_diff": 10.87017822265625
+  },
+  {
+    "timestamp": 1745201909.837964,
+    "back_angle": 61.87239074707031,
+    "knee_angle": 67.9767837524414,
+    "elbow_angle": 177.25924682617188,
+    "shoulder_tilt": 91.74050903320312,
+    "wrist_diff": 1.7926025390625
+  },
+  {
+    "timestamp": 1745201909.906997,
+    "back_angle": 69.67326354980469,
+    "knee_angle": 68.51856231689453,
+    "elbow_angle": 174.63841247558594,
+    "shoulder_tilt": 98.4203109741211,
+    "wrist_diff": 21.99908447265625
+  },
+  {
+    "timestamp": 1745201909.975162,
+    "back_angle": 68.14437103271484,
+    "knee_angle": 66.48925018310547,
+    "elbow_angle": 174.0276336669922,
+    "shoulder_tilt": 100.0852279663086,
+    "wrist_diff": 11.438262939453125
+  },
+  {
+    "timestamp": 1745201910.0378392,
+    "back_angle": 83.7022476196289,
+    "knee_angle": 73.17874145507812,
+    "elbow_angle": 177.14808654785156,
+    "shoulder_tilt": 107.42860412597656,
+    "wrist_diff": 12.10919189453125
+  },
+  {
+    "timestamp": 1745201910.106666,
+    "back_angle": 83.95374298095703,
+    "knee_angle": 67.59622192382812,
+    "elbow_angle": 169.8338623046875,
+    "shoulder_tilt": 105.27613067626953,
+    "wrist_diff": 8.5328369140625
+  },
+  {
+    "timestamp": 1745201910.171968,
+    "back_angle": 83.26217651367188,
+    "knee_angle": 63.68921661376953,
+    "elbow_angle": 175.102783203125,
+    "shoulder_tilt": 103.45520782470703,
+    "wrist_diff": 3.96405029296875
+  },
+  {
+    "timestamp": 1745201910.245507,
+    "back_angle": 88.30701446533203,
+    "knee_angle": 64.58727264404297,
+    "elbow_angle": 172.09608459472656,
+    "shoulder_tilt": 104.03687286376953,
+    "wrist_diff": 2.39532470703125
+  },
+  {
+    "timestamp": 1745201910.31106,
+    "back_angle": 90.27638244628906,
+    "knee_angle": 65.82073974609375,
+    "elbow_angle": 172.64309692382812,
+    "shoulder_tilt": 108.33924102783203,
+    "wrist_diff": 5.602294921875
+  },
+  {
+    "timestamp": 1745201910.3756921,
+    "back_angle": 85.53142547607422,
+    "knee_angle": 60.85771942138672,
+    "elbow_angle": 178.8539581298828,
+    "shoulder_tilt": 106.0853271484375,
+    "wrist_diff": 4.9232177734375
+  },
+  {
+    "timestamp": 1745201910.439075,
+    "back_angle": 82.88359832763672,
+    "knee_angle": 60.556522369384766,
+    "elbow_angle": 179.6556396484375,
+    "shoulder_tilt": 105.13285064697266,
+    "wrist_diff": 6.79205322265625
+  },
+  {
+    "timestamp": 1745201910.505839,
+    "back_angle": 83.71630859375,
+    "knee_angle": 65.04090118408203,
+    "elbow_angle": 174.0271453857422,
+    "shoulder_tilt": 104.16280364990234,
+    "wrist_diff": 6.85693359375
+  },
+  {
+    "timestamp": 1745201910.570849,
+    "back_angle": 76.74571228027344,
+    "knee_angle": 63.3694953918457,
+    "elbow_angle": 173.7303924560547,
+    "shoulder_tilt": 105.93719482421875,
+    "wrist_diff": 8.636993408203125
+  },
+  {
+    "timestamp": 1745201910.640244,
+    "back_angle": 80.73404693603516,
+    "knee_angle": 74.42575073242188,
+    "elbow_angle": 176.37440490722656,
+    "shoulder_tilt": 104.69969940185547,
+    "wrist_diff": 24.121185302734375
+  },
+  {
+    "timestamp": 1745201910.7072582,
+    "back_angle": 77.5631103515625,
+    "knee_angle": 77.45899963378906,
+    "elbow_angle": 179.27772521972656,
+    "shoulder_tilt": 100.11100006103516,
+    "wrist_diff": 26.36102294921875
+  },
+  {
+    "timestamp": 1745201910.771608,
+    "back_angle": 76.47653198242188,
+    "knee_angle": 83.18093872070312,
+    "elbow_angle": 175.92935180664062,
+    "shoulder_tilt": 98.7383804321289,
+    "wrist_diff": 34.616943359375
+  },
+  {
+    "timestamp": 1745201910.843484,
+    "back_angle": 77.09608459472656,
+    "knee_angle": 91.88690948486328,
+    "elbow_angle": 173.02963256835938,
+    "shoulder_tilt": 92.81912231445312,
+    "wrist_diff": 35.81939697265625
+  },
+  {
+    "timestamp": 1745201910.92122,
+    "back_angle": 74.62358093261719,
+    "knee_angle": 97.73683166503906,
+    "elbow_angle": 172.97418212890625,
+    "shoulder_tilt": 89.80519104003906,
+    "wrist_diff": 36.1309814453125
+  },
+  {
+    "timestamp": 1745201911.02427,
+    "back_angle": 75.99024200439453,
+    "knee_angle": 99.03857421875,
+    "elbow_angle": 174.57803344726562,
+    "shoulder_tilt": 87.64730834960938,
+    "wrist_diff": 43.63385009765625
+  },
+  {
+    "timestamp": 1745201911.1057332,
+    "back_angle": 69.50690460205078,
+    "knee_angle": 93.7142562866211,
+    "elbow_angle": 172.55438232421875,
+    "shoulder_tilt": 86.89554595947266,
+    "wrist_diff": 42.0196533203125
+  },
+  {
+    "timestamp": 1745201911.17613,
+    "back_angle": 69.57208251953125,
+    "knee_angle": 90.62503051757812,
+    "elbow_angle": 173.23495483398438,
+    "shoulder_tilt": 88.29603576660156,
+    "wrist_diff": 39.50836181640625
+  },
+  {
+    "timestamp": 1745201911.242013,
+    "back_angle": 72.29491424560547,
+    "knee_angle": 90.27840423583984,
+    "elbow_angle": 171.7836151123047,
+    "shoulder_tilt": 86.88020324707031,
+    "wrist_diff": 32.61676025390625
+  },
+  {
+    "timestamp": 1745201911.3057861,
+    "back_angle": 62.170310974121094,
+    "knee_angle": 68.55647277832031,
+    "elbow_angle": 175.31971740722656,
+    "shoulder_tilt": 89.83737182617188,
+    "wrist_diff": 26.08203125
+  },
+  {
+    "timestamp": 1745201911.372465,
+    "back_angle": 60.990089416503906,
+    "knee_angle": 64.10059356689453,
+    "elbow_angle": 172.99368286132812,
+    "shoulder_tilt": 91.70571899414062,
+    "wrist_diff": 7.73529052734375
+  },
+  {
+    "timestamp": 1745201911.439808,
+    "back_angle": 64.5073471069336,
+    "knee_angle": 66.4944839477539,
+    "elbow_angle": 174.84869384765625,
+    "shoulder_tilt": 95.15845489501953,
+    "wrist_diff": 24.8414306640625
+  },
+  {
+    "timestamp": 1745201911.507005,
+    "back_angle": 83.56494903564453,
+    "knee_angle": 80.65888977050781,
+    "elbow_angle": 172.32008361816406,
+    "shoulder_tilt": 99.6463623046875,
+    "wrist_diff": 19.39910888671875
+  },
+  {
+    "timestamp": 1745201911.574028,
+    "back_angle": 78.88561248779297,
+    "knee_angle": 66.88590240478516,
+    "elbow_angle": 164.90980529785156,
+    "shoulder_tilt": 100.45897674560547,
+    "wrist_diff": 29.619781494140625
+  },
+  {
+    "timestamp": 1745201911.642271,
+    "back_angle": 91.15502166748047,
+    "knee_angle": 68.15896606445312,
+    "elbow_angle": 157.40142822265625,
+    "shoulder_tilt": 104.77948760986328,
+    "wrist_diff": 0.41827392578125
+  },
+  {
+    "timestamp": 1745201911.706468,
+    "back_angle": 99.6925048828125,
+    "knee_angle": 71.8102798461914,
+    "elbow_angle": 161.32867431640625,
+    "shoulder_tilt": 105.30009460449219,
+    "wrist_diff": 0.046600341796875
+  },
+  {
+    "timestamp": 1745201911.774314,
+    "back_angle": 92.33011627197266,
+    "knee_angle": 65.0069580078125,
+    "elbow_angle": 156.6393585205078,
+    "shoulder_tilt": 106.18781280517578,
+    "wrist_diff": 15.83660888671875
+  },
+  {
+    "timestamp": 1745201911.838677,
+    "back_angle": 95.87470245361328,
+    "knee_angle": 70.13578033447266,
+    "elbow_angle": 160.43312072753906,
+    "shoulder_tilt": 105.50812530517578,
+    "wrist_diff": 13.59521484375
+  },
+  {
+    "timestamp": 1745201911.90974,
+    "back_angle": 89.74128723144531,
+    "knee_angle": 73.81196594238281,
+    "elbow_angle": 165.13548278808594,
+    "shoulder_tilt": 106.1343765258789,
+    "wrist_diff": 5.55426025390625
+  },
+  {
+    "timestamp": 1745201911.9721391,
+    "back_angle": 80.40550994873047,
+    "knee_angle": 75.36784362792969,
+    "elbow_angle": 161.16976928710938,
+    "shoulder_tilt": 99.9455795288086,
+    "wrist_diff": 35.24359130859375
+  },
+  {
+    "timestamp": 1745201912.040834,
+    "back_angle": 95.95832061767578,
+    "knee_angle": 84.21847534179688,
+    "elbow_angle": 170.80621337890625,
+    "shoulder_tilt": 104.96378326416016,
+    "wrist_diff": 48.88525390625
+  },
+  {
+    "timestamp": 1745201912.1035578,
+    "back_angle": 80.72312927246094,
+    "knee_angle": 77.48400115966797,
+    "elbow_angle": 179.19813537597656,
+    "shoulder_tilt": 102.10902404785156,
+    "wrist_diff": 26.178131103515625
+  },
+  {
+    "timestamp": 1745201912.174311,
+    "back_angle": 81.89486694335938,
+    "knee_angle": 85.4800796508789,
+    "elbow_angle": 177.6873321533203,
+    "shoulder_tilt": 96.49752044677734,
+    "wrist_diff": 21.38726806640625
+  },
+  {
+    "timestamp": 1745201912.2424672,
+    "back_angle": 82.75846099853516,
+    "knee_angle": 92.08326721191406,
+    "elbow_angle": 176.5521697998047,
+    "shoulder_tilt": 95.14228820800781,
+    "wrist_diff": 31.99383544921875
+  },
+  {
+    "timestamp": 1745201912.3062232,
+    "back_angle": 81.01869201660156,
+    "knee_angle": 94.7851333618164,
+    "elbow_angle": 175.6367645263672,
+    "shoulder_tilt": 92.56815338134766,
+    "wrist_diff": 34.06390380859375
+  },
+  {
+    "timestamp": 1745201912.372094,
+    "back_angle": 80.09547424316406,
+    "knee_angle": 96.61894989013672,
+    "elbow_angle": 172.23451232910156,
+    "shoulder_tilt": 89.26048278808594,
+    "wrist_diff": 46.3017578125
+  },
+  {
+    "timestamp": 1745201912.438928,
+    "back_angle": 77.05554962158203,
+    "knee_angle": 100.57828521728516,
+    "elbow_angle": 174.3930206298828,
+    "shoulder_tilt": 86.18712615966797,
+    "wrist_diff": 42.41552734375
+  },
+  {
+    "timestamp": 1745201912.5085351,
+    "back_angle": 75.27657318115234,
+    "knee_angle": 99.5081787109375,
+    "elbow_angle": 174.75486755371094,
+    "shoulder_tilt": 85.50146484375,
+    "wrist_diff": 36.92022705078125
+  },
+  {
+    "timestamp": 1745201912.5694091,
+    "back_angle": 73.9321517944336,
+    "knee_angle": 96.64378356933594,
+    "elbow_angle": 175.78350830078125,
+    "shoulder_tilt": 85.14242553710938,
+    "wrist_diff": 36.08673095703125
+  },
+  {
+    "timestamp": 1745201912.639727,
+    "back_angle": 83.52039337158203,
+    "knee_angle": 109.86904907226562,
+    "elbow_angle": 178.7917938232422,
+    "shoulder_tilt": 84.979248046875,
+    "wrist_diff": 37.3203125
+  },
+  {
+    "timestamp": 1745201912.708422,
+    "back_angle": 79.27678680419922,
+    "knee_angle": 104.9800796508789,
+    "elbow_angle": 177.7615509033203,
+    "shoulder_tilt": 85.66162109375,
+    "wrist_diff": 42.4381103515625
+  },
+  {
+    "timestamp": 1745201912.7702038,
+    "back_angle": 80.7088623046875,
+    "knee_angle": 104.56742095947266,
+    "elbow_angle": 176.52322387695312,
+    "shoulder_tilt": 86.08299255371094,
+    "wrist_diff": 37.76800537109375
+  },
+  {
+    "timestamp": 1745201912.840605,
+    "back_angle": 75.130126953125,
+    "knee_angle": 99.27291870117188,
+    "elbow_angle": 175.1243133544922,
+    "shoulder_tilt": 85.43778991699219,
+    "wrist_diff": 34.8466796875
+  },
+  {
+    "timestamp": 1745201912.905875,
+    "back_angle": 75.8026351928711,
+    "knee_angle": 101.84783935546875,
+    "elbow_angle": 174.304443359375,
+    "shoulder_tilt": 84.58904266357422,
+    "wrist_diff": 32.41473388671875
+  },
+  {
+    "timestamp": 1745201912.973639,
+    "back_angle": 77.81290435791016,
+    "knee_angle": 104.90194702148438,
+    "elbow_angle": 174.43569946289062,
+    "shoulder_tilt": 84.5873031616211,
+    "wrist_diff": 37.64447021484375
+  },
+  {
+    "timestamp": 1745201913.038517,
+    "back_angle": 76.15994262695312,
+    "knee_angle": 101.4364242553711,
+    "elbow_angle": 176.78939819335938,
+    "shoulder_tilt": 85.53726196289062,
+    "wrist_diff": 37.59686279296875
+  },
+  {
+    "timestamp": 1745201913.106139,
+    "back_angle": 73.91262817382812,
+    "knee_angle": 98.18179321289062,
+    "elbow_angle": 174.2899169921875,
+    "shoulder_tilt": 85.86624145507812,
+    "wrist_diff": 37.62554931640625
+  },
+  {
+    "timestamp": 1745201913.172909,
+    "back_angle": 71.42542266845703,
+    "knee_angle": 94.86480712890625,
+    "elbow_angle": 174.0504913330078,
+    "shoulder_tilt": 86.27377319335938,
+    "wrist_diff": 37.64752197265625
+  },
+  {
+    "timestamp": 1745201913.242677,
+    "back_angle": 72.18904113769531,
+    "knee_angle": 66.47647857666016,
+    "elbow_angle": 172.6613006591797,
+    "shoulder_tilt": 97.95317077636719,
+    "wrist_diff": 28.029022216796875
+  },
+  {
+    "timestamp": 1745201913.305748,
+    "back_angle": 70.25376892089844,
+    "knee_angle": 66.66563415527344,
+    "elbow_angle": 172.92750549316406,
+    "shoulder_tilt": 101.31720733642578,
+    "wrist_diff": 27.53369140625
+  },
+  {
+    "timestamp": 1745201913.3057559,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201913.375294,
+    "back_angle": 76.81094360351562,
+    "knee_angle": 68.26365661621094,
+    "elbow_angle": 173.01083374023438,
+    "shoulder_tilt": 100.51038360595703,
+    "wrist_diff": 30.1812744140625
+  },
+  {
+    "timestamp": 1745201913.375299,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201913.441024,
+    "back_angle": 82.38592529296875,
+    "knee_angle": 75.49966430664062,
+    "elbow_angle": 170.6959228515625,
+    "shoulder_tilt": 102.87222290039062,
+    "wrist_diff": 30.929412841796875
+  },
+  {
+    "timestamp": 1745201913.441039,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 30.78546142578125,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201913.5085719,
+    "back_angle": 92.76959991455078,
+    "knee_angle": 79.3267593383789,
+    "elbow_angle": 170.87020874023438,
+    "shoulder_tilt": 105.39698028564453,
+    "wrist_diff": 28.737335205078125
+  },
+  {
+    "timestamp": 1745201913.508579,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201913.572861,
+    "back_angle": 84.77543640136719,
+    "knee_angle": 69.51580047607422,
+    "elbow_angle": 178.88546752929688,
+    "shoulder_tilt": 106.6242446899414,
+    "wrist_diff": 22.29754638671875
+  },
+  {
+    "timestamp": 1745201913.572868,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201913.6391292,
+    "back_angle": 85.39732360839844,
+    "knee_angle": 68.60346221923828,
+    "elbow_angle": 175.73280334472656,
+    "shoulder_tilt": 103.9788818359375,
+    "wrist_diff": 30.357666015625
+  },
+  {
+    "timestamp": 1745201913.639144,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 31.606897354125977,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201913.7225668,
+    "back_angle": 84.6116714477539,
+    "knee_angle": 69.34951782226562,
+    "elbow_angle": 172.7522735595703,
+    "shoulder_tilt": 106.21287536621094,
+    "wrist_diff": 13.890289306640625
+  },
+  {
+    "timestamp": 1745201913.722574,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201913.807894,
+    "back_angle": 87.89572143554688,
+    "knee_angle": 72.74797821044922,
+    "elbow_angle": 162.1446533203125,
+    "shoulder_tilt": 103.07193756103516,
+    "wrist_diff": 10.84307861328125
+  },
+  {
+    "timestamp": 1745201913.8079,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201913.872909,
+    "back_angle": 93.62570190429688,
+    "knee_angle": 80.65923309326172,
+    "elbow_angle": 159.2540740966797,
+    "shoulder_tilt": 99.2308120727539,
+    "wrist_diff": 9.183013916015625
+  },
+  {
+    "timestamp": 1745201913.872916,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201913.944468,
+    "back_angle": 84.85521697998047,
+    "knee_angle": 76.87673950195312,
+    "elbow_angle": 23.322965621948242,
+    "shoulder_tilt": 102.77236938476562,
+    "wrist_diff": 16.458587646484375
+  },
+  {
+    "timestamp": 1745201913.9444742,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201914.0087192,
+    "back_angle": 78.39839935302734,
+    "knee_angle": 77.69170379638672,
+    "elbow_angle": 160.90536499023438,
+    "shoulder_tilt": 101.12920379638672,
+    "wrist_diff": 32.270233154296875
+  },
+  {
+    "timestamp": 1745201914.0087261,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201914.07286,
+    "back_angle": 77.57640075683594,
+    "knee_angle": 78.27906799316406,
+    "elbow_angle": 175.32125854492188,
+    "shoulder_tilt": 101.42375183105469,
+    "wrist_diff": 27.38140869140625
+  },
+  {
+    "timestamp": 1745201914.072893,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201914.1405609,
+    "back_angle": 72.16606903076172,
+    "knee_angle": 76.72784423828125,
+    "elbow_angle": 174.052001953125,
+    "shoulder_tilt": 96.22886657714844,
+    "wrist_diff": 31.614166259765625
+  },
+  {
+    "timestamp": 1745201914.140578,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201914.2128792,
+    "back_angle": 69.2333984375,
+    "knee_angle": 78.78993225097656,
+    "elbow_angle": 175.85592651367188,
+    "shoulder_tilt": 89.7847671508789,
+    "wrist_diff": 10.254150390625
+  },
+  {
+    "timestamp": 1745201914.212885,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201914.273056,
+    "back_angle": 64.4914321899414,
+    "knee_angle": 78.95305633544922,
+    "elbow_angle": 174.03280639648438,
+    "shoulder_tilt": 87.0312728881836,
+    "wrist_diff": 9.92584228515625
+  },
+  {
+    "timestamp": 1745201914.27307,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 30.471097946166992,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201914.344455,
+    "back_angle": 58.18582534790039,
+    "knee_angle": 77.11521911621094,
+    "elbow_angle": 169.93978881835938,
+    "shoulder_tilt": 85.52986145019531,
+    "wrist_diff": 16.6085205078125
+  },
+  {
+    "timestamp": 1745201914.34447,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 31.03574562072754,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201914.407827,
+    "back_angle": 55.993839263916016,
+    "knee_angle": 76.37347412109375,
+    "elbow_angle": 168.01922607421875,
+    "shoulder_tilt": 85.7371826171875,
+    "wrist_diff": 19.35296630859375
+  },
+  {
+    "timestamp": 1745201914.4078422,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 30.838096618652344,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201914.474447,
+    "back_angle": 63.18511962890625,
+    "knee_angle": 83.939208984375,
+    "elbow_angle": 172.24119567871094,
+    "shoulder_tilt": 87.51337432861328,
+    "wrist_diff": 16.5506591796875
+  },
+  {
+    "timestamp": 1745201914.474452,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201914.540631,
+    "back_angle": 59.607112884521484,
+    "knee_angle": 74.9887466430664,
+    "elbow_angle": 175.5961151123047,
+    "shoulder_tilt": 86.85254669189453,
+    "wrist_diff": 7.86456298828125
+  },
+  {
+    "timestamp": 1745201914.5406451,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 30.63463020324707,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201914.606807,
+    "back_angle": 58.476749420166016,
+    "knee_angle": 66.73197937011719,
+    "elbow_angle": 175.0279083251953,
+    "shoulder_tilt": 88.1919174194336,
+    "wrist_diff": 8.1949462890625
+  },
+  {
+    "timestamp": 1745201914.6068218,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 30.56959342956543,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201914.674674,
+    "back_angle": 71.41373443603516,
+    "knee_angle": 75.49909973144531,
+    "elbow_angle": 179.60581970214844,
+    "shoulder_tilt": 92.89496612548828,
+    "wrist_diff": 14.54669189453125
+  },
+  {
+    "timestamp": 1745201914.741639,
+    "back_angle": 71.87816619873047,
+    "knee_angle": 71.21519470214844,
+    "elbow_angle": 179.77882385253906,
+    "shoulder_tilt": 95.89583587646484,
+    "wrist_diff": 10.197723388671875
+  },
+  {
+    "timestamp": 1745201914.8105001,
+    "back_angle": 66.747314453125,
+    "knee_angle": 69.3287353515625,
+    "elbow_angle": 174.89820861816406,
+    "shoulder_tilt": 103.9634017944336,
+    "wrist_diff": 8.560943603515625
+  },
+  {
+    "timestamp": 1745201914.8734238,
+    "back_angle": 75.65390014648438,
+    "knee_angle": 69.81909942626953,
+    "elbow_angle": 174.0062713623047,
+    "shoulder_tilt": 104.67778015136719,
+    "wrist_diff": 13.908355712890625
+  },
+  {
+    "timestamp": 1745201914.873442,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201914.942624,
+    "back_angle": 78.99706268310547,
+    "knee_angle": 62.734004974365234,
+    "elbow_angle": 169.8309783935547,
+    "shoulder_tilt": 104.7728042602539,
+    "wrist_diff": 16.65032958984375
+  },
+  {
+    "timestamp": 1745201914.942629,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201915.010933,
+    "back_angle": 77.14866638183594,
+    "knee_angle": 62.93857192993164,
+    "elbow_angle": 178.39524841308594,
+    "shoulder_tilt": 104.62590789794922,
+    "wrist_diff": 5.287994384765625
+  },
+  {
+    "timestamp": 1745201915.0109382,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201915.078186,
+    "back_angle": 87.42668151855469,
+    "knee_angle": 63.2878532409668,
+    "elbow_angle": 172.87744140625,
+    "shoulder_tilt": 106.81392669677734,
+    "wrist_diff": 12.434112548828125
+  },
+  {
+    "timestamp": 1745201915.0781922,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201915.144292,
+    "back_angle": 85.34092712402344,
+    "knee_angle": 60.25132751464844,
+    "elbow_angle": 171.85910034179688,
+    "shoulder_tilt": 106.74303436279297,
+    "wrist_diff": 13.14312744140625
+  },
+  {
+    "timestamp": 1745201915.144298,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201915.234581,
+    "back_angle": 84.58856964111328,
+    "knee_angle": 59.57046890258789,
+    "elbow_angle": 174.85256958007812,
+    "shoulder_tilt": 107.3074722290039,
+    "wrist_diff": 5.9853515625
+  },
+  {
+    "timestamp": 1745201915.234587,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201915.3084328,
+    "back_angle": 82.77461242675781,
+    "knee_angle": 60.19043731689453,
+    "elbow_angle": 171.60324096679688,
+    "shoulder_tilt": 105.76502227783203,
+    "wrist_diff": 16.084869384765625
+  },
+  {
+    "timestamp": 1745201915.308439,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201915.3776221,
+    "back_angle": 72.84673309326172,
+    "knee_angle": 58.51814270019531,
+    "elbow_angle": 168.49600219726562,
+    "shoulder_tilt": 103.5482177734375,
+    "wrist_diff": 1.508514404296875
+  },
+  {
+    "timestamp": 1745201915.377627,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201915.441458,
+    "back_angle": 77.51602172851562,
+    "knee_angle": 67.25733947753906,
+    "elbow_angle": 176.36642456054688,
+    "shoulder_tilt": 104.80191802978516,
+    "wrist_diff": 25.22674560546875
+  },
+  {
+    "timestamp": 1745201915.4414651,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201915.512088,
+    "back_angle": 66.1521987915039,
+    "knee_angle": 65.87632751464844,
+    "elbow_angle": 177.91529846191406,
+    "shoulder_tilt": 101.28291320800781,
+    "wrist_diff": 29.50750732421875
+  },
+  {
+    "timestamp": 1745201915.5121028,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 30.01300048828125,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201915.575853,
+    "back_angle": 76.57605743408203,
+    "knee_angle": 80.5666732788086,
+    "elbow_angle": 177.36410522460938,
+    "shoulder_tilt": 100.91375732421875,
+    "wrist_diff": 30.6505126953125
+  },
+  {
+    "timestamp": 1745201915.575872,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201915.644489,
+    "back_angle": 74.60271453857422,
+    "knee_angle": 78.48796081542969,
+    "elbow_angle": 178.57081604003906,
+    "shoulder_tilt": 92.8631362915039,
+    "wrist_diff": 34.36236572265625
+  },
+  {
+    "timestamp": 1745201915.644496,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201915.7084858,
+    "back_angle": 69.06459045410156,
+    "knee_angle": 82.75200653076172,
+    "elbow_angle": 173.42564392089844,
+    "shoulder_tilt": 88.13736724853516,
+    "wrist_diff": 31.095703125
+  },
+  {
+    "timestamp": 1745201915.708493,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201915.7768629,
+    "back_angle": 72.34884643554688,
+    "knee_angle": 89.4688720703125,
+    "elbow_angle": 168.8713836669922,
+    "shoulder_tilt": 86.021240234375,
+    "wrist_diff": 36.523193359375
+  },
+  {
+    "timestamp": 1745201915.776869,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201915.8399181,
+    "back_angle": 73.22805786132812,
+    "knee_angle": 92.24542999267578,
+    "elbow_angle": 170.60606384277344,
+    "shoulder_tilt": 86.55205535888672,
+    "wrist_diff": 33.9981689453125
+  },
+  {
+    "timestamp": 1745201915.839925,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201915.9097111,
+    "back_angle": 64.77619171142578,
+    "knee_angle": 88.1994400024414,
+    "elbow_angle": 171.87213134765625,
+    "shoulder_tilt": 88.01178741455078,
+    "wrist_diff": 43.01373291015625
+  },
+  {
+    "timestamp": 1745201915.909717,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201915.972578,
+    "back_angle": 62.64884948730469,
+    "knee_angle": 81.91654205322266,
+    "elbow_angle": 169.45053100585938,
+    "shoulder_tilt": 88.43858337402344,
+    "wrist_diff": 38.37811279296875
+  },
+  {
+    "timestamp": 1745201915.972585,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201916.044579,
+    "back_angle": 66.15869903564453,
+    "knee_angle": 85.5216293334961,
+    "elbow_angle": 168.74615478515625,
+    "shoulder_tilt": 88.9219970703125,
+    "wrist_diff": 36.3126220703125
+  },
+  {
+    "timestamp": 1745201916.0445938,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 30.867231369018555,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201916.108795,
+    "back_angle": 62.350074768066406,
+    "knee_angle": 72.8473892211914,
+    "elbow_angle": 174.38177490234375,
+    "shoulder_tilt": 87.9471664428711,
+    "wrist_diff": 23.82025146484375
+  },
+  {
+    "timestamp": 1745201916.108802,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201916.172695,
+    "back_angle": 60.19969177246094,
+    "knee_angle": 65.29827880859375,
+    "elbow_angle": 178.3636016845703,
+    "shoulder_tilt": 90.23343658447266,
+    "wrist_diff": 16.3353271484375
+  },
+  {
+    "timestamp": 1745201916.172701,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201916.241963,
+    "back_angle": 67.3309555053711,
+    "knee_angle": 66.7761001586914,
+    "elbow_angle": 178.5181121826172,
+    "shoulder_tilt": 93.03722381591797,
+    "wrist_diff": 18.966705322265625
+  },
+  {
+    "timestamp": 1745201916.241977,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 30.732505798339844,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201916.310229,
+    "back_angle": 70.20857238769531,
+    "knee_angle": 65.77347564697266,
+    "elbow_angle": 179.2086944580078,
+    "shoulder_tilt": 96.97987365722656,
+    "wrist_diff": 6.208770751953125
+  },
+  {
+    "timestamp": 1745201916.3102348,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201916.3800519,
+    "back_angle": 72.36377716064453,
+    "knee_angle": 66.24052429199219,
+    "elbow_angle": 172.6451416015625,
+    "shoulder_tilt": 100.0688247680664,
+    "wrist_diff": 16.181671142578125
+  },
+  {
+    "timestamp": 1745201916.38006,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201916.443018,
+    "back_angle": 82.76758575439453,
+    "knee_angle": 70.7380599975586,
+    "elbow_angle": 172.92323303222656,
+    "shoulder_tilt": 101.96073913574219,
+    "wrist_diff": 20.8585205078125
+  },
+  {
+    "timestamp": 1745201916.4430249,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201916.512994,
+    "back_angle": 86.92003631591797,
+    "knee_angle": 67.11095428466797,
+    "elbow_angle": 161.36358642578125,
+    "shoulder_tilt": 101.50194549560547,
+    "wrist_diff": 14.17401123046875
+  },
+  {
+    "timestamp": 1745201916.5129988,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201916.57727,
+    "back_angle": 95.74575805664062,
+    "knee_angle": 67.79750061035156,
+    "elbow_angle": 161.57313537597656,
+    "shoulder_tilt": 106.8335952758789,
+    "wrist_diff": 25.92474365234375
+  },
+  {
+    "timestamp": 1745201916.577276,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201916.642621,
+    "back_angle": 83.54566192626953,
+    "knee_angle": 58.895694732666016,
+    "elbow_angle": 166.32188415527344,
+    "shoulder_tilt": 105.8676986694336,
+    "wrist_diff": 30.4761962890625
+  },
+  {
+    "timestamp": 1745201916.642626,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201916.7078469,
+    "back_angle": 103.00640106201172,
+    "knee_angle": 78.04814910888672,
+    "elbow_angle": 164.30917358398438,
+    "shoulder_tilt": 105.90458679199219,
+    "wrist_diff": 18.0311279296875
+  },
+  {
+    "timestamp": 1745201916.707865,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201916.77649,
+    "back_angle": 88.29320526123047,
+    "knee_angle": 76.79966735839844,
+    "elbow_angle": 172.5199432373047,
+    "shoulder_tilt": 102.70280456542969,
+    "wrist_diff": 15.141998291015625
+  },
+  {
+    "timestamp": 1745201916.7764962,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201916.8423722,
+    "back_angle": 86.10856628417969,
+    "knee_angle": 81.2337646484375,
+    "elbow_angle": 178.71929931640625,
+    "shoulder_tilt": 103.67548370361328,
+    "wrist_diff": 28.509613037109375
+  },
+  {
+    "timestamp": 1745201916.84239,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201916.910773,
+    "back_angle": 89.23043060302734,
+    "knee_angle": 87.84891510009766,
+    "elbow_angle": 176.74766540527344,
+    "shoulder_tilt": 101.40338134765625,
+    "wrist_diff": 40.18231201171875
+  },
+  {
+    "timestamp": 1745201916.974005,
+    "back_angle": 83.60176849365234,
+    "knee_angle": 83.54988861083984,
+    "elbow_angle": 173.84036254882812,
+    "shoulder_tilt": 98.9583740234375,
+    "wrist_diff": 35.617645263671875
+  },
+  {
+    "timestamp": 1745201917.046506,
+    "back_angle": 83.99821472167969,
+    "knee_angle": 87.17862701416016,
+    "elbow_angle": 174.1365509033203,
+    "shoulder_tilt": 97.20214080810547,
+    "wrist_diff": 34.177001953125
+  },
+  {
+    "timestamp": 1745201917.0465212,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 32.378448486328125,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201917.108549,
+    "back_angle": 83.49195861816406,
+    "knee_angle": 90.72779846191406,
+    "elbow_angle": 172.12973022460938,
+    "shoulder_tilt": 92.91956329345703,
+    "wrist_diff": 40.52392578125
+  },
+  {
+    "timestamp": 1745201917.108556,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201917.1759439,
+    "back_angle": 83.6925277709961,
+    "knee_angle": 94.29088592529297,
+    "elbow_angle": 172.25396728515625,
+    "shoulder_tilt": 91.18125915527344,
+    "wrist_diff": 42.0050048828125
+  },
+  {
+    "timestamp": 1745201917.17595,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201917.239775,
+    "back_angle": 88.53253173828125,
+    "knee_angle": 106.71257019042969,
+    "elbow_angle": 172.7021026611328,
+    "shoulder_tilt": 87.83340454101562,
+    "wrist_diff": 28.850830078125
+  },
+  {
+    "timestamp": 1745201917.3147671,
+    "back_angle": 98.75240325927734,
+    "knee_angle": 118.6942138671875,
+    "elbow_angle": 175.52113342285156,
+    "shoulder_tilt": 83.86067962646484,
+    "wrist_diff": 37.33612060546875
+  },
+  {
+    "timestamp": 1745201917.372332,
+    "back_angle": 90.90254211425781,
+    "knee_angle": 118.17967224121094,
+    "elbow_angle": 175.10643005371094,
+    "shoulder_tilt": 85.0890884399414,
+    "wrist_diff": 36.860107421875
+  },
+  {
+    "timestamp": 1745201917.4424598,
+    "back_angle": 92.2107162475586,
+    "knee_angle": 119.36837005615234,
+    "elbow_angle": 174.35557556152344,
+    "shoulder_tilt": 85.23783111572266,
+    "wrist_diff": 32.60614013671875
+  },
+  {
+    "timestamp": 1745201917.510195,
+    "back_angle": 91.26850128173828,
+    "knee_angle": 109.17024993896484,
+    "elbow_angle": 173.0521697998047,
+    "shoulder_tilt": 85.66986846923828,
+    "wrist_diff": 36.6417236328125
+  },
+  {
+    "timestamp": 1745201917.574328,
+    "back_angle": 81.77078247070312,
+    "knee_angle": 97.81714630126953,
+    "elbow_angle": 173.13931274414062,
+    "shoulder_tilt": 85.85307312011719,
+    "wrist_diff": 25.6373291015625
+  },
+  {
+    "timestamp": 1745201917.643496,
+    "back_angle": 78.50050354003906,
+    "knee_angle": 94.65890502929688,
+    "elbow_angle": 174.77658081054688,
+    "shoulder_tilt": 84.97295379638672,
+    "wrist_diff": 16.6490478515625
+  },
+  {
+    "timestamp": 1745201917.709513,
+    "back_angle": 77.83505249023438,
+    "knee_angle": 100.07731628417969,
+    "elbow_angle": 172.30862426757812,
+    "shoulder_tilt": 82.5301513671875,
+    "wrist_diff": 23.82568359375
+  },
+  {
+    "timestamp": 1745201917.7740412,
+    "back_angle": 74.8031234741211,
+    "knee_angle": 93.18143463134766,
+    "elbow_angle": 175.08811950683594,
+    "shoulder_tilt": 84.37205505371094,
+    "wrist_diff": 16.44036865234375
+  },
+  {
+    "timestamp": 1745201917.841884,
+    "back_angle": 74.107666015625,
+    "knee_angle": 87.72378540039062,
+    "elbow_angle": 175.7340850830078,
+    "shoulder_tilt": 84.5942153930664,
+    "wrist_diff": 20.2762451171875
+  },
+  {
+    "timestamp": 1745201917.910217,
+    "back_angle": 76.15080261230469,
+    "knee_angle": 93.1319351196289,
+    "elbow_angle": 175.400390625,
+    "shoulder_tilt": 82.48249053955078,
+    "wrist_diff": 23.57318115234375
+  },
+  {
+    "timestamp": 1745201917.976959,
+    "back_angle": 76.92185974121094,
+    "knee_angle": 97.06920623779297,
+    "elbow_angle": 173.50637817382812,
+    "shoulder_tilt": 83.08306884765625,
+    "wrist_diff": 20.6649169921875
+  },
+  {
+    "timestamp": 1745201918.045242,
+    "back_angle": 63.983863830566406,
+    "knee_angle": 64.7636489868164,
+    "elbow_angle": 172.5930938720703,
+    "shoulder_tilt": 97.6654281616211,
+    "wrist_diff": 11.163909912109375
+  },
+  {
+    "timestamp": 1745201918.045248,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201918.10797,
+    "back_angle": 64.70059204101562,
+    "knee_angle": 64.38834381103516,
+    "elbow_angle": 172.6103057861328,
+    "shoulder_tilt": 98.39017486572266,
+    "wrist_diff": 14.598236083984375
+  },
+  {
+    "timestamp": 1745201918.1079779,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201918.174784,
+    "back_angle": 67.26358795166016,
+    "knee_angle": 65.3687973022461,
+    "elbow_angle": 169.3433380126953,
+    "shoulder_tilt": 99.12393951416016,
+    "wrist_diff": 17.990203857421875
+  },
+  {
+    "timestamp": 1745201918.1747909,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201918.245354,
+    "back_angle": 84.3936767578125,
+    "knee_angle": 71.76577758789062,
+    "elbow_angle": 171.01473999023438,
+    "shoulder_tilt": 101.22240447998047,
+    "wrist_diff": 20.184051513671875
+  },
+  {
+    "timestamp": 1745201918.2453609,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201918.311018,
+    "back_angle": 74.85681915283203,
+    "knee_angle": 61.0369987487793,
+    "elbow_angle": 168.8646240234375,
+    "shoulder_tilt": 104.4158935546875,
+    "wrist_diff": 19.108612060546875
+  },
+  {
+    "timestamp": 1745201918.3110242,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201918.376512,
+    "back_angle": 85.60220336914062,
+    "knee_angle": 68.61009979248047,
+    "elbow_angle": 170.0415802001953,
+    "shoulder_tilt": 105.17926025390625,
+    "wrist_diff": 27.145111083984375
+  },
+  {
+    "timestamp": 1745201918.376519,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201918.4445639,
+    "back_angle": 89.04541778564453,
+    "knee_angle": 75.11317443847656,
+    "elbow_angle": 169.9542694091797,
+    "shoulder_tilt": 103.03494262695312,
+    "wrist_diff": 22.397735595703125
+  },
+  {
+    "timestamp": 1745201918.4445708,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201918.508855,
+    "back_angle": 97.1242446899414,
+    "knee_angle": 75.24073791503906,
+    "elbow_angle": 168.6763458251953,
+    "shoulder_tilt": 100.82967376708984,
+    "wrist_diff": 9.7734375
+  },
+  {
+    "timestamp": 1745201918.5088608,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201918.578961,
+    "back_angle": 106.44011688232422,
+    "knee_angle": 82.35990905761719,
+    "elbow_angle": 161.1248016357422,
+    "shoulder_tilt": 102.0863265991211,
+    "wrist_diff": 27.806121826171875
+  },
+  {
+    "timestamp": 1745201918.578979,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201918.666452,
+    "back_angle": 102.52787780761719,
+    "knee_angle": 82.24186706542969,
+    "elbow_angle": 16.215543746948242,
+    "shoulder_tilt": 98.76472473144531,
+    "wrist_diff": 7.62451171875
+  },
+  {
+    "timestamp": 1745201918.6664581,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201918.762867,
+    "back_angle": 105.14833068847656,
+    "knee_angle": 86.14997100830078,
+    "elbow_angle": 134.67926025390625,
+    "shoulder_tilt": 105.58148193359375,
+    "wrist_diff": 8.612396240234375
+  },
+  {
+    "timestamp": 1745201918.7628732,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201918.8515708,
+    "back_angle": 86.72599029541016,
+    "knee_angle": 79.10264587402344,
+    "elbow_angle": 167.63436889648438,
+    "shoulder_tilt": 97.72439575195312,
+    "wrist_diff": 24.120941162109375
+  },
+  {
+    "timestamp": 1745201918.851577,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201918.9117792,
+    "back_angle": 82.59424591064453,
+    "knee_angle": 86.50494384765625,
+    "elbow_angle": 173.7659149169922,
+    "shoulder_tilt": 95.1095199584961,
+    "wrist_diff": 27.968994140625
+  },
+  {
+    "timestamp": 1745201918.911797,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201918.976904,
+    "back_angle": 76.50057983398438,
+    "knee_angle": 83.4070816040039,
+    "elbow_angle": 172.147705078125,
+    "shoulder_tilt": 92.31500244140625,
+    "wrist_diff": 31.260772705078125
+  },
+  {
+    "timestamp": 1745201918.9769092,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201919.046655,
+    "back_angle": 73.89188385009766,
+    "knee_angle": 82.9721450805664,
+    "elbow_angle": 173.8040313720703,
+    "shoulder_tilt": 88.25221252441406,
+    "wrist_diff": 23.092498779296875
+  },
+  {
+    "timestamp": 1745201919.110698,
+    "back_angle": 66.8662338256836,
+    "knee_angle": 80.02690124511719,
+    "elbow_angle": 176.32373046875,
+    "shoulder_tilt": 88.27182006835938,
+    "wrist_diff": 14.9139404296875
+  },
+  {
+    "timestamp": 1745201919.172929,
+    "back_angle": 67.00425720214844,
+    "knee_angle": 83.3154067993164,
+    "elbow_angle": 174.47567749023438,
+    "shoulder_tilt": 87.76447296142578,
+    "wrist_diff": 13.7879638671875
+  },
+  {
+    "timestamp": 1745201919.240753,
+    "back_angle": 63.87997055053711,
+    "knee_angle": 81.22264862060547,
+    "elbow_angle": 172.40863037109375,
+    "shoulder_tilt": 87.12525939941406,
+    "wrist_diff": 13.2509765625
+  },
+  {
+    "timestamp": 1745201919.312376,
+    "back_angle": 64.39325714111328,
+    "knee_angle": 79.07599639892578,
+    "elbow_angle": 173.90708923339844,
+    "shoulder_tilt": 88.23245239257812,
+    "wrist_diff": 15.75836181640625
+  },
+  {
+    "timestamp": 1745201919.410182,
+    "back_angle": 63.097721099853516,
+    "knee_angle": 73.72676086425781,
+    "elbow_angle": 173.59019470214844,
+    "shoulder_tilt": 88.512939453125,
+    "wrist_diff": 12.65264892578125
+  },
+  {
+    "timestamp": 1745201919.478789,
+    "back_angle": 69.38618469238281,
+    "knee_angle": 71.13479614257812,
+    "elbow_angle": 179.87026977539062,
+    "shoulder_tilt": 91.18058013916016,
+    "wrist_diff": 12.67529296875
+  },
+  {
+    "timestamp": 1745201919.5933282,
+    "back_angle": 62.459083557128906,
+    "knee_angle": 62.248573303222656,
+    "elbow_angle": 176.5209197998047,
+    "shoulder_tilt": 96.91434478759766,
+    "wrist_diff": 4.91741943359375
+  },
+  {
+    "timestamp": 1745201919.687202,
+    "back_angle": 75.96571350097656,
+    "knee_angle": 71.49291229248047,
+    "elbow_angle": 178.92388916015625,
+    "shoulder_tilt": 102.57797241210938,
+    "wrist_diff": 2.538055419921875
+  },
+  {
+    "timestamp": 1745201919.746099,
+    "back_angle": 98.37437438964844,
+    "knee_angle": 79.13247680664062,
+    "elbow_angle": 175.37335205078125,
+    "shoulder_tilt": 105.27000427246094,
+    "wrist_diff": 4.2998046875
+  },
+  {
+    "timestamp": 1745201919.808855,
+    "back_angle": 108.04967498779297,
+    "knee_angle": 78.84575653076172,
+    "elbow_angle": 170.76531982421875,
+    "shoulder_tilt": 104.28189086914062,
+    "wrist_diff": 2.50189208984375
+  },
+  {
+    "timestamp": 1745201919.878075,
+    "back_angle": 105.2682113647461,
+    "knee_angle": 74.54231262207031,
+    "elbow_angle": 173.35275268554688,
+    "shoulder_tilt": 104.26806640625,
+    "wrist_diff": 3.24566650390625
+  },
+  {
+    "timestamp": 1745201919.9420202,
+    "back_angle": 95.97132873535156,
+    "knee_angle": 67.5094985961914,
+    "elbow_angle": 175.82672119140625,
+    "shoulder_tilt": 105.26136779785156,
+    "wrist_diff": 0.15655517578125
+  },
+  {
+    "timestamp": 1745201920.010083,
+    "back_angle": 101.34761047363281,
+    "knee_angle": 70.69635772705078,
+    "elbow_angle": 173.28819274902344,
+    "shoulder_tilt": 105.41929626464844,
+    "wrist_diff": 3.0679931640625
+  },
+  {
+    "timestamp": 1745201920.07427,
+    "back_angle": 91.74652099609375,
+    "knee_angle": 65.48092651367188,
+    "elbow_angle": 175.21536254882812,
+    "shoulder_tilt": 104.7686538696289,
+    "wrist_diff": 0.642669677734375
+  },
+  {
+    "timestamp": 1745201920.145437,
+    "back_angle": 100.26566314697266,
+    "knee_angle": 73.15031433105469,
+    "elbow_angle": 169.37158203125,
+    "shoulder_tilt": 105.55818939208984,
+    "wrist_diff": 2.411376953125
+  },
+  {
+    "timestamp": 1745201920.214344,
+    "back_angle": 78.00457763671875,
+    "knee_angle": 69.26274108886719,
+    "elbow_angle": 177.79751586914062,
+    "shoulder_tilt": 102.8643798828125,
+    "wrist_diff": 10.88531494140625
+  },
+  {
+    "timestamp": 1745201920.21435,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201920.278538,
+    "back_angle": 83.02640533447266,
+    "knee_angle": 78.8153076171875,
+    "elbow_angle": 178.07876586914062,
+    "shoulder_tilt": 103.07192993164062,
+    "wrist_diff": 27.6148681640625
+  },
+  {
+    "timestamp": 1745201920.278544,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201920.346644,
+    "back_angle": 82.12956237792969,
+    "knee_angle": 85.77156066894531,
+    "elbow_angle": 175.18829345703125,
+    "shoulder_tilt": 100.73681640625,
+    "wrist_diff": 36.02496337890625
+  },
+  {
+    "timestamp": 1745201920.3466501,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201920.413954,
+    "back_angle": 86.62544250488281,
+    "knee_angle": 89.88883972167969,
+    "elbow_angle": 177.23492431640625,
+    "shoulder_tilt": 95.18402099609375,
+    "wrist_diff": 36.7435302734375
+  },
+  {
+    "timestamp": 1745201920.41396,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201920.480122,
+    "back_angle": 64.2593765258789,
+    "knee_angle": 72.7750473022461,
+    "elbow_angle": 177.63973999023438,
+    "shoulder_tilt": 91.50807189941406,
+    "wrist_diff": 29.8775634765625
+  },
+  {
+    "timestamp": 1745201920.48014,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201920.5486221,
+    "back_angle": 64.71288299560547,
+    "knee_angle": 77.26689910888672,
+    "elbow_angle": 172.178466796875,
+    "shoulder_tilt": 88.59564208984375,
+    "wrist_diff": 34.38641357421875
+  },
+  {
+    "timestamp": 1745201920.6122482,
+    "back_angle": 71.92474365234375,
+    "knee_angle": 84.21858215332031,
+    "elbow_angle": 172.48193359375,
+    "shoulder_tilt": 86.41088104248047,
+    "wrist_diff": 32.01934814453125
+  },
+  {
+    "timestamp": 1745201920.6783009,
+    "back_angle": 73.70305633544922,
+    "knee_angle": 91.7645034790039,
+    "elbow_angle": 170.55043029785156,
+    "shoulder_tilt": 87.28145599365234,
+    "wrist_diff": 35.26605224609375
+  },
+  {
+    "timestamp": 1745201920.746277,
+    "back_angle": 71.10952758789062,
+    "knee_angle": 89.79346466064453,
+    "elbow_angle": 169.02706909179688,
+    "shoulder_tilt": 86.84700012207031,
+    "wrist_diff": 38.38079833984375
+  },
+  {
+    "timestamp": 1745201920.814566,
+    "back_angle": 68.1973648071289,
+    "knee_angle": 84.56306457519531,
+    "elbow_angle": 167.63290405273438,
+    "shoulder_tilt": 87.49192810058594,
+    "wrist_diff": 38.1571044921875
+  },
+  {
+    "timestamp": 1745201920.878857,
+    "back_angle": 65.10665893554688,
+    "knee_angle": 80.84949493408203,
+    "elbow_angle": 171.06777954101562,
+    "shoulder_tilt": 86.87281799316406,
+    "wrist_diff": 27.361572265625
+  },
+  {
+    "timestamp": 1745201920.943914,
+    "back_angle": 63.0571174621582,
+    "knee_angle": 69.1033935546875,
+    "elbow_angle": 178.958251953125,
+    "shoulder_tilt": 88.91512298583984,
+    "wrist_diff": 20.52777099609375
+  },
+  {
+    "timestamp": 1745201921.0148962,
+    "back_angle": 56.28153991699219,
+    "knee_angle": 57.281829833984375,
+    "elbow_angle": 178.2534637451172,
+    "shoulder_tilt": 90.52375793457031,
+    "wrist_diff": 19.21124267578125
+  },
+  {
+    "timestamp": 1745201921.0755892,
+    "back_angle": 67.80748748779297,
+    "knee_angle": 64.43455505371094,
+    "elbow_angle": 177.4613037109375,
+    "shoulder_tilt": 96.60852813720703,
+    "wrist_diff": 2.61016845703125
+  },
+  {
+    "timestamp": 1745201921.1495512,
+    "back_angle": 73.65165710449219,
+    "knee_angle": 70.68787384033203,
+    "elbow_angle": 177.23486328125,
+    "shoulder_tilt": 99.82706451416016,
+    "wrist_diff": 27.345947265625
+  },
+  {
+    "timestamp": 1745201921.218681,
+    "back_angle": 82.28727722167969,
+    "knee_angle": 66.88949584960938,
+    "elbow_angle": 168.90634155273438,
+    "shoulder_tilt": 103.38118743896484,
+    "wrist_diff": 30.540313720703125
+  },
+  {
+    "timestamp": 1745201921.274307,
+    "back_angle": 99.2596435546875,
+    "knee_angle": 74.60187530517578,
+    "elbow_angle": 163.17359924316406,
+    "shoulder_tilt": 103.2298583984375,
+    "wrist_diff": 21.06103515625
+  },
+  {
+    "timestamp": 1745201921.34737,
+    "back_angle": 90.14991760253906,
+    "knee_angle": 60.551753997802734,
+    "elbow_angle": 168.73126220703125,
+    "shoulder_tilt": 104.88528442382812,
+    "wrist_diff": 21.4635009765625
+  },
+  {
+    "timestamp": 1745201921.415236,
+    "back_angle": 96.85115814208984,
+    "knee_angle": 64.20244598388672,
+    "elbow_angle": 164.46597290039062,
+    "shoulder_tilt": 105.8958740234375,
+    "wrist_diff": 16.665069580078125
+  },
+  {
+    "timestamp": 1745201921.4871092,
+    "back_angle": 94.17113494873047,
+    "knee_angle": 67.10603332519531,
+    "elbow_angle": 170.46209716796875,
+    "shoulder_tilt": 105.324462890625,
+    "wrist_diff": 18.880340576171875
+  },
+  {
+    "timestamp": 1745201921.5553322,
+    "back_angle": 103.45198822021484,
+    "knee_angle": 78.3116455078125,
+    "elbow_angle": 170.11207580566406,
+    "shoulder_tilt": 106.25935363769531,
+    "wrist_diff": 17.458984375
+  },
+  {
+    "timestamp": 1745201921.649844,
+    "back_angle": 93.92050170898438,
+    "knee_angle": 78.72643280029297,
+    "elbow_angle": 172.46554565429688,
+    "shoulder_tilt": 105.16638946533203,
+    "wrist_diff": 39.4482421875
+  },
+  {
+    "timestamp": 1745201921.7139552,
+    "back_angle": 96.83149719238281,
+    "knee_angle": 88.01290893554688,
+    "elbow_angle": 174.1907196044922,
+    "shoulder_tilt": 101.54508209228516,
+    "wrist_diff": 45.22320556640625
+  },
+  {
+    "timestamp": 1745201921.7762098,
+    "back_angle": 90.95653533935547,
+    "knee_angle": 91.3926010131836,
+    "elbow_angle": 177.34449768066406,
+    "shoulder_tilt": 98.25865936279297,
+    "wrist_diff": 38.246429443359375
+  },
+  {
+    "timestamp": 1745201921.846695,
+    "back_angle": 91.83023834228516,
+    "knee_angle": 92.7437744140625,
+    "elbow_angle": 171.5972442626953,
+    "shoulder_tilt": 97.04167938232422,
+    "wrist_diff": 34.032440185546875
+  },
+  {
+    "timestamp": 1745201921.913187,
+    "back_angle": 87.37847900390625,
+    "knee_angle": 94.68416595458984,
+    "elbow_angle": 172.07908630371094,
+    "shoulder_tilt": 92.22113800048828,
+    "wrist_diff": 38.417724609375
+  },
+  {
+    "timestamp": 1745201921.9759,
+    "back_angle": 81.9485855102539,
+    "knee_angle": 96.1386489868164,
+    "elbow_angle": 174.24148559570312,
+    "shoulder_tilt": 89.3689956665039,
+    "wrist_diff": 34.95013427734375
+  },
+  {
+    "timestamp": 1745201922.045934,
+    "back_angle": 89.11585235595703,
+    "knee_angle": 107.98397827148438,
+    "elbow_angle": 177.1840057373047,
+    "shoulder_tilt": 86.61241912841797,
+    "wrist_diff": 25.53582763671875
+  },
+  {
+    "timestamp": 1745201922.1170712,
+    "back_angle": 86.51415252685547,
+    "knee_angle": 110.06480407714844,
+    "elbow_angle": 178.23529052734375,
+    "shoulder_tilt": 84.99769592285156,
+    "wrist_diff": 34.9285888671875
+  },
+  {
+    "timestamp": 1745201922.1170769,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201922.179164,
+    "back_angle": 86.43653869628906,
+    "knee_angle": 114.12480926513672,
+    "elbow_angle": 173.32798767089844,
+    "shoulder_tilt": 84.7186050415039,
+    "wrist_diff": 38.5428466796875
+  },
+  {
+    "timestamp": 1745201922.179169,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201922.280322,
+    "back_angle": 87.92630767822266,
+    "knee_angle": 114.6821060180664,
+    "elbow_angle": 175.16600036621094,
+    "shoulder_tilt": 84.51707458496094,
+    "wrist_diff": 37.488037109375
+  },
+  {
+    "timestamp": 1745201922.2803268,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201922.355082,
+    "back_angle": 81.34104919433594,
+    "knee_angle": 97.78275299072266,
+    "elbow_angle": 175.14947509765625,
+    "shoulder_tilt": 85.7982406616211,
+    "wrist_diff": 30.12286376953125
+  },
+  {
+    "timestamp": 1745201922.3550878,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201922.44608,
+    "back_angle": 84.5091323852539,
+    "knee_angle": 98.79061126708984,
+    "elbow_angle": 176.87937927246094,
+    "shoulder_tilt": 84.78164672851562,
+    "wrist_diff": 19.2222900390625
+  },
+  {
+    "timestamp": 1745201922.446086,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201922.526884,
+    "back_angle": 73.68282318115234,
+    "knee_angle": 91.85396575927734,
+    "elbow_angle": 177.6314697265625,
+    "shoulder_tilt": 83.74311065673828,
+    "wrist_diff": 16.2076416015625
+  },
+  {
+    "timestamp": 1745201922.52689,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201922.609202,
+    "back_angle": 72.2083511352539,
+    "knee_angle": 89.13510131835938,
+    "elbow_angle": 174.4292449951172,
+    "shoulder_tilt": 83.24600982666016,
+    "wrist_diff": 16.4183349609375
+  },
+  {
+    "timestamp": 1745201922.609208,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201922.675871,
+    "back_angle": 71.49612426757812,
+    "knee_angle": 87.12743377685547,
+    "elbow_angle": 177.20396423339844,
+    "shoulder_tilt": 82.7998275756836,
+    "wrist_diff": 16.955078125
+  },
+  {
+    "timestamp": 1745201922.675877,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201922.743262,
+    "back_angle": 72.00285339355469,
+    "knee_angle": 90.57359313964844,
+    "elbow_angle": 174.61404418945312,
+    "shoulder_tilt": 82.8533935546875,
+    "wrist_diff": 21.633056640625
+  },
+  {
+    "timestamp": 1745201922.809773,
+    "back_angle": 72.34550476074219,
+    "knee_angle": 97.61408996582031,
+    "elbow_angle": 175.3642120361328,
+    "shoulder_tilt": 84.4453125,
+    "wrist_diff": 27.5787353515625
+  },
+  {
+    "timestamp": 1745201922.878956,
+    "back_angle": 69.75039672851562,
+    "knee_angle": 173.74412536621094,
+    "elbow_angle": 179.10691833496094,
+    "shoulder_tilt": 98.40962982177734,
+    "wrist_diff": 29.9139404296875
+  },
+  {
+    "timestamp": 1745201922.943914,
+    "back_angle": 69.98558807373047,
+    "knee_angle": 70.48465728759766,
+    "elbow_angle": 169.92054748535156,
+    "shoulder_tilt": 98.54027557373047,
+    "wrist_diff": 14.46636962890625
+  },
+  {
+    "timestamp": 1745201923.009714,
+    "back_angle": 64.03512573242188,
+    "knee_angle": 64.28382110595703,
+    "elbow_angle": 165.56967163085938,
+    "shoulder_tilt": 100.96829986572266,
+    "wrist_diff": 19.77960205078125
+  },
+  {
+    "timestamp": 1745201923.0097191,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201923.0755541,
+    "back_angle": 67.20082092285156,
+    "knee_angle": 59.39997482299805,
+    "elbow_angle": 170.31350708007812,
+    "shoulder_tilt": 103.23116302490234,
+    "wrist_diff": 23.514892578125
+  },
+  {
+    "timestamp": 1745201923.0755599,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201923.149376,
+    "back_angle": 82.19974517822266,
+    "knee_angle": 72.35743713378906,
+    "elbow_angle": 172.45436096191406,
+    "shoulder_tilt": 106.78857421875,
+    "wrist_diff": 34.12115478515625
+  },
+  {
+    "timestamp": 1745201923.1493812,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201923.217332,
+    "back_angle": 80.8172378540039,
+    "knee_angle": 71.76852416992188,
+    "elbow_angle": 167.36865234375,
+    "shoulder_tilt": 104.17473602294922,
+    "wrist_diff": 30.9561767578125
+  },
+  {
+    "timestamp": 1745201923.2799208,
+    "back_angle": 81.4057846069336,
+    "knee_angle": 65.03898620605469,
+    "elbow_angle": 167.83782958984375,
+    "shoulder_tilt": 104.4058837890625,
+    "wrist_diff": 17.52227783203125
+  },
+  {
+    "timestamp": 1745201923.348015,
+    "back_angle": 95.68620300292969,
+    "knee_angle": 71.76171875,
+    "elbow_angle": 175.0535888671875,
+    "shoulder_tilt": 103.0638427734375,
+    "wrist_diff": 12.72821044921875
+  },
+  {
+    "timestamp": 1745201923.412968,
+    "back_angle": 110.4404067993164,
+    "knee_angle": 83.20812225341797,
+    "elbow_angle": 168.00323486328125,
+    "shoulder_tilt": 102.14897155761719,
+    "wrist_diff": 13.1297607421875
+  },
+  {
+    "timestamp": 1745201923.476777,
+    "back_angle": 102.70490264892578,
+    "knee_angle": 79.90190887451172,
+    "elbow_angle": 167.9742889404297,
+    "shoulder_tilt": 102.93485260009766,
+    "wrist_diff": 8.244171142578125
+  },
+  {
+    "timestamp": 1745201923.544398,
+    "back_angle": 101.45124816894531,
+    "knee_angle": 82.16075897216797,
+    "elbow_angle": 171.27072143554688,
+    "shoulder_tilt": 106.57466125488281,
+    "wrist_diff": 11.82757568359375
+  },
+  {
+    "timestamp": 1745201923.6258078,
+    "back_angle": 95.2183609008789,
+    "knee_angle": 82.43311309814453,
+    "elbow_angle": 169.70606994628906,
+    "shoulder_tilt": 107.22826385498047,
+    "wrist_diff": 22.714599609375
+  },
+  {
+    "timestamp": 1745201923.711766,
+    "back_angle": 86.32427215576172,
+    "knee_angle": 86.33570861816406,
+    "elbow_angle": 175.8693084716797,
+    "shoulder_tilt": 100.51945495605469,
+    "wrist_diff": 35.95062255859375
+  },
+  {
+    "timestamp": 1745201923.77951,
+    "back_angle": 80.64324188232422,
+    "knee_angle": 79.81257629394531,
+    "elbow_angle": 173.3650665283203,
+    "shoulder_tilt": 95.21028900146484,
+    "wrist_diff": 26.39471435546875
+  },
+  {
+    "timestamp": 1745201923.7795148,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201923.845804,
+    "back_angle": 73.76814270019531,
+    "knee_angle": 81.29090881347656,
+    "elbow_angle": 171.19703674316406,
+    "shoulder_tilt": 91.17198944091797,
+    "wrist_diff": 17.524200439453125
+  },
+  {
+    "timestamp": 1745201923.845809,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201923.912153,
+    "back_angle": 70.22014617919922,
+    "knee_angle": 79.90868377685547,
+    "elbow_angle": 177.98548889160156,
+    "shoulder_tilt": 86.19728088378906,
+    "wrist_diff": 12.9932861328125
+  },
+  {
+    "timestamp": 1745201923.912159,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201923.977494,
+    "back_angle": 69.69050598144531,
+    "knee_angle": 82.0403060913086,
+    "elbow_angle": 175.0229034423828,
+    "shoulder_tilt": 85.69953918457031,
+    "wrist_diff": 10.05767822265625
+  },
+  {
+    "timestamp": 1745201923.9775,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201924.043958,
+    "back_angle": 63.64120101928711,
+    "knee_angle": 76.48192596435547,
+    "elbow_angle": 173.05894470214844,
+    "shoulder_tilt": 87.02268981933594,
+    "wrist_diff": 13.33447265625
+  },
+  {
+    "timestamp": 1745201924.0439749,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201924.112235,
+    "back_angle": 61.93632125854492,
+    "knee_angle": 75.5582504272461,
+    "elbow_angle": 172.7788543701172,
+    "shoulder_tilt": 87.82392120361328,
+    "wrist_diff": 15.0552978515625
+  },
+  {
+    "timestamp": 1745201924.112252,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201924.17875,
+    "back_angle": 67.28348541259766,
+    "knee_angle": 76.86833190917969,
+    "elbow_angle": 175.76980590820312,
+    "shoulder_tilt": 86.95259857177734,
+    "wrist_diff": 12.5975341796875
+  },
+  {
+    "timestamp": 1745201924.178765,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 32.123538970947266,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201924.246666,
+    "back_angle": 65.68603515625,
+    "knee_angle": 72.77942657470703,
+    "elbow_angle": 177.9750213623047,
+    "shoulder_tilt": 88.54660034179688,
+    "wrist_diff": 18.0916748046875
+  },
+  {
+    "timestamp": 1745201924.246683,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201924.316559,
+    "back_angle": 67.07225799560547,
+    "knee_angle": 70.7818832397461,
+    "elbow_angle": 177.54136657714844,
+    "shoulder_tilt": 91.1760025024414,
+    "wrist_diff": 17.704864501953125
+  },
+  {
+    "timestamp": 1745201924.316576,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201924.3782668,
+    "back_angle": 67.95276641845703,
+    "knee_angle": 73.11485290527344,
+    "elbow_angle": 175.35479736328125,
+    "shoulder_tilt": 96.23848724365234,
+    "wrist_diff": 11.3521728515625
+  },
+  {
+    "timestamp": 1745201924.3782861,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201924.447662,
+    "back_angle": 76.99021911621094,
+    "knee_angle": 71.31183624267578,
+    "elbow_angle": 173.3286590576172,
+    "shoulder_tilt": 101.63392639160156,
+    "wrist_diff": 23.850250244140625
+  },
+  {
+    "timestamp": 1745201924.44768,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201924.515145,
+    "back_angle": 85.12478637695312,
+    "knee_angle": 71.78472137451172,
+    "elbow_angle": 173.17005920410156,
+    "shoulder_tilt": 106.25394439697266,
+    "wrist_diff": 19.871063232421875
+  },
+  {
+    "timestamp": 1745201924.5774028,
+    "back_angle": 102.6487045288086,
+    "knee_angle": 78.99764251708984,
+    "elbow_angle": 174.17869567871094,
+    "shoulder_tilt": 106.44140625,
+    "wrist_diff": 6.48486328125
+  },
+  {
+    "timestamp": 1745201924.646593,
+    "back_angle": 104.80628204345703,
+    "knee_angle": 76.62828063964844,
+    "elbow_angle": 174.7593536376953,
+    "shoulder_tilt": 104.93777465820312,
+    "wrist_diff": 7.339141845703125
+  },
+  {
+    "timestamp": 1745201924.6465988,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201924.71204,
+    "back_angle": 101.04808807373047,
+    "knee_angle": 70.15969848632812,
+    "elbow_angle": 176.03245544433594,
+    "shoulder_tilt": 105.0481948852539,
+    "wrist_diff": 3.34912109375
+  },
+  {
+    "timestamp": 1745201924.712045,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201924.780952,
+    "back_angle": 96.90508270263672,
+    "knee_angle": 65.91387176513672,
+    "elbow_angle": 174.5763702392578,
+    "shoulder_tilt": 105.83499145507812,
+    "wrist_diff": 6.568756103515625
+  },
+  {
+    "timestamp": 1745201924.780957,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201924.845988,
+    "back_angle": 94.18712615966797,
+    "knee_angle": 63.86077117919922,
+    "elbow_angle": 173.70086669921875,
+    "shoulder_tilt": 106.47733306884766,
+    "wrist_diff": 11.415435791015625
+  },
+  {
+    "timestamp": 1745201924.845993,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201924.9132009,
+    "back_angle": 100.96605682373047,
+    "knee_angle": 69.73023223876953,
+    "elbow_angle": 170.30247497558594,
+    "shoulder_tilt": 105.66716003417969,
+    "wrist_diff": 14.698089599609375
+  },
+  {
+    "timestamp": 1745201924.913206,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201924.981642,
+    "back_angle": 94.86563873291016,
+    "knee_angle": 70.16436767578125,
+    "elbow_angle": 176.24891662597656,
+    "shoulder_tilt": 105.26050567626953,
+    "wrist_diff": 12.277313232421875
+  },
+  {
+    "timestamp": 1745201924.981647,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201925.047755,
+    "back_angle": 86.928466796875,
+    "knee_angle": 69.57460021972656,
+    "elbow_angle": 172.71316528320312,
+    "shoulder_tilt": 107.78006744384766,
+    "wrist_diff": 13.829498291015625
+  },
+  {
+    "timestamp": 1745201925.047761,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201925.112658,
+    "back_angle": 86.11058044433594,
+    "knee_angle": 80.5898666381836,
+    "elbow_angle": 179.18170166015625,
+    "shoulder_tilt": 105.85400390625,
+    "wrist_diff": 26.933685302734375
+  },
+  {
+    "timestamp": 1745201925.112663,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201925.183406,
+    "back_angle": 81.13182067871094,
+    "knee_angle": 82.29398345947266,
+    "elbow_angle": 172.5562286376953,
+    "shoulder_tilt": 102.40489959716797,
+    "wrist_diff": 42.735321044921875
+  },
+  {
+    "timestamp": 1745201925.183424,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201925.251083,
+    "back_angle": 80.1687240600586,
+    "knee_angle": 82.92227935791016,
+    "elbow_angle": 174.4145965576172,
+    "shoulder_tilt": 96.29559326171875,
+    "wrist_diff": 36.68408203125
+  },
+  {
+    "timestamp": 1745201925.2510972,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 31.77302360534668,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201925.312439,
+    "back_angle": 78.76277160644531,
+    "knee_angle": 89.9857406616211,
+    "elbow_angle": 175.5221405029297,
+    "shoulder_tilt": 92.94047546386719,
+    "wrist_diff": 30.62249755859375
+  },
+  {
+    "timestamp": 1745201925.312454,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 31.068635940551758,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201925.380287,
+    "back_angle": 76.96197509765625,
+    "knee_angle": 94.70758056640625,
+    "elbow_angle": 172.80250549316406,
+    "shoulder_tilt": 88.7516860961914,
+    "wrist_diff": 36.1651611328125
+  },
+  {
+    "timestamp": 1745201925.3802931,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201925.448989,
+    "back_angle": 75.520263671875,
+    "knee_angle": 95.52599334716797,
+    "elbow_angle": 171.65655517578125,
+    "shoulder_tilt": 86.87910461425781,
+    "wrist_diff": 39.21575927734375
+  },
+  {
+    "timestamp": 1745201925.449004,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 31.20108413696289,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201925.514587,
+    "back_angle": 74.62018585205078,
+    "knee_angle": 91.61359405517578,
+    "elbow_angle": 169.45872497558594,
+    "shoulder_tilt": 87.84709167480469,
+    "wrist_diff": 41.1724853515625
+  },
+  {
+    "timestamp": 1745201925.514592,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201925.578411,
+    "back_angle": 73.3418960571289,
+    "knee_angle": 90.29278564453125,
+    "elbow_angle": 168.42071533203125,
+    "shoulder_tilt": 86.71843719482422,
+    "wrist_diff": 37.5452880859375
+  },
+  {
+    "timestamp": 1745201925.5784168,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201925.6523259,
+    "back_angle": 75.19432067871094,
+    "knee_angle": 96.21906280517578,
+    "elbow_angle": 171.09542846679688,
+    "shoulder_tilt": 87.46094512939453,
+    "wrist_diff": 37.0452880859375
+  },
+  {
+    "timestamp": 1745201925.652331,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201925.7151659,
+    "back_angle": 69.61759948730469,
+    "knee_angle": 85.01689147949219,
+    "elbow_angle": 171.6308135986328,
+    "shoulder_tilt": 87.5969467163086,
+    "wrist_diff": 25.40570068359375
+  },
+  {
+    "timestamp": 1745201925.715171,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201925.7943208,
+    "back_angle": 72.4148941040039,
+    "knee_angle": 85.26422119140625,
+    "elbow_angle": 174.52359008789062,
+    "shoulder_tilt": 90.27910614013672,
+    "wrist_diff": 23.197021484375
+  },
+  {
+    "timestamp": 1745201925.794327,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201925.880221,
+    "back_angle": 65.76213073730469,
+    "knee_angle": 72.00110626220703,
+    "elbow_angle": 174.54794311523438,
+    "shoulder_tilt": 94.52255249023438,
+    "wrist_diff": 10.3114013671875
+  },
+  {
+    "timestamp": 1745201925.880227,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201925.9466329,
+    "back_angle": 73.13101959228516,
+    "knee_angle": 73.6991195678711,
+    "elbow_angle": 178.83482360839844,
+    "shoulder_tilt": 98.194580078125,
+    "wrist_diff": 18.00543212890625
+  },
+  {
+    "timestamp": 1745201926.018529,
+    "back_angle": 82.37635803222656,
+    "knee_angle": 74.137939453125,
+    "elbow_angle": 177.1121368408203,
+    "shoulder_tilt": 103.67301177978516,
+    "wrist_diff": 30.894256591796875
+  },
+  {
+    "timestamp": 1745201926.0772219,
+    "back_angle": 100.97135162353516,
+    "knee_angle": 75.40084838867188,
+    "elbow_angle": 171.76712036132812,
+    "shoulder_tilt": 104.99844360351562,
+    "wrist_diff": 23.75537109375
+  },
+  {
+    "timestamp": 1745201926.148986,
+    "back_angle": 88.19226837158203,
+    "knee_angle": 62.419960021972656,
+    "elbow_angle": 165.00904846191406,
+    "shoulder_tilt": 102.55760192871094,
+    "wrist_diff": 19.450836181640625
+  },
+  {
+    "timestamp": 1745201926.214439,
+    "back_angle": 94.24961853027344,
+    "knee_angle": 61.45833206176758,
+    "elbow_angle": 166.60629272460938,
+    "shoulder_tilt": 106.08638000488281,
+    "wrist_diff": 24.108001708984375
+  },
+  {
+    "timestamp": 1745201926.2819998,
+    "back_angle": 95.5633773803711,
+    "knee_angle": 67.73363494873047,
+    "elbow_angle": 161.41502380371094,
+    "shoulder_tilt": 107.0860595703125,
+    "wrist_diff": 33.641143798828125
+  },
+  {
+    "timestamp": 1745201926.346434,
+    "back_angle": 106.7001953125,
+    "knee_angle": 78.62135314941406,
+    "elbow_angle": 164.61878967285156,
+    "shoulder_tilt": 106.98587036132812,
+    "wrist_diff": 30.78131103515625
+  },
+  {
+    "timestamp": 1745201926.415432,
+    "back_angle": 97.85086059570312,
+    "knee_angle": 74.7594223022461,
+    "elbow_angle": 169.6873779296875,
+    "shoulder_tilt": 107.74060821533203,
+    "wrist_diff": 16.9122314453125
+  },
+  {
+    "timestamp": 1745201926.477251,
+    "back_angle": 93.74496459960938,
+    "knee_angle": 80.76515197753906,
+    "elbow_angle": 175.2935028076172,
+    "shoulder_tilt": 104.4627456665039,
+    "wrist_diff": 40.45806884765625
+  },
+  {
+    "timestamp": 1745201926.544947,
+    "back_angle": 93.02713012695312,
+    "knee_angle": 83.0399169921875,
+    "elbow_angle": 167.60516357421875,
+    "shoulder_tilt": 106.16683959960938,
+    "wrist_diff": 58.2921142578125
+  },
+  {
+    "timestamp": 1745201926.613325,
+    "back_angle": 86.31339263916016,
+    "knee_angle": 88.5921859741211,
+    "elbow_angle": 176.6577606201172,
+    "shoulder_tilt": 99.56814575195312,
+    "wrist_diff": 36.4932861328125
+  },
+  {
+    "timestamp": 1745201926.679787,
+    "back_angle": 93.07808685302734,
+    "knee_angle": 97.01056671142578,
+    "elbow_angle": 173.887451171875,
+    "shoulder_tilt": 96.14698791503906,
+    "wrist_diff": 36.84564208984375
+  },
+  {
+    "timestamp": 1745201926.751298,
+    "back_angle": 86.31144714355469,
+    "knee_angle": 92.95699310302734,
+    "elbow_angle": 179.0863494873047,
+    "shoulder_tilt": 92.48615264892578,
+    "wrist_diff": 36.300048828125
+  },
+  {
+    "timestamp": 1745201926.812711,
+    "back_angle": 84.35260772705078,
+    "knee_angle": 98.38472747802734,
+    "elbow_angle": 176.0492706298828,
+    "shoulder_tilt": 90.18090057373047,
+    "wrist_diff": 38.21417236328125
+  },
+  {
+    "timestamp": 1745201926.883858,
+    "back_angle": 82.94833374023438,
+    "knee_angle": 99.4864273071289,
+    "elbow_angle": 175.34283447265625,
+    "shoulder_tilt": 86.66795349121094,
+    "wrist_diff": 26.95013427734375
+  },
+  {
+    "timestamp": 1745201926.9477818,
+    "back_angle": 81.0469970703125,
+    "knee_angle": 101.78752136230469,
+    "elbow_angle": 176.23411560058594,
+    "shoulder_tilt": 85.59812927246094,
+    "wrist_diff": 33.0782470703125
+  },
+  {
+    "timestamp": 1745201927.0135942,
+    "back_angle": 86.7320785522461,
+    "knee_angle": 109.71639251708984,
+    "elbow_angle": 178.59109497070312,
+    "shoulder_tilt": 84.2725601196289,
+    "wrist_diff": 30.8804931640625
+  },
+  {
+    "timestamp": 1745201927.0796869,
+    "back_angle": 89.20365905761719,
+    "knee_angle": 112.36180877685547,
+    "elbow_angle": 177.55758666992188,
+    "shoulder_tilt": 85.40554809570312,
+    "wrist_diff": 34.733642578125
+  },
+  {
+    "timestamp": 1745201927.149466,
+    "back_angle": 84.63690185546875,
+    "knee_angle": 103.60291290283203,
+    "elbow_angle": 177.9881134033203,
+    "shoulder_tilt": 85.01649475097656,
+    "wrist_diff": 34.49798583984375
+  },
+  {
+    "timestamp": 1745201927.215845,
+    "back_angle": 83.06082153320312,
+    "knee_angle": 97.50654602050781,
+    "elbow_angle": 174.75106811523438,
+    "shoulder_tilt": 85.06290435791016,
+    "wrist_diff": 21.2562255859375
+  },
+  {
+    "timestamp": 1745201927.279416,
+    "back_angle": 77.9126205444336,
+    "knee_angle": 93.50365447998047,
+    "elbow_angle": 175.03030395507812,
+    "shoulder_tilt": 85.71577453613281,
+    "wrist_diff": 19.71112060546875
+  },
+  {
+    "timestamp": 1745201927.347552,
+    "back_angle": 74.46771240234375,
+    "knee_angle": 92.08492279052734,
+    "elbow_angle": 177.5914764404297,
+    "shoulder_tilt": 84.0502700805664,
+    "wrist_diff": 18.863525390625
+  },
+  {
+    "timestamp": 1745201927.412965,
+    "back_angle": 70.99728393554688,
+    "knee_angle": 88.27253723144531,
+    "elbow_angle": 173.8533935546875,
+    "shoulder_tilt": 84.91255950927734,
+    "wrist_diff": 23.4356689453125
+  },
+  {
+    "timestamp": 1745201927.481199,
+    "back_angle": 72.96678924560547,
+    "knee_angle": 88.5228500366211,
+    "elbow_angle": 173.61878967285156,
+    "shoulder_tilt": 83.75247192382812,
+    "wrist_diff": 20.8416748046875
+  },
+  {
+    "timestamp": 1745201927.5467641,
+    "back_angle": 74.95365142822266,
+    "knee_angle": 90.15400695800781,
+    "elbow_angle": 174.731201171875,
+    "shoulder_tilt": 82.7450942993164,
+    "wrist_diff": 19.44708251953125
+  },
+  {
+    "timestamp": 1745201927.6224132,
+    "back_angle": 72.4662857055664,
+    "knee_angle": 90.22398376464844,
+    "elbow_angle": 173.55343627929688,
+    "shoulder_tilt": 83.24783325195312,
+    "wrist_diff": 22.946044921875
+  },
+  {
+    "timestamp": 1745201927.6862059,
+    "back_angle": 78.25452423095703,
+    "knee_angle": 62.06718063354492,
+    "elbow_angle": 174.41249084472656,
+    "shoulder_tilt": 96.8206558227539,
+    "wrist_diff": 20.886016845703125
+  },
+  {
+    "timestamp": 1745201927.747512,
+    "back_angle": 77.603271484375,
+    "knee_angle": 72.59671020507812,
+    "elbow_angle": 172.3490447998047,
+    "shoulder_tilt": 98.21391296386719,
+    "wrist_diff": 20.232666015625
+  },
+  {
+    "timestamp": 1745201927.813638,
+    "back_angle": 79.81725311279297,
+    "knee_angle": 71.5010986328125,
+    "elbow_angle": 168.134033203125,
+    "shoulder_tilt": 99.41966247558594,
+    "wrist_diff": 15.8797607421875
+  },
+  {
+    "timestamp": 1745201927.882902,
+    "back_angle": 77.0439682006836,
+    "knee_angle": 67.50013732910156,
+    "elbow_angle": 171.1440887451172,
+    "shoulder_tilt": 103.74932098388672,
+    "wrist_diff": 21.2115478515625
+  },
+  {
+    "timestamp": 1745201927.9534788,
+    "back_angle": 77.67710876464844,
+    "knee_angle": 59.851531982421875,
+    "elbow_angle": 171.7041778564453,
+    "shoulder_tilt": 105.5441665649414,
+    "wrist_diff": 34.809295654296875
+  },
+  {
+    "timestamp": 1745201928.013076,
+    "back_angle": 84.05052185058594,
+    "knee_angle": 68.47797393798828,
+    "elbow_angle": 166.08297729492188,
+    "shoulder_tilt": 105.33724975585938,
+    "wrist_diff": 28.749481201171875
+  },
+  {
+    "timestamp": 1745201928.079772,
+    "back_angle": 87.28421783447266,
+    "knee_angle": 71.91958618164062,
+    "elbow_angle": 169.25698852539062,
+    "shoulder_tilt": 103.00639343261719,
+    "wrist_diff": 21.705963134765625
+  },
+  {
+    "timestamp": 1745201928.148573,
+    "back_angle": 98.53801727294922,
+    "knee_angle": 73.28482818603516,
+    "elbow_angle": 172.19393920898438,
+    "shoulder_tilt": 101.3956527709961,
+    "wrist_diff": 13.192901611328125
+  },
+  {
+    "timestamp": 1745201928.2148511,
+    "back_angle": 102.7642822265625,
+    "knee_angle": 78.6595458984375,
+    "elbow_angle": 164.0528106689453,
+    "shoulder_tilt": 102.94242858886719,
+    "wrist_diff": 16.272186279296875
+  },
+  {
+    "timestamp": 1745201928.282523,
+    "back_angle": 99.07196044921875,
+    "knee_angle": 77.03496551513672,
+    "elbow_angle": 168.59439086914062,
+    "shoulder_tilt": 102.05310821533203,
+    "wrist_diff": 6.240997314453125
+  },
+  {
+    "timestamp": 1745201928.347172,
+    "back_angle": 89.6646728515625,
+    "knee_angle": 73.99701690673828,
+    "elbow_angle": 174.18626403808594,
+    "shoulder_tilt": 104.49391174316406,
+    "wrist_diff": 5.24908447265625
+  },
+  {
+    "timestamp": 1745201928.4140701,
+    "back_angle": 93.34584045410156,
+    "knee_angle": 80.48697662353516,
+    "elbow_angle": 167.98828125,
+    "shoulder_tilt": 107.88153839111328,
+    "wrist_diff": 21.5245361328125
+  },
+  {
+    "timestamp": 1745201928.484725,
+    "back_angle": 88.69080352783203,
+    "knee_angle": 86.64485168457031,
+    "elbow_angle": 172.68875122070312,
+    "shoulder_tilt": 103.5602798461914,
+    "wrist_diff": 36.077789306640625
+  },
+  {
+    "timestamp": 1745201928.547925,
+    "back_angle": 78.36600494384766,
+    "knee_angle": 80.96649932861328,
+    "elbow_angle": 174.2691192626953,
+    "shoulder_tilt": 98.05247497558594,
+    "wrist_diff": 25.63494873046875
+  },
+  {
+    "timestamp": 1745201928.614787,
+    "back_angle": 76.12772369384766,
+    "knee_angle": 84.17677307128906,
+    "elbow_angle": 170.94667053222656,
+    "shoulder_tilt": 93.35017395019531,
+    "wrist_diff": 27.208740234375
+  },
+  {
+    "timestamp": 1745201928.682892,
+    "back_angle": 72.24993133544922,
+    "knee_angle": 76.26683044433594,
+    "elbow_angle": 173.760009765625,
+    "shoulder_tilt": 89.2025375366211,
+    "wrist_diff": 25.345794677734375
+  },
+  {
+    "timestamp": 1745201928.751071,
+    "back_angle": 69.83802795410156,
+    "knee_angle": 77.78693389892578,
+    "elbow_angle": 178.02354431152344,
+    "shoulder_tilt": 87.5858383178711,
+    "wrist_diff": 15.911865234375
+  },
+  {
+    "timestamp": 1745201928.820711,
+    "back_angle": 67.69879150390625,
+    "knee_angle": 78.92521667480469,
+    "elbow_angle": 174.3878631591797,
+    "shoulder_tilt": 87.75817108154297,
+    "wrist_diff": 17.10760498046875
+  },
+  {
+    "timestamp": 1745201928.882495,
+    "back_angle": 64.21687316894531,
+    "knee_angle": 77.40052795410156,
+    "elbow_angle": 172.5528106689453,
+    "shoulder_tilt": 88.16150665283203,
+    "wrist_diff": 14.91375732421875
+  },
+  {
+    "timestamp": 1745201928.9495192,
+    "back_angle": 66.46760559082031,
+    "knee_angle": 77.4227066040039,
+    "elbow_angle": 172.50958251953125,
+    "shoulder_tilt": 87.91209411621094,
+    "wrist_diff": 18.20123291015625
+  },
+  {
+    "timestamp": 1745201929.0156941,
+    "back_angle": 64.88661193847656,
+    "knee_angle": 73.47557067871094,
+    "elbow_angle": 176.07623291015625,
+    "shoulder_tilt": 89.29475402832031,
+    "wrist_diff": 18.36163330078125
+  },
+  {
+    "timestamp": 1745201929.0800772,
+    "back_angle": 67.95447540283203,
+    "knee_angle": 73.01718139648438,
+    "elbow_angle": 177.57713317871094,
+    "shoulder_tilt": 90.18708801269531,
+    "wrist_diff": 18.725830078125
+  },
+  {
+    "timestamp": 1745201929.151326,
+    "back_angle": 73.01909637451172,
+    "knee_angle": 93.47211456298828,
+    "elbow_angle": 175.14686584472656,
+    "shoulder_tilt": 84.56488800048828,
+    "wrist_diff": 28.912353515625
+  },
+  {
+    "timestamp": 1745201929.2384589,
+    "back_angle": 72.91451263427734,
+    "knee_angle": 93.36287689208984,
+    "elbow_angle": 175.3055877685547,
+    "shoulder_tilt": 84.81040954589844,
+    "wrist_diff": 31.66424560546875
+  },
+  {
+    "timestamp": 1745201929.3199959,
+    "back_angle": 64.702880859375,
+    "knee_angle": 62.83989715576172,
+    "elbow_angle": 171.74655151367188,
+    "shoulder_tilt": 99.0242691040039,
+    "wrist_diff": 10.247772216796875
+  },
+  {
+    "timestamp": 1745201929.38328,
+    "back_angle": 73.4271011352539,
+    "knee_angle": 69.1652603149414,
+    "elbow_angle": 171.38937377929688,
+    "shoulder_tilt": 96.67196655273438,
+    "wrist_diff": 16.673065185546875
+  },
+  {
+    "timestamp": 1745201929.4478872,
+    "back_angle": 68.14080047607422,
+    "knee_angle": 63.610260009765625,
+    "elbow_angle": 166.19503784179688,
+    "shoulder_tilt": 97.96089172363281,
+    "wrist_diff": 21.912109375
+  },
+  {
+    "timestamp": 1745201929.517812,
+    "back_angle": 68.293701171875,
+    "knee_angle": 60.097232818603516,
+    "elbow_angle": 171.85458374023438,
+    "shoulder_tilt": 103.12361145019531,
+    "wrist_diff": 23.578155517578125
+  },
+  {
+    "timestamp": 1745201929.579562,
+    "back_angle": 74.93089294433594,
+    "knee_angle": 63.9287223815918,
+    "elbow_angle": 171.8374481201172,
+    "shoulder_tilt": 102.60790252685547,
+    "wrist_diff": 27.348541259765625
+  },
+  {
+    "timestamp": 1745201929.649641,
+    "back_angle": 80.35457611083984,
+    "knee_angle": 69.31840515136719,
+    "elbow_angle": 165.45245361328125,
+    "shoulder_tilt": 105.28800964355469,
+    "wrist_diff": 34.0811767578125
+  },
+  {
+    "timestamp": 1745201929.7139819,
+    "back_angle": 77.8575210571289,
+    "knee_angle": 60.51819610595703,
+    "elbow_angle": 175.07785034179688,
+    "shoulder_tilt": 106.28414154052734,
+    "wrist_diff": 30.329254150390625
+  },
+  {
+    "timestamp": 1745201929.783306,
+    "back_angle": 93.00527954101562,
+    "knee_angle": 70.35269927978516,
+    "elbow_angle": 169.0055694580078,
+    "shoulder_tilt": 101.3415756225586,
+    "wrist_diff": 12.9141845703125
+  },
+  {
+    "timestamp": 1745201929.849082,
+    "back_angle": 97.68445587158203,
+    "knee_angle": 72.49600219726562,
+    "elbow_angle": 173.777099609375,
+    "shoulder_tilt": 104.54409790039062,
+    "wrist_diff": 5.1927490234375
+  },
+  {
+    "timestamp": 1745201929.917883,
+    "back_angle": 92.68700408935547,
+    "knee_angle": 73.11019897460938,
+    "elbow_angle": 174.1992950439453,
+    "shoulder_tilt": 103.03254699707031,
+    "wrist_diff": 3.291229248046875
+  },
+  {
+    "timestamp": 1745201929.981749,
+    "back_angle": 87.64942932128906,
+    "knee_angle": 71.41543579101562,
+    "elbow_angle": 179.8587188720703,
+    "shoulder_tilt": 103.24198150634766,
+    "wrist_diff": 0.31475830078125
+  },
+  {
+    "timestamp": 1745201930.051907,
+    "back_angle": 85.32720947265625,
+    "knee_angle": 73.95013427734375,
+    "elbow_angle": 174.80136108398438,
+    "shoulder_tilt": 103.79927062988281,
+    "wrist_diff": 4.31573486328125
+  },
+  {
+    "timestamp": 1745201930.1151218,
+    "back_angle": 85.83503723144531,
+    "knee_angle": 82.91170501708984,
+    "elbow_angle": 170.13768005371094,
+    "shoulder_tilt": 104.12576293945312,
+    "wrist_diff": 23.88702392578125
+  },
+  {
+    "timestamp": 1745201930.1835148,
+    "back_angle": 83.52123260498047,
+    "knee_angle": 81.67635345458984,
+    "elbow_angle": 175.63514709472656,
+    "shoulder_tilt": 101.86361694335938,
+    "wrist_diff": 35.065582275390625
+  },
+  {
+    "timestamp": 1745201930.251204,
+    "back_angle": 76.75678253173828,
+    "knee_angle": 79.84021759033203,
+    "elbow_angle": 173.80577087402344,
+    "shoulder_tilt": 95.21622467041016,
+    "wrist_diff": 16.065032958984375
+  },
+  {
+    "timestamp": 1745201930.317579,
+    "back_angle": 74.29444122314453,
+    "knee_angle": 83.44429779052734,
+    "elbow_angle": 173.9002227783203,
+    "shoulder_tilt": 92.52886962890625,
+    "wrist_diff": 23.6341552734375
+  },
+  {
+    "timestamp": 1745201930.381353,
+    "back_angle": 67.63783264160156,
+    "knee_angle": 76.74787902832031,
+    "elbow_angle": 174.64781188964844,
+    "shoulder_tilt": 88.82440948486328,
+    "wrist_diff": 26.263031005859375
+  },
+  {
+    "timestamp": 1745201930.4474921,
+    "back_angle": 67.64068603515625,
+    "knee_angle": 78.80509185791016,
+    "elbow_angle": 174.01861572265625,
+    "shoulder_tilt": 87.38811492919922,
+    "wrist_diff": 16.5877685546875
+  },
+  {
+    "timestamp": 1745201930.5189471,
+    "back_angle": 65.71208190917969,
+    "knee_angle": 78.1863784790039,
+    "elbow_angle": 174.46595764160156,
+    "shoulder_tilt": 87.69385528564453,
+    "wrist_diff": 20.64453125
+  },
+  {
+    "timestamp": 1745201930.581187,
+    "back_angle": 64.78568267822266,
+    "knee_angle": 78.0522689819336,
+    "elbow_angle": 172.42376708984375,
+    "shoulder_tilt": 87.75965118408203,
+    "wrist_diff": 19.90460205078125
+  },
+  {
+    "timestamp": 1745201930.651173,
+    "back_angle": 63.16230010986328,
+    "knee_angle": 73.64982604980469,
+    "elbow_angle": 175.79843139648438,
+    "shoulder_tilt": 87.91014099121094,
+    "wrist_diff": 18.14459228515625
+  },
+  {
+    "timestamp": 1745201930.713121,
+    "back_angle": 68.64557647705078,
+    "knee_angle": 75.60450744628906,
+    "elbow_angle": 176.7769317626953,
+    "shoulder_tilt": 89.4912338256836,
+    "wrist_diff": 22.04693603515625
+  },
+  {
+    "timestamp": 1745201930.7878048,
+    "back_angle": 70.5147705078125,
+    "knee_angle": 75.4723892211914,
+    "elbow_angle": 175.7517547607422,
+    "shoulder_tilt": 92.59154510498047,
+    "wrist_diff": 17.660003662109375
+  },
+  {
+    "timestamp": 1745201930.851362,
+    "back_angle": 67.26763916015625,
+    "knee_angle": 72.26866149902344,
+    "elbow_angle": 178.48715209960938,
+    "shoulder_tilt": 95.9576416015625,
+    "wrist_diff": 12.203948974609375
+  },
+  {
+    "timestamp": 1745201930.915522,
+    "back_angle": 72.89015197753906,
+    "knee_angle": 68.51708221435547,
+    "elbow_angle": 179.7258758544922,
+    "shoulder_tilt": 100.91533660888672,
+    "wrist_diff": 7.685333251953125
+  },
+  {
+    "timestamp": 1745201930.983266,
+    "back_angle": 82.06600189208984,
+    "knee_angle": 67.72615814208984,
+    "elbow_angle": 172.1346435546875,
+    "shoulder_tilt": 104.98076629638672,
+    "wrist_diff": 5.05242919921875
+  },
+  {
+    "timestamp": 1745201931.047301,
+    "back_angle": 98.357177734375,
+    "knee_angle": 75.8383560180664,
+    "elbow_angle": 169.72470092773438,
+    "shoulder_tilt": 105.50985717773438,
+    "wrist_diff": 6.609619140625
+  },
+  {
+    "timestamp": 1745201931.117413,
+    "back_angle": 107.31279754638672,
+    "knee_angle": 77.39214324951172,
+    "elbow_angle": 172.3111572265625,
+    "shoulder_tilt": 104.38957214355469,
+    "wrist_diff": 2.719879150390625
+  },
+  {
+    "timestamp": 1745201931.187001,
+    "back_angle": 103.93867492675781,
+    "knee_angle": 74.3473892211914,
+    "elbow_angle": 173.31610107421875,
+    "shoulder_tilt": 105.13357543945312,
+    "wrist_diff": 4.6746826171875
+  },
+  {
+    "timestamp": 1745201931.2506099,
+    "back_angle": 95.44999694824219,
+    "knee_angle": 66.72404479980469,
+    "elbow_angle": 174.1435089111328,
+    "shoulder_tilt": 105.57548522949219,
+    "wrist_diff": 4.18048095703125
+  },
+  {
+    "timestamp": 1745201931.313743,
+    "back_angle": 100.02194213867188,
+    "knee_angle": 71.00487518310547,
+    "elbow_angle": 175.19493103027344,
+    "shoulder_tilt": 105.27265167236328,
+    "wrist_diff": 8.866790771484375
+  },
+  {
+    "timestamp": 1745201931.385552,
+    "back_angle": 95.95153045654297,
+    "knee_angle": 66.8482437133789,
+    "elbow_angle": 174.24110412597656,
+    "shoulder_tilt": 105.52733612060547,
+    "wrist_diff": 5.527130126953125
+  },
+  {
+    "timestamp": 1745201931.453881,
+    "back_angle": 91.79552459716797,
+    "knee_angle": 67.94652557373047,
+    "elbow_angle": 171.98936462402344,
+    "shoulder_tilt": 104.8902816772461,
+    "wrist_diff": 8.30926513671875
+  },
+  {
+    "timestamp": 1745201931.519302,
+    "back_angle": 81.73365020751953,
+    "knee_angle": 63.83257293701172,
+    "elbow_angle": 172.3929901123047,
+    "shoulder_tilt": 108.27920532226562,
+    "wrist_diff": 9.47149658203125
+  },
+  {
+    "timestamp": 1745201931.5832949,
+    "back_angle": 74.72697448730469,
+    "knee_angle": 71.42269897460938,
+    "elbow_angle": 177.78273010253906,
+    "shoulder_tilt": 105.61788177490234,
+    "wrist_diff": 23.6070556640625
+  },
+  {
+    "timestamp": 1745201931.650955,
+    "back_angle": 69.32642364501953,
+    "knee_angle": 70.27543640136719,
+    "elbow_angle": 174.3374786376953,
+    "shoulder_tilt": 102.31465911865234,
+    "wrist_diff": 32.831817626953125
+  },
+  {
+    "timestamp": 1745201931.72619,
+    "back_angle": 69.37676239013672,
+    "knee_angle": 71.46355438232422,
+    "elbow_angle": 179.78147888183594,
+    "shoulder_tilt": 96.15599822998047,
+    "wrist_diff": 36.75146484375
+  },
+  {
+    "timestamp": 1745201931.8144739,
+    "back_angle": 71.15126037597656,
+    "knee_angle": 86.84351348876953,
+    "elbow_angle": 172.97119140625,
+    "shoulder_tilt": 90.51219177246094,
+    "wrist_diff": 36.86761474609375
+  },
+  {
+    "timestamp": 1745201931.883327,
+    "back_angle": 62.675533294677734,
+    "knee_angle": 77.26422882080078,
+    "elbow_angle": 171.0040283203125,
+    "shoulder_tilt": 87.42972564697266,
+    "wrist_diff": 34.84149169921875
+  },
+  {
+    "timestamp": 1745201931.950881,
+    "back_angle": 71.08636474609375,
+    "knee_angle": 95.45399475097656,
+    "elbow_angle": 169.95652770996094,
+    "shoulder_tilt": 85.98588562011719,
+    "wrist_diff": 42.107666015625
+  },
+  {
+    "timestamp": 1745201932.016653,
+    "back_angle": 69.0057373046875,
+    "knee_angle": 92.57340240478516,
+    "elbow_angle": 168.17208862304688,
+    "shoulder_tilt": 86.96458435058594,
+    "wrist_diff": 39.77423095703125
+  },
+  {
+    "timestamp": 1745201932.083991,
+    "back_angle": 64.78558349609375,
+    "knee_angle": 84.5592041015625,
+    "elbow_angle": 165.73638916015625,
+    "shoulder_tilt": 88.04150390625,
+    "wrist_diff": 40.4886474609375
+  },
+  {
+    "timestamp": 1745201932.1494458,
+    "back_angle": 56.36943817138672,
+    "knee_angle": 69.90846252441406,
+    "elbow_angle": 171.29501342773438,
+    "shoulder_tilt": 87.76725006103516,
+    "wrist_diff": 33.94097900390625
+  },
+  {
+    "timestamp": 1745201932.222226,
+    "back_angle": 60.663414001464844,
+    "knee_angle": 69.60205078125,
+    "elbow_angle": 177.76934814453125,
+    "shoulder_tilt": 88.12458038330078,
+    "wrist_diff": 29.5491943359375
+  },
+  {
+    "timestamp": 1745201932.2833111,
+    "back_angle": 56.05780029296875,
+    "knee_angle": 56.50063705444336,
+    "elbow_angle": 179.3141326904297,
+    "shoulder_tilt": 90.59984588623047,
+    "wrist_diff": 22.88458251953125
+  },
+  {
+    "timestamp": 1745201932.351636,
+    "back_angle": 64.93765258789062,
+    "knee_angle": 64.177734375,
+    "elbow_angle": 176.3411865234375,
+    "shoulder_tilt": 95.46084594726562,
+    "wrist_diff": 16.08001708984375
+  },
+  {
+    "timestamp": 1745201932.3516421,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201932.416831,
+    "back_angle": 64.4817886352539,
+    "knee_angle": 62.79435729980469,
+    "elbow_angle": 178.99867248535156,
+    "shoulder_tilt": 97.62342834472656,
+    "wrist_diff": 12.314483642578125
+  },
+  {
+    "timestamp": 1745201932.4168372,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201932.486666,
+    "back_angle": 72.06211853027344,
+    "knee_angle": 65.3619613647461,
+    "elbow_angle": 179.8643798828125,
+    "shoulder_tilt": 103.48571014404297,
+    "wrist_diff": 9.162689208984375
+  },
+  {
+    "timestamp": 1745201932.4866729,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201932.551687,
+    "back_angle": 95.54712677001953,
+    "knee_angle": 73.34369659423828,
+    "elbow_angle": 175.98875427246094,
+    "shoulder_tilt": 103.9245834350586,
+    "wrist_diff": 14.3572998046875
+  },
+  {
+    "timestamp": 1745201932.5517042,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201932.6153548,
+    "back_angle": 91.254638671875,
+    "knee_angle": 64.73933410644531,
+    "elbow_angle": 165.40048217773438,
+    "shoulder_tilt": 106.52239227294922,
+    "wrist_diff": 12.698455810546875
+  },
+  {
+    "timestamp": 1745201932.61536,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201932.6853812,
+    "back_angle": 96.20040130615234,
+    "knee_angle": 64.37635803222656,
+    "elbow_angle": 164.181640625,
+    "shoulder_tilt": 105.1043930053711,
+    "wrist_diff": 14.28448486328125
+  },
+  {
+    "timestamp": 1745201932.685388,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201932.74962,
+    "back_angle": 98.16582489013672,
+    "knee_angle": 68.08639526367188,
+    "elbow_angle": 167.7694854736328,
+    "shoulder_tilt": 109.33627319335938,
+    "wrist_diff": 23.876251220703125
+  },
+  {
+    "timestamp": 1745201932.7496371,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201932.8137522,
+    "back_angle": 87.91783905029297,
+    "knee_angle": 64.3521728515625,
+    "elbow_angle": 175.33645629882812,
+    "shoulder_tilt": 106.76323699951172,
+    "wrist_diff": 15.367156982421875
+  },
+  {
+    "timestamp": 1745201932.813759,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201932.881262,
+    "back_angle": 94.24961853027344,
+    "knee_angle": 73.70188903808594,
+    "elbow_angle": 174.98333740234375,
+    "shoulder_tilt": 107.44425201416016,
+    "wrist_diff": 10.2022705078125
+  },
+  {
+    "timestamp": 1745201932.881269,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201932.954824,
+    "back_angle": 85.23909759521484,
+    "knee_angle": 74.10633087158203,
+    "elbow_angle": 176.029296875,
+    "shoulder_tilt": 106.6629867553711,
+    "wrist_diff": 36.7122802734375
+  },
+  {
+    "timestamp": 1745201932.954838,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 35.37382888793945,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201933.017441,
+    "back_angle": 95.04290008544922,
+    "knee_angle": 87.93060302734375,
+    "elbow_angle": 179.0708465576172,
+    "shoulder_tilt": 102.29045104980469,
+    "wrist_diff": 39.042755126953125
+  },
+  {
+    "timestamp": 1745201933.017456,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 34.524845123291016,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201933.085838,
+    "back_angle": 92.85840606689453,
+    "knee_angle": 88.3077392578125,
+    "elbow_angle": 178.4498291015625,
+    "shoulder_tilt": 98.56875610351562,
+    "wrist_diff": 38.529754638671875
+  },
+  {
+    "timestamp": 1745201933.0858529,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 33.96024703979492,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201933.160373,
+    "back_angle": 87.06556701660156,
+    "knee_angle": 91.44670104980469,
+    "elbow_angle": 174.08026123046875,
+    "shoulder_tilt": 96.83722686767578,
+    "wrist_diff": 37.967254638671875
+  },
+  {
+    "timestamp": 1745201933.160388,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 34.6494026184082,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201933.318105,
+    "back_angle": 82.21430969238281,
+    "knee_angle": 90.5168685913086,
+    "elbow_angle": 174.90589904785156,
+    "shoulder_tilt": 91.4330825805664,
+    "wrist_diff": 45.38287353515625
+  },
+  {
+    "timestamp": 1745201933.318121,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 34.12950897216797,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201933.397002,
+    "back_angle": 80.74272918701172,
+    "knee_angle": 98.76847076416016,
+    "elbow_angle": 176.12095642089844,
+    "shoulder_tilt": 86.0058364868164,
+    "wrist_diff": 28.5247802734375
+  },
+  {
+    "timestamp": 1745201933.397023,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201933.482044,
+    "back_angle": 85.62283325195312,
+    "knee_angle": 105.56561279296875,
+    "elbow_angle": 179.24591064453125,
+    "shoulder_tilt": 86.72254180908203,
+    "wrist_diff": 35.7764892578125
+  },
+  {
+    "timestamp": 1745201933.4820511,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201933.556588,
+    "back_angle": 82.81932067871094,
+    "knee_angle": 102.64411163330078,
+    "elbow_angle": 178.67913818359375,
+    "shoulder_tilt": 86.54042053222656,
+    "wrist_diff": 36.38995361328125
+  },
+  {
+    "timestamp": 1745201933.556606,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201933.6180081,
+    "back_angle": 77.79844665527344,
+    "knee_angle": 93.91924285888672,
+    "elbow_angle": 176.70162963867188,
+    "shoulder_tilt": 85.41169738769531,
+    "wrist_diff": 30.589111328125
+  },
+  {
+    "timestamp": 1745201933.618026,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201933.692469,
+    "back_angle": 76.41593933105469,
+    "knee_angle": 92.21435546875,
+    "elbow_angle": 175.99058532714844,
+    "shoulder_tilt": 85.57447814941406,
+    "wrist_diff": 23.134765625
+  },
+  {
+    "timestamp": 1745201933.692487,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201933.7523909,
+    "back_angle": 76.41673278808594,
+    "knee_angle": 94.77545166015625,
+    "elbow_angle": 175.96884155273438,
+    "shoulder_tilt": 84.79373931884766,
+    "wrist_diff": 25.25921630859375
+  },
+  {
+    "timestamp": 1745201933.752396,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201933.8220532,
+    "back_angle": 72.50577545166016,
+    "knee_angle": 92.10641479492188,
+    "elbow_angle": 176.34071350097656,
+    "shoulder_tilt": 83.97935485839844,
+    "wrist_diff": 27.8970947265625
+  },
+  {
+    "timestamp": 1745201933.82206,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201933.88383,
+    "back_angle": 71.2146987915039,
+    "knee_angle": 90.47319793701172,
+    "elbow_angle": 175.3319091796875,
+    "shoulder_tilt": 83.63731384277344,
+    "wrist_diff": 22.84173583984375
+  },
+  {
+    "timestamp": 1745201933.8838358,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201933.951823,
+    "back_angle": 78.22196197509766,
+    "knee_angle": 95.43555450439453,
+    "elbow_angle": 175.77783203125,
+    "shoulder_tilt": 84.17427062988281,
+    "wrist_diff": 26.19891357421875
+  },
+  {
+    "timestamp": 1745201933.951829,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201934.0173938,
+    "back_angle": 71.13258361816406,
+    "knee_angle": 86.60598754882812,
+    "elbow_angle": 176.76600646972656,
+    "shoulder_tilt": 83.43891143798828,
+    "wrist_diff": 25.24072265625
+  },
+  {
+    "timestamp": 1745201934.0174,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201934.0866492,
+    "back_angle": 69.79998779296875,
+    "knee_angle": 86.93370819091797,
+    "elbow_angle": 176.35675048828125,
+    "shoulder_tilt": 83.4918441772461,
+    "wrist_diff": 22.6304931640625
+  },
+  {
+    "timestamp": 1745201934.086667,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201934.157818,
+    "back_angle": 74.18848419189453,
+    "knee_angle": 71.46985626220703,
+    "elbow_angle": 170.41526794433594,
+    "shoulder_tilt": 97.33323669433594,
+    "wrist_diff": 19.8121337890625
+  },
+  {
+    "timestamp": 1745201934.157836,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201934.217588,
+    "back_angle": 74.7391586303711,
+    "knee_angle": 75.60137176513672,
+    "elbow_angle": 169.59750366210938,
+    "shoulder_tilt": 98.06380462646484,
+    "wrist_diff": 20.942779541015625
+  },
+  {
+    "timestamp": 1745201934.2175941,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201934.285414,
+    "back_angle": 76.15572357177734,
+    "knee_angle": 71.33855438232422,
+    "elbow_angle": 170.8922119140625,
+    "shoulder_tilt": 100.91185760498047,
+    "wrist_diff": 22.29852294921875
+  },
+  {
+    "timestamp": 1745201934.285419,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201934.355428,
+    "back_angle": 80.7412109375,
+    "knee_angle": 71.12030029296875,
+    "elbow_angle": 173.45880126953125,
+    "shoulder_tilt": 104.27912139892578,
+    "wrist_diff": 23.580413818359375
+  },
+  {
+    "timestamp": 1745201934.355433,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201934.419852,
+    "back_angle": 79.34166717529297,
+    "knee_angle": 65.06365203857422,
+    "elbow_angle": 170.044921875,
+    "shoulder_tilt": 106.5726318359375,
+    "wrist_diff": 36.8223876953125
+  },
+  {
+    "timestamp": 1745201934.419859,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201934.485555,
+    "back_angle": 67.61124420166016,
+    "knee_angle": 56.4239387512207,
+    "elbow_angle": 169.7432861328125,
+    "shoulder_tilt": 105.88520812988281,
+    "wrist_diff": 21.64886474609375
+  },
+  {
+    "timestamp": 1745201934.485573,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201934.580551,
+    "back_angle": 83.39425659179688,
+    "knee_angle": 64.6484375,
+    "elbow_angle": 167.69677734375,
+    "shoulder_tilt": 101.98279571533203,
+    "wrist_diff": 11.701171875
+  },
+  {
+    "timestamp": 1745201934.580569,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201934.655479,
+    "back_angle": 111.2423095703125,
+    "knee_angle": 83.55937957763672,
+    "elbow_angle": 173.0985870361328,
+    "shoulder_tilt": 105.0477294921875,
+    "wrist_diff": 15.532806396484375
+  },
+  {
+    "timestamp": 1745201934.655497,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201934.750753,
+    "back_angle": 99.99722290039062,
+    "knee_angle": 77.8757553100586,
+    "elbow_angle": 170.78335571289062,
+    "shoulder_tilt": 104.12197875976562,
+    "wrist_diff": 3.2327880859375
+  },
+  {
+    "timestamp": 1745201934.750771,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201934.8411489,
+    "back_angle": 92.46290588378906,
+    "knee_angle": 75.75606536865234,
+    "elbow_angle": 173.1744842529297,
+    "shoulder_tilt": 108.85038757324219,
+    "wrist_diff": 8.7733154296875
+  },
+  {
+    "timestamp": 1745201934.841155,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201934.925799,
+    "back_angle": 93.57315063476562,
+    "knee_angle": 90.64579010009766,
+    "elbow_angle": 173.73385620117188,
+    "shoulder_tilt": 103.7083740234375,
+    "wrist_diff": 15.75640869140625
+  },
+  {
+    "timestamp": 1745201934.925815,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 34.1081657409668,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201934.9929779,
+    "back_angle": 85.71881103515625,
+    "knee_angle": 87.06926727294922,
+    "elbow_angle": 175.67123413085938,
+    "shoulder_tilt": 102.66114807128906,
+    "wrist_diff": 31.726593017578125
+  },
+  {
+    "timestamp": 1745201934.992993,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 40.463409423828125,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201935.054316,
+    "back_angle": 80.87975311279297,
+    "knee_angle": 79.58988952636719,
+    "elbow_angle": 176.5723876953125,
+    "shoulder_tilt": 98.72018432617188,
+    "wrist_diff": 23.3056640625
+  },
+  {
+    "timestamp": 1745201935.0543308,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 33.9951286315918,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201935.120144,
+    "back_angle": 68.6222152709961,
+    "knee_angle": 80.527587890625,
+    "elbow_angle": 173.21348571777344,
+    "shoulder_tilt": 92.40477752685547,
+    "wrist_diff": 18.212493896484375
+  },
+  {
+    "timestamp": 1745201935.120161,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 34.497501373291016,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201935.1871302,
+    "back_angle": 67.54541778564453,
+    "knee_angle": 75.17822265625,
+    "elbow_angle": 175.52420043945312,
+    "shoulder_tilt": 88.10346221923828,
+    "wrist_diff": 26.43505859375
+  },
+  {
+    "timestamp": 1745201935.187145,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 145.49290466308594,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201935.253557,
+    "back_angle": 64.7115478515625,
+    "knee_angle": 77.37858581542969,
+    "elbow_angle": 176.9517364501953,
+    "shoulder_tilt": 87.30615234375,
+    "wrist_diff": 21.95660400390625
+  },
+  {
+    "timestamp": 1745201935.253576,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201935.316386,
+    "back_angle": 65.66552734375,
+    "knee_angle": 79.07191467285156,
+    "elbow_angle": 173.79566955566406,
+    "shoulder_tilt": 88.15225219726562,
+    "wrist_diff": 22.5914306640625
+  },
+  {
+    "timestamp": 1745201935.316401,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 146.7494659423828,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201935.383447,
+    "back_angle": 65.03890991210938,
+    "knee_angle": 77.66117858886719,
+    "elbow_angle": 174.25596618652344,
+    "shoulder_tilt": 89.10975646972656,
+    "wrist_diff": 22.34942626953125
+  },
+  {
+    "timestamp": 1745201935.383462,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 145.90594482421875,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201935.450919,
+    "back_angle": 66.13980865478516,
+    "knee_angle": 75.57656860351562,
+    "elbow_angle": 177.51058959960938,
+    "shoulder_tilt": 88.94764709472656,
+    "wrist_diff": 26.9483642578125
+  },
+  {
+    "timestamp": 1745201935.450933,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 36.312843322753906,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201935.518951,
+    "back_angle": 67.46090698242188,
+    "knee_angle": 74.46903228759766,
+    "elbow_angle": 176.79092407226562,
+    "shoulder_tilt": 89.54559326171875,
+    "wrist_diff": 24.8883056640625
+  },
+  {
+    "timestamp": 1745201935.518966,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 146.8413848876953,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201935.5849118,
+    "back_angle": 65.60127258300781,
+    "knee_angle": 70.73228454589844,
+    "elbow_angle": 179.39637756347656,
+    "shoulder_tilt": 91.97083282470703,
+    "wrist_diff": 12.78240966796875
+  },
+  {
+    "timestamp": 1745201935.584926,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 145.9808349609375,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201935.655572,
+    "back_angle": 67.74515533447266,
+    "knee_angle": 71.02481079101562,
+    "elbow_angle": 178.9854736328125,
+    "shoulder_tilt": 96.16602325439453,
+    "wrist_diff": 6.963592529296875
+  },
+  {
+    "timestamp": 1745201935.655587,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 145.76141357421875,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201935.71924,
+    "back_angle": 76.97809600830078,
+    "knee_angle": 69.72151947021484,
+    "elbow_angle": 172.54116821289062,
+    "shoulder_tilt": 105.45341491699219,
+    "wrist_diff": 9.32568359375
+  },
+  {
+    "timestamp": 1745201935.719258,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201935.785871,
+    "back_angle": 82.25536346435547,
+    "knee_angle": 67.04736328125,
+    "elbow_angle": 175.81832885742188,
+    "shoulder_tilt": 108.87886047363281,
+    "wrist_diff": 4.489410400390625
+  },
+  {
+    "timestamp": 1745201935.785888,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201935.852204,
+    "back_angle": 86.05374145507812,
+    "knee_angle": 67.7578125,
+    "elbow_angle": 177.89968872070312,
+    "shoulder_tilt": 106.11112213134766,
+    "wrist_diff": 3.952880859375
+  },
+  {
+    "timestamp": 1745201935.852221,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201935.916072,
+    "back_angle": 96.7952651977539,
+    "knee_angle": 70.0005111694336,
+    "elbow_angle": 178.6315460205078,
+    "shoulder_tilt": 106.16473388671875,
+    "wrist_diff": 0.8226318359375
+  },
+  {
+    "timestamp": 1745201935.9160872,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 35.076385498046875,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201935.9895198,
+    "back_angle": 94.73152160644531,
+    "knee_angle": 67.94024658203125,
+    "elbow_angle": 179.79063415527344,
+    "shoulder_tilt": 106.54411315917969,
+    "wrist_diff": 5.186431884765625
+  },
+  {
+    "timestamp": 1745201935.989537,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201936.049191,
+    "back_angle": 96.12818145751953,
+    "knee_angle": 65.53750610351562,
+    "elbow_angle": 179.18601989746094,
+    "shoulder_tilt": 106.59220886230469,
+    "wrist_diff": 3.346099853515625
+  },
+  {
+    "timestamp": 1745201936.0492082,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201936.121545,
+    "back_angle": 96.028076171875,
+    "knee_angle": 64.92343139648438,
+    "elbow_angle": 178.4290313720703,
+    "shoulder_tilt": 106.440185546875,
+    "wrist_diff": 3.934539794921875
+  },
+  {
+    "timestamp": 1745201936.121562,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201936.183617,
+    "back_angle": 87.97540283203125,
+    "knee_angle": 62.28274154663086,
+    "elbow_angle": 178.64866638183594,
+    "shoulder_tilt": 107.04208374023438,
+    "wrist_diff": 7.30987548828125
+  },
+  {
+    "timestamp": 1745201936.267549,
+    "back_angle": 84.87837219238281,
+    "knee_angle": 62.30251693725586,
+    "elbow_angle": 177.0238037109375,
+    "shoulder_tilt": 106.38439178466797,
+    "wrist_diff": 9.889068603515625
+  },
+  {
+    "timestamp": 1745201936.353332,
+    "back_angle": 82.3915023803711,
+    "knee_angle": 74.02397918701172,
+    "elbow_angle": 178.57301330566406,
+    "shoulder_tilt": 105.3301010131836,
+    "wrist_diff": 13.838714599609375
+  },
+  {
+    "timestamp": 1745201936.35335,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201936.427149,
+    "back_angle": 79.1455307006836,
+    "knee_angle": 72.38851165771484,
+    "elbow_angle": 174.74009704589844,
+    "shoulder_tilt": 101.52931213378906,
+    "wrist_diff": 28.4188232421875
+  },
+  {
+    "timestamp": 1745201936.427163,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 34.64110565185547,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201936.48896,
+    "back_angle": 79.809326171875,
+    "knee_angle": 82.86942291259766,
+    "elbow_angle": 178.0045166015625,
+    "shoulder_tilt": 99.02658081054688,
+    "wrist_diff": 36.552581787109375
+  },
+  {
+    "timestamp": 1745201936.488978,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201936.5553658,
+    "back_angle": 68.87445831298828,
+    "knee_angle": 73.66078186035156,
+    "elbow_angle": 178.62925720214844,
+    "shoulder_tilt": 92.71505737304688,
+    "wrist_diff": 35.89697265625
+  },
+  {
+    "timestamp": 1745201936.555381,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 34.20185089111328,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201936.6205592,
+    "back_angle": 67.02245330810547,
+    "knee_angle": 77.55033874511719,
+    "elbow_angle": 177.24081420898438,
+    "shoulder_tilt": 90.08777618408203,
+    "wrist_diff": 36.37408447265625
+  },
+  {
+    "timestamp": 1745201936.620577,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201936.686096,
+    "back_angle": 77.39891052246094,
+    "knee_angle": 100.17362213134766,
+    "elbow_angle": 170.1111602783203,
+    "shoulder_tilt": 87.65018463134766,
+    "wrist_diff": 40.10528564453125
+  },
+  {
+    "timestamp": 1745201936.686103,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201936.753999,
+    "back_angle": 72.30452728271484,
+    "knee_angle": 97.15039825439453,
+    "elbow_angle": 170.69009399414062,
+    "shoulder_tilt": 87.03845977783203,
+    "wrist_diff": 42.99615478515625
+  },
+  {
+    "timestamp": 1745201936.754005,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201936.816917,
+    "back_angle": 67.34725189208984,
+    "knee_angle": 86.79349517822266,
+    "elbow_angle": 166.89158630371094,
+    "shoulder_tilt": 86.43421173095703,
+    "wrist_diff": 35.28753662109375
+  },
+  {
+    "timestamp": 1745201936.8169222,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201936.886338,
+    "back_angle": 66.32483673095703,
+    "knee_angle": 87.07528686523438,
+    "elbow_angle": 166.59747314453125,
+    "shoulder_tilt": 87.38278198242188,
+    "wrist_diff": 41.84307861328125
+  },
+  {
+    "timestamp": 1745201936.8863559,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201936.95391,
+    "back_angle": 71.90889739990234,
+    "knee_angle": 90.86702728271484,
+    "elbow_angle": 170.5390167236328,
+    "shoulder_tilt": 87.87310791015625,
+    "wrist_diff": 37.7994384765625
+  },
+  {
+    "timestamp": 1745201936.9539268,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201937.01842,
+    "back_angle": 65.09196472167969,
+    "knee_angle": 83.11587524414062,
+    "elbow_angle": 174.13685607910156,
+    "shoulder_tilt": 89.49860382080078,
+    "wrist_diff": 29.5516357421875
+  },
+  {
+    "timestamp": 1745201937.0184262,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201937.086337,
+    "back_angle": 64.73377990722656,
+    "knee_angle": 68.43580627441406,
+    "elbow_angle": 175.18203735351562,
+    "shoulder_tilt": 90.990966796875,
+    "wrist_diff": 24.3968505859375
+  },
+  {
+    "timestamp": 1745201937.0863428,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201937.155576,
+    "back_angle": 66.72590637207031,
+    "knee_angle": 67.2197494506836,
+    "elbow_angle": 176.60153198242188,
+    "shoulder_tilt": 95.48592376708984,
+    "wrist_diff": 6.86883544921875
+  },
+  {
+    "timestamp": 1745201937.155582,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201937.223358,
+    "back_angle": 69.3906021118164,
+    "knee_angle": 65.93507385253906,
+    "elbow_angle": 178.9893341064453,
+    "shoulder_tilt": 98.34375,
+    "wrist_diff": 12.815887451171875
+  },
+  {
+    "timestamp": 1745201937.223364,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201937.287758,
+    "back_angle": 72.54244995117188,
+    "knee_angle": 65.16621398925781,
+    "elbow_angle": 170.95599365234375,
+    "shoulder_tilt": 100.3070297241211,
+    "wrist_diff": 28.210418701171875
+  },
+  {
+    "timestamp": 1745201937.2877629,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201937.354871,
+    "back_angle": 93.39064025878906,
+    "knee_angle": 71.15266418457031,
+    "elbow_angle": 171.2722625732422,
+    "shoulder_tilt": 106.0997085571289,
+    "wrist_diff": 14.128509521484375
+  },
+  {
+    "timestamp": 1745201937.354877,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201937.4232268,
+    "back_angle": 95.79376983642578,
+    "knee_angle": 65.73831176757812,
+    "elbow_angle": 165.5870819091797,
+    "shoulder_tilt": 102.9879150390625,
+    "wrist_diff": 13.704620361328125
+  },
+  {
+    "timestamp": 1745201937.423232,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201937.485427,
+    "back_angle": 100.350830078125,
+    "knee_angle": 68.45623016357422,
+    "elbow_angle": 159.458251953125,
+    "shoulder_tilt": 108.26283264160156,
+    "wrist_diff": 22.064697265625
+  },
+  {
+    "timestamp": 1745201937.485433,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201937.5549068,
+    "back_angle": 98.43598175048828,
+    "knee_angle": 66.55663299560547,
+    "elbow_angle": 161.86346435546875,
+    "shoulder_tilt": 104.17623138427734,
+    "wrist_diff": 8.9317626953125
+  },
+  {
+    "timestamp": 1745201937.554913,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201937.6206589,
+    "back_angle": 97.59706115722656,
+    "knee_angle": 69.18528747558594,
+    "elbow_angle": 167.23143005371094,
+    "shoulder_tilt": 105.32038116455078,
+    "wrist_diff": 17.65850830078125
+  },
+  {
+    "timestamp": 1745201937.689213,
+    "back_angle": 87.22118377685547,
+    "knee_angle": 67.24453735351562,
+    "elbow_angle": 173.88575744628906,
+    "shoulder_tilt": 106.71805572509766,
+    "wrist_diff": 6.293792724609375
+  },
+  {
+    "timestamp": 1745201937.7525692,
+    "back_angle": 89.60771942138672,
+    "knee_angle": 77.69996643066406,
+    "elbow_angle": 175.15013122558594,
+    "shoulder_tilt": 103.5489730834961,
+    "wrist_diff": 29.33367919921875
+  },
+  {
+    "timestamp": 1745201937.752587,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201937.818681,
+    "back_angle": 92.20594024658203,
+    "knee_angle": 84.19247436523438,
+    "elbow_angle": 172.48941040039062,
+    "shoulder_tilt": 101.52291107177734,
+    "wrist_diff": 47.97607421875
+  },
+  {
+    "timestamp": 1745201937.8186948,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 34.04454803466797,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201937.886745,
+    "back_angle": 87.98098754882812,
+    "knee_angle": 87.34904479980469,
+    "elbow_angle": 176.24656677246094,
+    "shoulder_tilt": 98.04542541503906,
+    "wrist_diff": 40.315704345703125
+  },
+  {
+    "timestamp": 1745201937.886763,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201937.956458,
+    "back_angle": 90.06103515625,
+    "knee_angle": 93.04058074951172,
+    "elbow_angle": 174.97401428222656,
+    "shoulder_tilt": 97.20984649658203,
+    "wrist_diff": 42.019775390625
+  },
+  {
+    "timestamp": 1745201937.9564748,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 35.50691604614258,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201938.023065,
+    "back_angle": 82.87876892089844,
+    "knee_angle": 89.42514038085938,
+    "elbow_angle": 169.9083709716797,
+    "shoulder_tilt": 93.73677062988281,
+    "wrist_diff": 42.485595703125
+  },
+  {
+    "timestamp": 1745201938.023082,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201938.086875,
+    "back_angle": 88.96220397949219,
+    "knee_angle": 99.7596435546875,
+    "elbow_angle": 179.74282836914062,
+    "shoulder_tilt": 89.64159393310547,
+    "wrist_diff": 50.502685546875
+  },
+  {
+    "timestamp": 1745201938.0868921,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201938.1549509,
+    "back_angle": 82.73748779296875,
+    "knee_angle": 96.42855072021484,
+    "elbow_angle": 173.58505249023438,
+    "shoulder_tilt": 88.98426818847656,
+    "wrist_diff": 40.86895751953125
+  },
+  {
+    "timestamp": 1745201938.154968,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201938.232661,
+    "back_angle": 84.28419494628906,
+    "knee_angle": 103.45760345458984,
+    "elbow_angle": 174.1981201171875,
+    "shoulder_tilt": 87.8416748046875,
+    "wrist_diff": 39.14593505859375
+  },
+  {
+    "timestamp": 1745201938.232667,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201938.316056,
+    "back_angle": 81.75052642822266,
+    "knee_angle": 107.67078399658203,
+    "elbow_angle": 174.7071533203125,
+    "shoulder_tilt": 85.50010681152344,
+    "wrist_diff": 40.83526611328125
+  },
+  {
+    "timestamp": 1745201938.316064,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201938.3912241,
+    "back_angle": 79.47496032714844,
+    "knee_angle": 100.96575927734375,
+    "elbow_angle": 175.6779327392578,
+    "shoulder_tilt": 85.520751953125,
+    "wrist_diff": 28.68218994140625
+  },
+  {
+    "timestamp": 1745201938.391231,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201938.450637,
+    "back_angle": 79.72355651855469,
+    "knee_angle": 96.20966339111328,
+    "elbow_angle": 175.13400268554688,
+    "shoulder_tilt": 86.0797119140625,
+    "wrist_diff": 30.55889892578125
+  },
+  {
+    "timestamp": 1745201938.450655,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201938.518247,
+    "back_angle": 80.84166717529297,
+    "knee_angle": 98.21761322021484,
+    "elbow_angle": 174.83334350585938,
+    "shoulder_tilt": 84.57522583007812,
+    "wrist_diff": 21.6077880859375
+  },
+  {
+    "timestamp": 1745201938.518262,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 35.26201248168945,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201938.590366,
+    "back_angle": 78.77226257324219,
+    "knee_angle": 97.51203155517578,
+    "elbow_angle": 176.5798797607422,
+    "shoulder_tilt": 83.965087890625,
+    "wrist_diff": 19.48370361328125
+  },
+  {
+    "timestamp": 1745201938.590373,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201938.660597,
+    "back_angle": 75.47966766357422,
+    "knee_angle": 93.89205932617188,
+    "elbow_angle": 176.431396484375,
+    "shoulder_tilt": 83.61530303955078,
+    "wrist_diff": 22.5257568359375
+  },
+  {
+    "timestamp": 1745201938.721217,
+    "back_angle": 77.14810943603516,
+    "knee_angle": 94.69468688964844,
+    "elbow_angle": 174.43406677246094,
+    "shoulder_tilt": 84.8404769897461,
+    "wrist_diff": 31.40594482421875
+  },
+  {
+    "timestamp": 1745201938.787895,
+    "back_angle": 82.44574737548828,
+    "knee_angle": 106.66651153564453,
+    "elbow_angle": 175.4717254638672,
+    "shoulder_tilt": 87.00171661376953,
+    "wrist_diff": 32.11712646484375
+  },
+  {
+    "timestamp": 1745201938.8553028,
+    "back_angle": 75.7286605834961,
+    "knee_angle": 96.42630004882812,
+    "elbow_angle": 173.17738342285156,
+    "shoulder_tilt": 83.41507720947266,
+    "wrist_diff": 24.959716796875
+  },
+  {
+    "timestamp": 1745201938.8553169,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 70.62281036376953,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201938.920306,
+    "back_angle": 74.33296203613281,
+    "knee_angle": 91.37257385253906,
+    "elbow_angle": 173.1190643310547,
+    "shoulder_tilt": 84.54212188720703,
+    "wrist_diff": 28.98883056640625
+  },
+  {
+    "timestamp": 1745201938.920321,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 48.32878875732422,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201938.9940548,
+    "back_angle": 79.1684341430664,
+    "knee_angle": 75.51160430908203,
+    "elbow_angle": 177.5986328125,
+    "shoulder_tilt": 98.69523620605469,
+    "wrist_diff": 30.32244873046875
+  },
+  {
+    "timestamp": 1745201938.994061,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201939.05474,
+    "back_angle": 78.71831512451172,
+    "knee_angle": 77.2782211303711,
+    "elbow_angle": 174.34988403320312,
+    "shoulder_tilt": 97.6743392944336,
+    "wrist_diff": 25.983367919921875
+  },
+  {
+    "timestamp": 1745201939.054757,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201939.1218078,
+    "back_angle": 76.23590850830078,
+    "knee_angle": 72.3204345703125,
+    "elbow_angle": 176.52293395996094,
+    "shoulder_tilt": 101.79061126708984,
+    "wrist_diff": 21.812103271484375
+  },
+  {
+    "timestamp": 1745201939.121814,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201939.185992,
+    "back_angle": 84.81624603271484,
+    "knee_angle": 71.33104705810547,
+    "elbow_angle": 171.94891357421875,
+    "shoulder_tilt": 108.55558013916016,
+    "wrist_diff": 39.0157470703125
+  },
+  {
+    "timestamp": 1745201939.1860101,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201939.2589262,
+    "back_angle": 82.38397216796875,
+    "knee_angle": 72.6857681274414,
+    "elbow_angle": 168.750732421875,
+    "shoulder_tilt": 104.72508239746094,
+    "wrist_diff": 50.353790283203125
+  },
+  {
+    "timestamp": 1745201939.320352,
+    "back_angle": 90.7779312133789,
+    "knee_angle": 74.052978515625,
+    "elbow_angle": 159.6255645751953,
+    "shoulder_tilt": 98.54664611816406,
+    "wrist_diff": 41.332977294921875
+  },
+  {
+    "timestamp": 1745201939.38259,
+    "back_angle": 77.36514282226562,
+    "knee_angle": 60.92560577392578,
+    "elbow_angle": 170.6754608154297,
+    "shoulder_tilt": 104.46810150146484,
+    "wrist_diff": 21.577392578125
+  },
+  {
+    "timestamp": 1745201939.4509492,
+    "back_angle": 101.12564849853516,
+    "knee_angle": 70.4630355834961,
+    "elbow_angle": 178.4912872314453,
+    "shoulder_tilt": 105.27635192871094,
+    "wrist_diff": 13.006072998046875
+  },
+  {
+    "timestamp": 1745201939.522953,
+    "back_angle": 95.35829162597656,
+    "knee_angle": 67.68334197998047,
+    "elbow_angle": 136.37413024902344,
+    "shoulder_tilt": 106.76966094970703,
+    "wrist_diff": 3.22265625
+  },
+  {
+    "timestamp": 1745201939.5843241,
+    "back_angle": 99.78944396972656,
+    "knee_angle": 78.20191955566406,
+    "elbow_angle": 35.17976379394531,
+    "shoulder_tilt": 108.28128051757812,
+    "wrist_diff": 3.887939453125
+  },
+  {
+    "timestamp": 1745201939.652409,
+    "back_angle": 104.42198181152344,
+    "knee_angle": 84.16988372802734,
+    "elbow_angle": 39.884483337402344,
+    "shoulder_tilt": 106.2228012084961,
+    "wrist_diff": 9.391571044921875
+  },
+  {
+    "timestamp": 1745201939.722728,
+    "back_angle": 90.18975067138672,
+    "knee_angle": 82.40731811523438,
+    "elbow_angle": 168.18028259277344,
+    "shoulder_tilt": 102.97898864746094,
+    "wrist_diff": 18.664520263671875
+  },
+  {
+    "timestamp": 1745201939.786992,
+    "back_angle": 87.56228637695312,
+    "knee_angle": 84.41835021972656,
+    "elbow_angle": 174.2269744873047,
+    "shoulder_tilt": 103.0902328491211,
+    "wrist_diff": 35.601776123046875
+  },
+  {
+    "timestamp": 1745201939.853389,
+    "back_angle": 85.13674926757812,
+    "knee_angle": 84.02462768554688,
+    "elbow_angle": 175.52413940429688,
+    "shoulder_tilt": 101.27668762207031,
+    "wrist_diff": 38.834320068359375
+  },
+  {
+    "timestamp": 1745201939.922845,
+    "back_angle": 79.59217071533203,
+    "knee_angle": 81.35027313232422,
+    "elbow_angle": 174.6509552001953,
+    "shoulder_tilt": 96.73646545410156,
+    "wrist_diff": 30.541656494140625
+  },
+  {
+    "timestamp": 1745201939.99069,
+    "back_angle": 71.59990692138672,
+    "knee_angle": 80.15325927734375,
+    "elbow_angle": 168.00540161132812,
+    "shoulder_tilt": 92.59605407714844,
+    "wrist_diff": 22.8026123046875
+  },
+  {
+    "timestamp": 1745201940.069345,
+    "back_angle": 65.72687530517578,
+    "knee_angle": 75.83800506591797,
+    "elbow_angle": 168.70884704589844,
+    "shoulder_tilt": 89.8126449584961,
+    "wrist_diff": 22.49249267578125
+  },
+  {
+    "timestamp": 1745201940.1523101,
+    "back_angle": 66.901123046875,
+    "knee_angle": 82.32624816894531,
+    "elbow_angle": 172.91326904296875,
+    "shoulder_tilt": 90.37326049804688,
+    "wrist_diff": 31.2120361328125
+  },
+  {
+    "timestamp": 1745201940.222303,
+    "back_angle": 63.52588653564453,
+    "knee_angle": 79.9939956665039,
+    "elbow_angle": 170.99366760253906,
+    "shoulder_tilt": 90.901611328125,
+    "wrist_diff": 34.98681640625
+  },
+  {
+    "timestamp": 1745201940.287863,
+    "back_angle": 67.98163604736328,
+    "knee_angle": 81.70223999023438,
+    "elbow_angle": 172.63421630859375,
+    "shoulder_tilt": 92.10850524902344,
+    "wrist_diff": 36.5172119140625
+  },
+  {
+    "timestamp": 1745201940.357018,
+    "back_angle": 69.55125427246094,
+    "knee_angle": 80.20796966552734,
+    "elbow_angle": 174.0280303955078,
+    "shoulder_tilt": 90.12812805175781,
+    "wrist_diff": 18.47552490234375
+  },
+  {
+    "timestamp": 1745201940.424653,
+    "back_angle": 72.09542846679688,
+    "knee_angle": 77.76265716552734,
+    "elbow_angle": 176.14642333984375,
+    "shoulder_tilt": 95.18065643310547,
+    "wrist_diff": 7.13702392578125
+  },
+  {
+    "timestamp": 1745201940.489842,
+    "back_angle": 70.48229217529297,
+    "knee_angle": 72.81771850585938,
+    "elbow_angle": 177.910888671875,
+    "shoulder_tilt": 99.87109375,
+    "wrist_diff": 15.88360595703125
+  },
+  {
+    "timestamp": 1745201940.560062,
+    "back_angle": 82.27405548095703,
+    "knee_angle": 77.95045471191406,
+    "elbow_angle": 176.65243530273438,
+    "shoulder_tilt": 105.2965316772461,
+    "wrist_diff": 21.67926025390625
+  },
+  {
+    "timestamp": 1745201940.6548421,
+    "back_angle": 84.70872497558594,
+    "knee_angle": 76.76383972167969,
+    "elbow_angle": 173.94125366210938,
+    "shoulder_tilt": 101.45145416259766,
+    "wrist_diff": 3.489654541015625
+  },
+  {
+    "timestamp": 1745201940.737992,
+    "back_angle": 87.64647674560547,
+    "knee_angle": 66.51966857910156,
+    "elbow_angle": 177.8251495361328,
+    "shoulder_tilt": 106.1266098022461,
+    "wrist_diff": 5.962158203125
+  },
+  {
+    "timestamp": 1745201940.8242738,
+    "back_angle": 84.2662353515625,
+    "knee_angle": 59.53200149536133,
+    "elbow_angle": 173.52182006835938,
+    "shoulder_tilt": 107.78783416748047,
+    "wrist_diff": 1.368072509765625
+  },
+  {
+    "timestamp": 1745201940.887624,
+    "back_angle": 90.54869842529297,
+    "knee_angle": 60.508033752441406,
+    "elbow_angle": 170.12588500976562,
+    "shoulder_tilt": 108.39694213867188,
+    "wrist_diff": 10.1636962890625
+  },
+  {
+    "timestamp": 1745201940.8876312,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201940.954993,
+    "back_angle": 85.14875030517578,
+    "knee_angle": 58.18841552734375,
+    "elbow_angle": 170.41908264160156,
+    "shoulder_tilt": 108.59343719482422,
+    "wrist_diff": 14.134124755859375
+  },
+  {
+    "timestamp": 1745201940.9550002,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201940.955016,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201941.017914,
+    "back_angle": 78.28527069091797,
+    "knee_angle": 54.627052307128906,
+    "elbow_angle": 167.86019897460938,
+    "shoulder_tilt": 107.23148345947266,
+    "wrist_diff": 16.56378173828125
+  },
+  {
+    "timestamp": 1745201941.017921,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201941.017937,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201941.0859368,
+    "back_angle": 75.16392517089844,
+    "knee_angle": 56.62568664550781,
+    "elbow_angle": 175.10604858398438,
+    "shoulder_tilt": 106.52466583251953,
+    "wrist_diff": 14.189422607421875
+  },
+  {
+    "timestamp": 1745201941.0859451,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": 0.0
+  },
+  {
+    "timestamp": 1745201941.08596,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201941.1562681,
+    "back_angle": 81.93667602539062,
+    "knee_angle": 72.08807373046875,
+    "elbow_angle": 174.5985107421875,
+    "shoulder_tilt": 105.57221984863281,
+    "wrist_diff": 17.276519775390625
+  },
+  {
+    "timestamp": 1745201941.156275,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": 0.0
+  },
+  {
+    "timestamp": 1745201941.1562922,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201941.224118,
+    "back_angle": 76.20767974853516,
+    "knee_angle": 71.91449737548828,
+    "elbow_angle": 175.85313415527344,
+    "shoulder_tilt": 104.79463958740234,
+    "wrist_diff": 15.920928955078125
+  },
+  {
+    "timestamp": 1745201941.224125,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": 0.0
+  },
+  {
+    "timestamp": 1745201941.224138,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 74.6627426147461,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201941.289567,
+    "back_angle": 68.81350708007812,
+    "knee_angle": 69.0820083618164,
+    "elbow_angle": 179.7953643798828,
+    "shoulder_tilt": 102.96424102783203,
+    "wrist_diff": 23.02069091796875
+  },
+  {
+    "timestamp": 1745201941.289574,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": 0.0
+  },
+  {
+    "timestamp": 1745201941.289587,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 147.07408142089844,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201941.358476,
+    "back_angle": 79.12843322753906,
+    "knee_angle": 82.0265884399414,
+    "elbow_angle": 174.2516326904297,
+    "shoulder_tilt": 101.73614501953125,
+    "wrist_diff": 47.82891845703125
+  },
+  {
+    "timestamp": 1745201941.358482,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201941.42282,
+    "back_angle": 65.60787963867188,
+    "knee_angle": 70.34129333496094,
+    "elbow_angle": 179.3025360107422,
+    "shoulder_tilt": 92.8323745727539,
+    "wrist_diff": 36.5028076171875
+  },
+  {
+    "timestamp": 1745201941.422827,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201941.422843,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201941.4875982,
+    "back_angle": 70.7294692993164,
+    "knee_angle": 84.99349975585938,
+    "elbow_angle": 172.30801391601562,
+    "shoulder_tilt": 91.00421142578125,
+    "wrist_diff": 45.36181640625
+  },
+  {
+    "timestamp": 1745201941.487605,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": 0.0
+  },
+  {
+    "timestamp": 1745201941.4876091,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201941.5544,
+    "back_angle": 70.36124420166016,
+    "knee_angle": 89.69324493408203,
+    "elbow_angle": 171.31246948242188,
+    "shoulder_tilt": 90.02594757080078,
+    "wrist_diff": 45.57647705078125
+  },
+  {
+    "timestamp": 1745201941.554407,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201941.55442,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 34.41522979736328,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201941.621849,
+    "back_angle": 68.8603744506836,
+    "knee_angle": 91.59780883789062,
+    "elbow_angle": 172.61537170410156,
+    "shoulder_tilt": 89.67000579833984,
+    "wrist_diff": 49.95904541015625
+  },
+  {
+    "timestamp": 1745201941.621856,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": 0.0
+  },
+  {
+    "timestamp": 1745201941.621869,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": 34.026397705078125,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201941.6886778,
+    "back_angle": 60.620662689208984,
+    "knee_angle": 75.45675659179688,
+    "elbow_angle": 170.5679473876953,
+    "shoulder_tilt": 89.15524291992188,
+    "wrist_diff": 38.51715087890625
+  },
+  {
+    "timestamp": 1745201941.688685,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201941.688689,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201941.758539,
+    "back_angle": 65.79510498046875,
+    "knee_angle": 84.24562072753906,
+    "elbow_angle": 171.42921447753906,
+    "shoulder_tilt": 89.67957305908203,
+    "wrist_diff": 42.78399658203125
+  },
+  {
+    "timestamp": 1745201941.758545,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201941.75856,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": NaN,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201941.823311,
+    "back_angle": 61.725440979003906,
+    "knee_angle": 78.79179382324219,
+    "elbow_angle": 171.60511779785156,
+    "shoulder_tilt": 92.39788055419922,
+    "wrist_diff": 40.31561279296875
+  },
+  {
+    "timestamp": 1745201941.823318,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201941.823322,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201941.891074,
+    "back_angle": 64.28074645996094,
+    "knee_angle": 77.16853332519531,
+    "elbow_angle": 172.2865447998047,
+    "shoulder_tilt": 87.99925231933594,
+    "wrist_diff": 32.65618896484375
+  },
+  {
+    "timestamp": 1745201941.8910809,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201941.891086,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201941.9549708,
+    "back_angle": 65.66458892822266,
+    "knee_angle": 74.16458892822266,
+    "elbow_angle": 175.9052734375,
+    "shoulder_tilt": 92.77118682861328,
+    "wrist_diff": 23.58526611328125
+  },
+  {
+    "timestamp": 1745201941.954978,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  },
+  {
+    "timestamp": 1745201941.9549818,
+    "back_angle": null,
+    "knee_angle": null,
+    "elbow_angle": null,
+    "shoulder_tilt": null,
+    "wrist_diff": null
+  }
+]

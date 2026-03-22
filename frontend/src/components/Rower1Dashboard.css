@@ -1,0 +1,42 @@
+.rower1-dashboard {
+  /* Main dashboard container */
+  padding-top: 0.5rem;
+}
+
+.rower1-main {
+  /* Main content area - adjust top padding here */
+  padding-top: 0rem; /* Add padding above the content */
+  /* padding-bottom: 30rem */
+}
+
+.rower1-grid {
+  /* Grid container - adjust gap between sections */
+  gap: 0.75rem; /* Reduced gap between grid items */
+}
+
+.rower1-top-section {
+  /* Top sections (Video Feed and Metrics) */
+  margin-bottom: 0.5rem; /* Less space between top and bottom rows */
+}
+
+.rower1-bottom-section {
+  /* Bottom sections (Force Curve and AI Coach) */
+  margin-top: 0; /* No additional top margin */
+}
+
+/* Individual section adjustments if needed */
+.rower1-video-section {
+  /* Video feed specific styling */
+}
+
+.rower1-metrics-section {
+  /* Metrics specific styling */
+}
+
+.rower1-force-curve-section {
+  /* Force curve specific styling */
+}
+
+.rower1-ai-coach-section {
+  /* AI coach specific styling */
+}

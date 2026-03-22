@@ -1,0 +1,17 @@
+FROM dustynv/l4t-ml:r35.4.1
+
+# Install Jetson-safe system dependencies (no OpenCV override)
+RUN apt-get update && apt-get install -y \
+    gstreamer1.0-rtsp iputils-ping less htop ffmpeg \
+ && rm -rf /var/lib/apt/lists/*
+
+# WORKDIR /app
+# COPY . .
+ADD requirements.txt requirements.txt
+# Install Python packages using your exact pinned versions
+RUN pip3 install --no-cache-dir -r requirements.txt
+RUN pip3 install ultralytics==8.1.23 --no-deps
+RUN pip3 install shapely --no-deps
+
+WORKDIR /home/fkc
+# CMD ["python3", "main.py"]

@@ -1,0 +1,14 @@
+.leader-name {
+  font-size: 3.0rem;
+  font-weight: bold;
+}
+
+.time-value {
+  font-size: 1.125rem;
+  font-weight: bold;
+}
+
+.distance-value {
+  font-size: 1.125rem;
+  font-weight: bold;
+}

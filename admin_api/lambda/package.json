@@ -1,0 +1,9 @@
+{
+    "name": "iot-publish-lambda",
+    "version": "1.0.0",
+    "description": "Lambda function to publish messages to IoT topics",
+    "main": "index.js",
+    "dependencies": {
+      "@aws-sdk/client-iot-data-plane": "^3.350.0"
+    }
+  }

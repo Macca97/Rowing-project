@@ -1,0 +1,200 @@
+.bedrock-coach {
+  background-color: rgba(31, 41, 55, 0.5);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.coach-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.coach-header h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #f3f4f6;
+}
+
+.coach-controls {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+/* Volume button style */
+.speech-toggle,
+.font-size-button {
+  background: none;
+  border: none;
+  border-radius: 50%;
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #9ca3af;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.speech-toggle:hover,
+.font-size-button:hover {
+  background-color: rgba(107, 114, 128, 0.2);
+  color: #f3f4f6;
+}
+
+.speech-toggle.active {
+  color: #60a5fa;
+}
+
+.font-size-button.decrease:hover {
+  color: #f87171; /* Slight red tint on hover */
+}
+
+.font-size-button.increase:hover {
+  color: #4ade80; /* Slight green tint on hover */
+}
+
+.volume-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.font-size-icon {
+  font-weight: bold;
+  font-size: 0.9rem;
+  font-family: sans-serif;
+}
+
+/* Refresh button style */
+.refresh-button {
+  background: none;
+  border: none;
+  border-radius: 50%;
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #9ca3af;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+.refresh-button:hover {
+  background-color: rgba(107, 114, 128, 0.2);
+  color: #f3f4f6;
+}
+
+.refresh-button:active {
+  transform: rotate(180deg);
+}
+
+.refresh-button svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.refresh-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.refresh-button:disabled:hover {
+  background: none;
+  color: #9ca3af;
+}
+
+/* Optional: Add a spinning animation when loading */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.refresh-button:disabled svg {
+  animation: spin 1s linear infinite;
+}
+
+/* Chat messages container */
+.coach-messages {
+  background-color: rgba(55, 65, 81, 0.5);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  overflow-y: auto;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 140px;
+  max-height: 300px;
+}
+
+/* Message bubbles styling */
+.message-bubble {
+  display: block;
+  margin-bottom: 0.75rem;
+  opacity: 1;
+  transition: opacity 0.3s ease;
+  animation: fade-in 0.3s ease-in-out;
+}
+
+.message-content {
+  line-height: 1.4;
+  color: white;
+  max-width: 100%;
+}
+
+.current-message .message-content {
+  color: white;
+}
+
+.previous-message {
+  opacity: 0.7;
+}
+
+.previous-message .message-content {
+  color: #f3f4f6;
+}
+
+/* Empty state, loading and error styles */
+.empty-state {
+  color: #9ca3af;
+  text-align: center;
+  padding: 2rem 0;
+  font-style: italic;
+}
+
+.loading {
+  color: #9ca3af;
+  text-align: center;
+  padding: 1rem 0;
+  font-style: italic;
+  animation: pulse 1.5s infinite;
+}
+
+.error {
+  color: #ef4444;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+/* Animations */
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+  0% { opacity: 0.6; }
+  50% { opacity: 1; }
+  100% { opacity: 0.6; }
+}

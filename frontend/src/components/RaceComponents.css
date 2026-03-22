@@ -1,0 +1,378 @@
+/* Custom variables for easy adjustments */
+:root {
+  --rower-horizontal-offset: -2px; /* Adjust this single value to move rower icons left/right */
+}
+
+/* Race Track Styles */
+.race-track-container {
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  width: 100%; /* Ensure full width usage */
+}
+
+.race-track-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* margin-bottom: 20px; */
+  margin-top: -10px;
+}
+
+.race-track-title {
+  font-size: 3.8rem;
+  font-weight: bold;
+  color: var(--text-color);
+}
+
+.race-winner {
+  background-color: rgba(255, 204, 0, 0.2);
+  color: #ffcc00;
+  padding: 8px 16px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  animation: pulse 1.5s infinite;
+}
+
+.winner-icon {
+  font-size: 2.5rem;
+}
+
+.winner-text {
+  font-weight: bold;
+  font-size: 2.5rem;
+}
+
+.race-tracks {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.race-track-item {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.track-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.rower-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.rower-color {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.rower-color.blue {
+  background-color: #FFCC00; /* Yellow for better accessibility */
+}
+
+.rower-color.red {
+  background-color: #00FFFF; /* Bright orange for better accessibility */
+}
+
+.rower-name {
+  font-weight: 600;
+  font-size: 2.0rem !important;
+}
+
+.leading-badge {
+  font-size: 0.8rem;
+  background-color: rgba(34, 197, 94, 0.2);
+  color: #22c55e;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.distance-info {
+  font-size: 2rem;
+  min-width: 200px; /* Set a minimum width */
+  text-align: right; /* Align text to the right */
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.current-distance {
+  font-weight: bold;
+  display: inline-block;
+  margin-top: -17px
+}
+
+.total-distance {
+  color: rgba(255, 255, 255, 0.6);
+  display: inline-block;
+  margin-left: 5px; /* Add slight spacing */
+}
+
+.track-bar {
+  position: relative;
+  height: 90px; /* Increased height */
+  background-color: rgba(128, 128, 128, 0.3);
+  border-radius: 10px; /* Slightly larger radius */
+  overflow: visible; /* Changed from hidden to allow elements to render outside */
+  margin-bottom: 30px; /* Add margin to prevent overlap with elements below */
+  width: 100%; /* Ensure track takes full width */
+}
+
+.track-progress-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.track-progress {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  transition: width 0.5s ease-out;
+}
+
+.track-progress.blue {
+  background-color: #FFCC00; /* Yellow for better accessibility */
+}
+
+.track-progress.red {
+  background-color: #00FFFF; /* TEMPORARY: Changed from orange to cyan for better accessibility */
+}
+
+.position-indicator {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: 4px;
+  z-index: 20;
+  animation: pulse 1.5s infinite;
+}
+
+.position-indicator.blue {
+  background-color: #FFEE80; /* Lighter yellow for the position indicator */
+}
+
+.position-indicator.red {
+  background-color: #80FFFF; /* TEMPORARY: Changed from orange to lighter cyan for the position indicator */
+}
+
+.rower-icon {
+  position: absolute;
+  top: -130px; /* Moved up further */
+  left: 20px; /* Moved 10px to the left from previous value */
+  transform: translateX(-50%);
+  z-index: 30;
+  animation: rowing 0.9s infinite alternate;
+  filter: drop-shadow(0 0 5px rgba(0, 0, 0, 0.8)); /* Enhanced shadow */
+}
+
+.rower-svg {
+  width:280px; /* Narrower width */
+  height: 350px; /* Tall height */
+  object-fit: cover; /* Crops the image */
+  object-position: center; /* Centers the cropped view */
+  clip-path: inset(0 5% 0 15%); /* Crop 25% from left and right sides */
+  transform: translateY(-70px) translateX(var(--rower-horizontal-offset)); /* Uses CSS variable for horizontal offset */
+  margin-left: var(--rower-horizontal-offset); /* Uses the same CSS variable */
+}
+
+
+/* Filters now applied directly in the component */
+
+@keyframes rowing {
+  0% {
+    /* Calculate -50% plus the offset to ensure proper centering with the offset */
+    transform: translateX(calc(-50% + var(--rower-horizontal-offset))) translateY(0) rotate(3deg);
+  }
+  100% {
+    transform: translateX(calc(-50% + var(--rower-horizontal-offset))) translateY(2px) rotate(-2deg);
+  }
+}
+
+.finish-line {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: 2px;
+  background-color: white;
+  right: 0;
+  z-index: 10;
+}
+
+.finish-line-flag {
+  position: absolute;
+  top: -24px;
+  right: -10px;
+  font-size: 20px;
+}
+
+.distance-marker {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  z-index: 5;
+}
+
+.marker-line {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 1px;
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.marker-text {
+  position: absolute;
+  bottom: -45px;
+  left: 0;
+  transform: translateX(-50%);
+  font-size: 1.75rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* Rower Comparison Styles */
+.rower-comparison-container {
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  width: 100%; /* Ensure full width usage */
+}
+
+.comparison-title {
+  font-size: 3.8rem;
+  font-weight: bold;
+  color: var(--text-color);
+  margin-bottom: 10px;
+  margin-top: -10px
+}
+
+.comparison-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); /* Increased from 300px to 400px */
+  gap: 20px;
+  width: 100%; /* Ensure full width usage */
+}
+
+.metric-card {
+  background-color: rgba(64, 64, 64, 0.4);
+  padding: 16px;
+  border-radius: 8px;
+  width: 100%; /* Ensure metric cards take full width */
+}
+
+.metric-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.metric-icon {
+  font-size: 1.2rem;
+}
+
+.metric-title {
+  font-weight: 600;
+  font-size: 2.0rem;
+}
+
+.metric-comparison {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.metric-value {
+  text-align: center;
+}
+
+.metric-value .value {
+  font-size: 4.0rem;
+  font-weight: bold;
+}
+
+/* Smaller font size specifically for split time values */
+.metric-value .value.split-value {
+  font-size: 4.0rem;
+}
+
+/* Special positioning for split time section labels */
+.split-section .metric-value .label {
+}
+
+/* Colors now applied inline in the component for better accessibility */
+.metric-value.rower1 .value {
+  /* Default color set inline: #FFCC00 (Yellow) */
+}
+
+.metric-value.rower2 .value {
+  /* Default color set inline: #FF8800 (Orange) */
+}
+
+.metric-value .label,
+.metric-difference .label {
+  font-size: 1.75rem;
+  color: rgba(255, 255, 255, 0.6);
+  margin-top: 4px;
+}
+
+.metric-difference {
+  text-align: center;
+}
+
+.metric-difference .difference {
+  font-size: 4.0rem;
+  font-weight: 600;
+  /* Add margin to maintain vertical spacing */
+}
+
+/* Smaller font size specifically for split time difference */
+.metric-difference .difference.split-diff {
+  font-size: 4.0rem;
+}
+
+.metric-difference .difference.better {
+  color: white; /* Changed to white */
+}
+
+.metric-difference .difference.worse {
+  color: white; /* Changed to white */
+}
+
+@keyframes pulse {
+  0% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.6;
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .comparison-metrics {
+    grid-template-columns: 1fr;
+  }
+  
+  .metric-value .value {
+    font-size: 1.5rem;
+  }
+}

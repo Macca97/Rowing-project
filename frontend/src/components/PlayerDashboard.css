@@ -1,0 +1,49 @@
+/* Player Dashboard Layout Styling */
+.player-dashboard {
+  display: grid;
+  grid-template-columns: 1fr; /* Single column by default */
+  height: 100%;
+  gap: 0.5rem;
+}
+
+/* Two columns on large screens */
+@media (min-width: 1024px) {
+  .player-dashboard {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Section containers */
+.player-dashboard > div {
+  display: flex;
+  flex-direction: column;
+  height: calc(50vh-3);
+}
+
+/* Card Styling */
+.player-dashboard .card {
+  padding-left: 0.5rem; /* Card padding - adjust this value */
+  padding-top: 0rem;
+  height: 100%;
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.player-dashboard .card h2 {
+  margin-bottom: -1rem; /* Title bottom margin - adjust this value */
+  text-align: left; /* Move titles to the right */
+  padding-left: 1rem;
+  font-weight: 600; /* semibold */
+}
+
+/* Flex container for card content */
+.player-dashboard .card > div.flex-1 {
+  flex: 1;
+}
+
+/* Special sizing for AI Coach content */
+.player-dashboard .card > div.h-\[calc\(100\%-2\.25rem\)\] {
+  height: calc(100% - 2.25rem);
+}

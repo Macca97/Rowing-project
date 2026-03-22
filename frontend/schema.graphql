@@ -1,0 +1,278 @@
+scalar AWSDateTime
+
+type ActivePlayer {
+  status: ActivePlayerStatus!
+  player: Player
+}
+
+enum ActivePlayerStatus {
+  PLAYING
+  NOTPLAYING
+}
+
+type Challenge {
+  squares: [Int!]!
+  senderId: ID
+}
+
+type Pong {
+  senderId: String!
+}
+
+type Mutation {
+  shot(shot: ShotInput!): Shot!
+  selfRegistration(player: PlayerSelfRegistrationInput!): Player!
+  player(player: PlayerInput!): Player!
+  activePlayer(status: ActivePlayerStatus!, id: String): ActivePlayer
+  leaderboardUpdated: PaginatedLeaderboard!
+  rowingLeaderboardUpdated: PaginatedRowingLeaderboard!
+  ping(senderId: String!): Pong!
+  challenge(squares: [Int!]!, senderId: ID): Challenge!
+  rowingWorkouts(nextPageToken: String): PaginatedRowingWorkouts!
+  rowingWorkout(workoutId: String!): RowingWorkout
+  addWorkoutResult(result: WorkoutResultInput!): WorkoutResult!
+  updateWorkoutResult(id: ID!, result: WorkoutResultInput!): WorkoutResult!
+  rowingResult(result: RowingResultInput!): RowingResult!
+}
+
+type PaginatedPlayerList {
+  nextPageToken: String
+  players: [Player!]!
+}
+
+type Player {
+  id: ID!
+  nickName: String!
+  email: String
+  company: String
+  jobTitle: String
+  createdAt: AWSDateTime!
+  updatedAt: AWSDateTime!
+  becameActiveAt: AWSDateTime
+  nrOfShotsTaken: Int
+  totalScore: Int
+}
+
+input PlayerInput {
+  id: ID
+  # If provided: update the player
+  nickName: String
+  email: String
+  company: String
+  jobTitle: String
+  nrOfShotsTaken: Int
+  totalScore: Int
+}
+
+input PlayerSelfRegistrationInput {
+  email: String
+  nickName: String!
+  company: String
+  jobTitle: String
+}
+
+type Position {
+  x: Float
+  y: Float
+  z: Float
+}
+
+input PositionInput {
+  x: Float
+  y: Float
+  z: Float
+}
+
+type Query {
+  shots(playerId: String, limit: Int): [Shot!]!
+  players(nextPageToken: String): PaginatedPlayerList!
+  activePlayer: Player
+  leaderboard(nextPageToken: String): PaginatedLeaderboard!
+  rowingLeaderboard(nextPageToken: String): PaginatedRowingLeaderboard!
+  challenge: [Int!]
+  playerExists(playerId: String!): Boolean!
+  rowingWorkouts(nextPageToken: String): PaginatedRowingWorkouts!
+  rowingWorkout(workoutId: String!): RowingWorkout
+  workoutResults(workoutId: String!): [WorkoutResult!]!
+  rowingResult(playerId: String, limit: Int): [RowingResult!]!
+}
+
+type GameTotals {
+  nrOfPlayersOnLeaderboard: Int!
+  nrOfPlayers: Int!
+  nrOfShots: Int!
+}
+
+type RowingGameTotals {
+  nrOfPlayersOnRowingLeaderboard: Int!
+  nrOfPlayers: Int!
+  nrOfRowingResults: Int!
+}
+
+type PaginatedLeaderboard {
+  nextPageToken: String
+  entries: [LeaderboardEntry!]!
+  gameTotals: GameTotals!
+}
+
+type PaginatedRowingLeaderboard {
+  nextPageToken: String
+  entries: [RowingLeaderboardEntry!]!
+  rowingGameTotals: RowingGameTotals!
+}
+
+type LeaderboardEntry {
+  shot: Shot!
+  player: Player!
+}
+
+type RowingLeaderboardEntry {
+  rowingResult: RowingResult!
+  player: Player!
+}
+
+type Shot {
+  id: ID!
+  goal: Boolean
+  score: Int
+  challenge: [Int!]
+  challengeResult: [Int!]
+  speed: Float!
+  distanceToGoal: Float
+  shotPosition: Position
+  hitPosition: Position
+  createdAt: AWSDateTime!
+  updatedAt: AWSDateTime!
+  playerId: String
+  trajectory: [Position!]
+  liveRank: Int
+}
+
+input ShotInput {
+  id: ID # If provided: update the shot
+  goal: Boolean
+  score: Int
+  challenge: [Int!]
+  challengeResult: [Int!]
+  speed: Float
+  distanceToGoal: Float
+  shotPosition: PositionInput
+  hitPosition: PositionInput
+  playerId: String
+  trajectory: [PositionInput!]
+  liveRank: Int
+}
+
+type RowingResult {
+  id: ID!
+  workoutId: String!
+  playerId: String!
+  distance: Float!
+  time: String!
+  strokeRate: Int!
+  power: Int!
+  pace: String!
+  calories: Int!
+  formScore: Int
+  timestamp: AWSDateTime!
+  createdAt: AWSDateTime!
+  updatedAt: AWSDateTime!
+}
+
+input RowingResultInput {
+  id: ID
+  workoutId: String!
+  playerId: String!
+  distance: Float!
+  time: String!
+  strokeRate: Int!
+  power: Int!
+  pace: String!
+  calories: Int!
+  formScore: Int
+  timestamp: AWSDateTime!
+}
+
+type RowingWorkout {
+  id: ID!
+  workoutId: String!
+  distanceGoal: Float!
+  time: String!
+  distance: String!
+  strokeRate: String!
+  power: String!
+  pace: String!
+  calories: String!
+  formScore: String
+  workoutStatus: String!
+  createdAt: AWSDateTime!
+  updatedAt: AWSDateTime!
+  playerId: String
+  results: [WorkoutResult]
+}
+
+type WorkoutResult {
+  id: ID!
+  workoutId: String!
+  timestamp: AWSDateTime!
+  distance: Float
+  strokeRate: Float
+  power: Float
+  pace: Float
+  calories: Int
+  createdAt: AWSDateTime!
+  updatedAt: AWSDateTime!
+}
+
+type PaginatedRowingWorkouts {
+  nextPageToken: String
+  workouts: [RowingWorkout!]!
+}
+
+input RowingWorkoutInput {
+  workoutId: String!
+  distanceGoal: Float!
+  time: String!
+  distance: String!
+  strokeRate: String!
+  power: String!
+  pace: String!
+  calories: String!
+  workoutStatus: String!
+  playerId: String
+}
+
+
+
+input WorkoutResultInput {
+  workoutId: String!
+  timestamp: AWSDateTime!
+  distance: Float
+  strokeRate: Float
+  power: Float
+  pace: Float
+  calories: Int
+}
+
+
+type Subscription {
+  shot(playerId: String): Shot @aws_subscribe(mutations: ["shot"])
+  activePlayer: ActivePlayer @aws_subscribe(mutations: ["activePlayer"])
+  player: Player @aws_subscribe(mutations: ["player"])
+  selfRegistration: Player @aws_subscribe(mutations: ["selfRegistration"])
+  pong(senderId: String!): Pong @aws_subscribe(mutations: ["ping"])
+  leaderboardUpdated: PaginatedLeaderboard
+    @aws_subscribe(mutations: ["leaderboardUpdated"])
+  rowingLeaderboardUpdated: PaginatedRowingLeaderboard
+    @aws_subscribe(mutations: ["rowingLeaderboardUpdated"])
+  challenge: Challenge @aws_subscribe(mutations: ["challenge"])
+  rowingResult(playerId: String): RowingResult @aws_subscribe(mutations: ["rowingResult"])
+  # rowingWorkout: RowingWorkout @aws_subscribe(mutations: ["registerRowingWorkout", "updateRowingWorkout"])
+  # workoutResult: WorkoutResult @aws_subscribe(mutations: ["addWorkoutResult", "updateWorkoutResult"])
+}
+
+schema {
+  query: Query
+  mutation: Mutation
+  subscription: Subscription
+}

@@ -1,0 +1,52 @@
+.force-curve-container {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.force-curve-container svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* X-axis label positioning */
+.x-axis-label {
+  text-anchor: middle;
+  fill: #888;
+  font-weight: 700;
+  transform: translateY(13px);
+}
+
+/* Y-axis label positioning */
+.y-axis-label {
+  text-anchor: middle;
+  fill: #888;
+  font-weight: 500;
+}
+
+/* Axis text styling */
+.x-axis text, .y-axis text {
+  font-weight: 600;
+  font-size: 23px !important; /* Fixed size for tick labels */
+}
+
+/* Axis label font sizes */
+.x-axis-label, .y-axis-label {
+  font-size: 20px !important; /* Fixed size for axis labels */
+}
+
+/* Reference line label styling */
+.reference-label {
+  text-anchor: middle;
+  fill: #FFD700;
+  font-weight: bold;
+}

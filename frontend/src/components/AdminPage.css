@@ -1,0 +1,51 @@
+.workout-selection {
+  margin: 20px 0;
+}
+
+.workout-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.workout-button {
+  padding: 8px 15px;
+  border: 2px solid #ccc;
+  background-color: #f5f5f5;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.workout-button.selected {
+  background-color: #4c9aff;
+  color: white;
+  border-color: #2684ff;
+}
+
+.workout-button:hover {
+  background-color: #e0e0e0;
+}
+
+.workout-button.selected:hover {
+  background-color: #3b7dcc;
+}
+
+.start-workout {
+  margin-top: 15px;
+  background-color: #28a745;
+  color: white;
+  font-weight: bold;
+  padding: 10px 20px;
+}
+
+.start-workout:hover {
+  background-color: #218838;
+}
+
+.start-workout:disabled {
+  background-color: #6c757d;
+  cursor: not-allowed;
+}

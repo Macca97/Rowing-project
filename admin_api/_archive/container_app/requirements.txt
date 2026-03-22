@@ -1,0 +1,5 @@
+uvicorn
+awscrt
+awsiotsdk
+pydantic
+fastapi

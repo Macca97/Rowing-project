@@ -1,0 +1,11 @@
+{
+  "SUB_TOPIC": "erg1/actions",
+  "PUB_TOPIC": "erg/data", 
+  "MQTT_CERT_FILEPATH": "certs/erg1-certificate.pem.crt",
+  "MQTT_PRI_KEY_FILEPATH": "certs/erg1-private.pem.key",
+  "CA_FILEPATH": "certs/AmazonRootCA1.pem",
+  "AWS_IOT_ENDPOINT": "",
+  "AWS_IOT_CLIENT_ID_PREFIX": "erg",
+  "WEBSOCKET_API_ENDPOINT": "",
+  "PLAYER_ID" : "Player 1"
+}

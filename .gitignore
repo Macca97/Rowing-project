@@ -1,0 +1,32 @@
+.venv
+__pycache__
+node_modules
+
+*.pt
+
+certs
+.kiro
+.vscode
+.DS_Store
+venv
+node_modules
+lambda_layer
+admin_api/cdk/cdk.out
+**/.claude/settings.local.json
+
+aws-creds.sh
+
+# Environment files with secrets
+*.env
+*.env.*
+!*.env.example
+
+# Config files with secrets
+backend/config.json
+
+# CDK outputs
+dist/*
+.cdk.staging
+cdk.out
+cdk.json
+infra

@@ -1,0 +1,124 @@
+/* Animation for the checker flag */
+@keyframes checkerFlag {
+  0% {
+    background-size: 50px 50px;
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    background-size: 50px 50px;
+    opacity: 0;
+  }
+}
+
+.checker-flag-animation {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 999;
+  background-image: repeating-conic-gradient(#000 0% 25%, #fff 0% 50%);
+  background-size: 50px 50px;
+  opacity: 0;
+  pointer-events: none;
+  animation: checkerFlag 3s ease-in-out forwards;
+}
+
+/* Legacy styles for backward compatibility */
+.metrics-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.metric-card {
+  height: 100%;
+  padding: 0.5rem !important;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 90px; /* Ensure consistent height with larger content */
+}
+
+/* Add specific styles for the donut chart container */
+.metric-card svg {
+  margin: 0;
+}
+
+/* Make the metric values larger for the new 3xl size */
+.metric-card .text-3xl {
+  /* CHANGE THIS ON THE DAY IF NECESSARY */
+  font-size: 3.6rem;
+  line-height: 5.0rem;
+  margin-left: 0.5rem;
+}
+
+/* Make the titles more readable with larger size */
+.metric-card .text-lg {
+  font-size: 2.3rem;
+  line-height: 3.0rem;
+}
+
+/* Adjust spacing for larger icons */
+.metric-card .items-center {
+  margin-bottom: 0.1rem;
+}
+
+/* Add proper spacing around the icons */
+.metric-card .icon-container {
+  margin-right: 0.7rem;
+  margin-left: 0.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.5rem;
+}
+
+/* Progress bar container - ensure it has enough space */
+.progress-container {
+  margin-top: 0;
+  padding: 0;
+  position: relative;
+  z-index: 10;
+}
+
+/* Ensure the milestone markers have proper z-index */
+.progress-container .absolute {
+  z-index: 20;
+}
+
+/* Make sure the progress bar is visible */
+.progress-container .bg-gray-700 {
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.1);
+}
+
+/* Distance progress title styling */
+.distance-progress-title {
+  font-size: 2.0rem;
+  padding-bottom: 0.2rem;
+  padding-left: 0.5rem;
+  line-height: 1.75rem;
+  font-weight: 500;
+}
+
+/* Fine-tune positioning of /500m unit */
+.pace-unit {
+  margin-left: 4.5rem; /* Adjust horizontal spacing */
+  margin-bottom: -4rem;
+}
+
+/* Distance progress bar height */
+.progress-bar-custom {
+  height: 100px; /* Custom height - adjust this value */
+}
+
+/* Distance numbers styling */
+.distance-numbers {
+  font-size: 2rem; /* Adjust this value for the distance/total distance text */
+}

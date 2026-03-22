@@ -1,0 +1,12 @@
+overwrite: true
+schema: "schema.graphql"
+documents: null
+generates:
+  src/model.ts:
+    plugins:
+      - "typescript"
+      - "typescript-operations"
+    config:
+      scalars:
+        AWSTimestamp: number
+        AWSDateTime: string

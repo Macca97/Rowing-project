@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Live Stream</title>
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: black;
+      overflow: hidden;
+    }
+    video {
+      width: 100vw;
+      height: 100vh;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+  <video id="video" muted autoplay playsinline></video>
+  <script>
+    const video = document.getElementById('video');
+    const streamURL = 'http://172.21.88.221:8888/row0/index.m3u8';
+
+    if (Hls.isSupported()) {
+      const hls = new Hls({
+        enableWorker: true,
+        lowLatencyMode: true,
+        backBufferLength: 0,
+        liveSyncDuration: 1,
+        maxLiveSyncPlaybackRate: 1.0,
+        maxBufferLength: 1,
+        maxMaxBufferLength: 2,
+        maxBufferSize: 1 * 1024 * 1024, // 1MB
+        startPosition: -1 // Live edge
+      });
+
+      hls.loadSource(streamURL);
+      hls.attachMedia(video);
+
+      hls.on(Hls.Events.MANIFEST_PARSED, () => {
+        video.play();
+      });
+
+      hls.on(Hls.Events.ERROR, function (event, data) {
+        console.warn("HLS.js error:", data);
+      });
+    } else if (video.canPlayType('application/vnd.apple.mpegurl')) {
+      video.src = streamURL;
+      video.addEventListener('loadedmetadata', () => video.play());
+    }
+
+    // Disable right-click
+    window.addEventListener('contextmenu', e => e.preventDefault());
+  </script>
+</body>
+</html>

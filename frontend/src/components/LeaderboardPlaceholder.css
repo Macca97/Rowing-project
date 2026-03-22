@@ -1,0 +1,33 @@
+.leaderboard-content {
+  color: white;
+  font-size: 1.2rem;
+  text-align: center;
+  padding: 20px;
+}
+
+.leaderboard-content ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 15px 0;
+}
+
+.leaderboard-content li {
+  margin: 5px 0;
+  font-size: 1rem;
+}
+
+.leaderboard-link {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #0078d7;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.leaderboard-link:hover {
+  background-color: #005fa3;
+}

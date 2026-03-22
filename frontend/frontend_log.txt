@@ -1,0 +1,9 @@
+
+> power-curve-visualizer@0.1.0 dev
+> vite
+
+
+  VITE v4.5.9  ready in 500 ms
+
+  ➜  Local:   http://localhost:3000/
+  ➜  Network: use --host to expose
