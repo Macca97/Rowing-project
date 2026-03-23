@@ -1,10 +1,10 @@
 # Real-time Power Curve Visualization
 
 ## TODO
-- [] fix IOT connection
-- [] connect to api gateway+dynamodb
-- python requirments missing 
-  upgrade websockets
+- [X] fix IOT connection
+- [X] connect to api gateway+dynamodb
+- [X] python requirments missing 
+- [X] upgrade websockets
 
 Iot connection support
  ~~-startworkout,> Assign id~~
